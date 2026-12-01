@@ -1,13 +1,13 @@
 {
 "version": "nfl-picks 0.52.0",
-"generated_at": "2026-11-30T22:59:51Z",
+"generated_at": "2026-12-01T00:15:01Z",
 "season": 2026,
 "week": 12,
 "game_type": "REG",
 "deploy": {
 "version": "nfl-picks 0.52.0",
-"commit": "5511b415e83b",
-"built_at": "2026-11-30T22:59:51Z",
+"commit": "4c0e9faf8b93",
+"built_at": "2026-12-01T00:15:01Z",
 "repo_url": "https://github.com/amercado19/nfl-pipeline",
 "issues_url": "https://github.com/amercado19/nfl-pipeline/issues/new/choose",
 "actions_url": "https://github.com/amercado19/nfl-pipeline/actions",
@@ -32,7 +32,7 @@
 "game_lines": {
 "label": "Game lines (free ESPN/DK)",
 "state": "LIVE",
-"detail": "348 rows, last 2026-11-30T22:53:03Z"
+"detail": "348 rows, last 2026-12-01T00:10:07Z"
 },
 "prop_odds": {
 "label": "Player prop odds (Odds API)",
@@ -70,17 +70,9 @@
 "state": "AVAILABLE",
 "detail": "10590 priced prop rows across 40 games",
 "critical": false,
-"last_request": {
-"at": "2026-11-30T22:52:41Z",
-"status": "ok",
-"credits": 4,
-"books": [
-"fanduel"
-],
-"note": "2cdaecba7c0bff9b58a48a82e6ee17a7"
-},
-"requests_this_month": 1719,
-"failed_requests": 53,
+"last_request": null,
+"requests_this_month": 0,
+"failed_requests": 0,
 "events_in_window": 14,
 "events_with_props": 40,
 "raw_rows": 10590,
@@ -110,9 +102,9 @@
 "budget_policy": "NORMAL",
 "budget_policy_display": "NORMAL",
 "credits": {
-"combined_used": 12202,
-"nfl_used": 12082,
-"provider_remaining": 87798,
+"combined_used": 0,
+"nfl_used": 0,
+"provider_remaining": null,
 "cap": 100000
 }
 },
@@ -1192,23 +1184,23 @@
 ],
 "freshness": {
 "schedule": {
-"last": "2026-11-30T22:53:03Z",
+"last": "2026-12-01T00:10:07Z",
 "age_hours": 0.1,
 "stale": false
 },
 "rosters": {
 "last": "2026-11-30T22:52:27Z",
-"age_hours": 0.1,
+"age_hours": 1.4,
 "stale": false
 },
 "depth": {
 "last": "2026-11-29T03:33:02Z",
-"age_hours": 43.4,
+"age_hours": 44.7,
 "stale": true
 },
 "injuries": {
 "last": "2026-11-30T16:22:35Z",
-"age_hours": 6.6,
+"age_hours": 7.9,
 "stale": true,
 "source": "cached copy (provider unavailable)",
 "provider_errors": [
@@ -1221,54 +1213,54 @@
 },
 "news": {
 "last": "2026-11-30T22:52:32Z",
-"age_hours": 0.1,
+"age_hours": 1.4,
 "stale": false
 },
 "odds": {
-"last": "2026-11-30T22:52:41Z",
+"last": "2026-12-01T00:10:04Z",
 "age_hours": 0.1,
 "stale": false
 },
 "futures": {
 "last": "2026-11-24T22:26:57Z",
-"age_hours": 144.5,
+"age_hours": 145.8,
 "stale": false
 },
 "weather": {
 "last": "2026-11-30T22:52:34Z",
-"age_hours": 0.1,
+"age_hours": 1.4,
 "stale": false
 },
 "stats": {
-"last": "2026-11-30T22:53:04Z",
+"last": "2026-12-01T00:10:07Z",
 "age_hours": 0.1,
 "stale": false
 },
 "projections": {
 "last": "2026-11-23T21:39:39Z",
-"age_hours": 169.3,
+"age_hours": 170.6,
 "stale": true
 },
 "season_sim": {
 "last": "2026-11-30T07:59:47Z",
-"age_hours": 15.0,
+"age_hours": 16.2,
 "stale": false
 },
 "transactions": {
 "last": "2026-11-30T22:52:31Z",
-"age_hours": 0.1,
+"age_hours": 1.4,
 "stale": false
 }
 },
 "alerts": [
-"depth: 43h old",
-"injuries: stale - provider unavailable (BAD_RESPONSE); using cached injuries_2026.csv (7h old)",
-"projections: 169h old",
+"depth: 45h old",
+"injuries: stale - provider unavailable (BAD_RESPONSE); using cached injuries_2026.csv (8h old)",
+"projections: 171h old",
 "odds: 828 closing-line conflict(s) \u2014 see duplicate_odds diagnostic",
 "WARN closing-line capture: 10 Official(s) in 8 game(s) kicked off in the last 48h with no FanDuel close captured (CLV coverage gap)"
 ],
 "workflow_runs": {
-"n_recorded": 666,
+"n_recorded": 667,
 "workflows": [
 {
 "workflow": "backtest-models",
@@ -1302,15 +1294,15 @@
 },
 {
 "workflow": "scheduler",
-"runs": 664,
-"failures_14d": 9,
+"runs": 665,
+"failures_14d": 8,
 "last": {
-"at": "2026-11-30T16:35:15Z",
+"at": "2026-11-30T23:01:51Z",
 "status": "success",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/46458509198",
-"duration_s": 764
+"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/46529923470",
+"duration_s": 567
 },
-"last_success": "2026-11-30T16:35:15Z",
+"last_success": "2026-11-30T23:01:51Z",
 "last_failure": {
 "at": "2026-11-18T07:07:42Z",
 "url": "https://github.com/amercado19/nfl-pipeline/actions/runs/44255922496",
@@ -1326,49 +1318,6 @@
 }
 ],
 "recent_failures": [
-{
-"recorded_at": "2026-11-16T23:56:50Z",
-"workflow": "scheduler",
-"run_id": "43983144356",
-"attempt": "1",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/43983144356",
-"trigger": "schedule",
-"status": "skipped",
-"started_at": null,
-"duration_s": null,
-"steps": [
-"python -m nfl_picks odds-plan || true",
-"python -m nfl_picks refresh odds",
-"python -m nfl_picks grade",
-"python -m nfl_picks project --publish"
-],
-"commands": [
-"grade",
-"odds-plan",
-"project",
-"refresh"
-],
-"alerts": [
-"rosters: 115h old",
-"depth: 45h old",
-"odds: 317 current-line conflict(s), 193 closing-line conflict(s) \u2014 see duplicate_odds diagnostic",
-"WARN closing-line capture: 12 Official(s) in 8 game(s) kicked off in the last 48h with no FanDuel close captured (CLV coverage gap)"
-],
-"failed_batches": [
-"refresh-odds"
-],
-"odds_key_present": true,
-"deploy_key_present": true,
-"push_token_present": false,
-"odds_estimated_credits": null,
-"credits_month_nfl": null,
-"publish_status": "skipped",
-"publish_duration_s": null,
-"publish_verify": null,
-"phase": null,
-"group": null,
-"recovered": true
-},
 {
 "recorded_at": "2026-11-17T03:56:57Z",
 "workflow": "scheduler",
@@ -1758,7 +1707,7 @@
 }
 ],
 "currently_failing": [],
-"last_successful_run": "2026-11-30T16:35:15Z",
+"last_successful_run": "2026-11-30T23:01:51Z",
 "status": "ok",
 "note": "one row per GitHub Actions execution (scheduler + manual); written by the run-summary step before the store is committed"
 },
@@ -1769,7 +1718,7 @@
 "detail": "build ran inside GitHub Actions",
 "where": "https://github.com/amercado19/nfl-pipeline/actions",
 "health": "healthy",
-"health_detail": "probe 404 ms at 2026-11-30T16:33:35Z"
+"health_detail": "probe 424 ms at 2026-11-30T23:00:09Z"
 },
 {
 "name": "Database Connected",
@@ -1790,7 +1739,7 @@
 "closing-line value"
 ],
 "health": "healthy",
-"health_detail": "probe 208 ms at 2026-11-30T16:33:34Z"
+"health_detail": "probe 85 ms at 2026-11-30T23:00:09Z"
 },
 {
 "name": "Weather Provider",
@@ -1798,7 +1747,7 @@
 "detail": "Open-Meteo (no key required); last run 2026-11-30T22:52:34Z",
 "where": "no credential needed",
 "health": "healthy",
-"health_detail": "probe 49 ms at 2026-11-30T16:33:34Z"
+"health_detail": "probe 119 ms at 2026-11-30T23:00:08Z"
 },
 {
 "name": "News Provider",
@@ -1806,7 +1755,7 @@
 "detail": "ESPN / CBS / PFT RSS (no key required); last run 2026-11-30T22:52:32Z",
 "where": "no credential needed",
 "health": "healthy",
-"health_detail": "probe 118 ms at 2026-11-30T16:33:34Z"
+"health_detail": "probe 79 ms at 2026-11-30T23:00:09Z"
 },
 {
 "name": "Deployment Token",
@@ -1817,7 +1766,7 @@
 "automatic dashboard publish to amercado19/nfl-dashboard"
 ],
 "health": "healthy",
-"health_detail": "last publish succeeded at 2026-11-30T16:35:15Z"
+"health_detail": "last publish succeeded at 2026-11-30T23:01:51Z"
 },
 {
 "name": "Dashboard Publisher",
@@ -1825,7 +1774,7 @@
 "detail": "reusable workflow publishes site/ to amercado19/nfl-dashboard (GitHub Pages)",
 "where": "https://amercado19.github.io/nfl-dashboard/",
 "health": "healthy",
-"health_detail": "last publish succeeded at 2026-11-30T16:35:15Z"
+"health_detail": "last publish succeeded at 2026-11-30T23:01:51Z"
 }
 ],
 "provider_failures": [
@@ -1858,50 +1807,18 @@
 "scheduler": {
 "phase_now": "game_day",
 "watchdog": {
-"last_expected_run_utc": "2026-11-30T21:15Z",
+"last_expected_run_utc": "2026-11-30T23:15Z",
 "last_actual_start_utc": "2026-11-30T16:22Z",
 "window_hours": 26,
 "tolerances": {
 "delayed_after_min": 20,
 "missed_after_min": 90
 },
-"expected_firings": 40,
+"expected_firings": 43,
 "on_time": 0,
 "delayed": 3,
-"missed": 9,
+"missed": 8,
 "rows": [
-{
-"due_utc": "2026-11-29T21:15Z",
-"slot": "gameday_2h",
-"expected_to_run": true,
-"started_utc": null,
-"delay_min": null,
-"status": "MISSED_RECOVERED"
-},
-{
-"due_utc": "2026-11-29T23:15Z",
-"slot": "gameday_2h",
-"expected_to_run": true,
-"started_utc": null,
-"delay_min": null,
-"status": "MISSED_RECOVERED"
-},
-{
-"due_utc": "2026-11-29T23:50Z",
-"slot": "close_capture",
-"expected_to_run": false,
-"started_utc": null,
-"delay_min": null,
-"status": "SKIPPED_BY_GATE"
-},
-{
-"due_utc": "2026-11-30T00:00Z",
-"slot": "prekick_30m",
-"expected_to_run": false,
-"started_utc": null,
-"delay_min": null,
-"status": "SKIPPED_BY_GATE"
-},
 {
 "due_utc": "2026-11-30T00:02Z",
 "slot": "close_capture",
@@ -2100,7 +2017,7 @@
 "expected_to_run": true,
 "started_utc": null,
 "delay_min": null,
-"status": "MISSED_STALE"
+"status": "MISSED_RECOVERED"
 },
 {
 "due_utc": "2026-11-30T17:30Z",
@@ -2132,7 +2049,7 @@
 "expected_to_run": true,
 "started_utc": null,
 "delay_min": null,
-"status": "MISSED_STALE"
+"status": "MISSED_RECOVERED"
 },
 {
 "due_utc": "2026-11-30T19:40Z",
@@ -2188,41 +2105,62 @@
 "expected_to_run": true,
 "started_utc": null,
 "delay_min": null,
-"status": "MISSED_STALE"
+"status": "MISSED_RECOVERED"
+},
+{
+"due_utc": "2026-11-30T23:15Z",
+"slot": "gameday_2h",
+"expected_to_run": true,
+"started_utc": null,
+"delay_min": null,
+"status": "PENDING"
+},
+{
+"due_utc": "2026-11-30T23:50Z",
+"slot": "close_capture",
+"expected_to_run": false,
+"started_utc": null,
+"delay_min": null,
+"status": "PENDING"
+},
+{
+"due_utc": "2026-12-01T00:00Z",
+"slot": "prekick_30m",
+"expected_to_run": false,
+"started_utc": null,
+"delay_min": null,
+"status": "PENDING"
+},
+{
+"due_utc": "2026-12-01T00:02Z",
+"slot": "close_capture",
+"expected_to_run": false,
+"started_utc": null,
+"delay_min": null,
+"status": "PENDING"
 }
 ],
-"missed_stale": 3,
-"recovered": 6,
-"state": "MISSED_STALE",
+"missed_stale": 0,
+"recovered": 8,
+"state": "RECOVERED",
 "note": "GitHub Actions cron is best-effort: events routinely arrive late and are sometimes skipped under load. A MISSED/DELAYED row here is a SCHEDULING problem (data goes stale until the next slot), never a pipeline failure \u2014 those are tracked separately from recorded run statuses."
 },
 "next_kick": "2026-12-01T01:15:00+00:00",
 "last_kick": "2026-11-30T01:20:00+00:00",
 "next_run": {
-"at_utc": "2026-11-30T23:15:00Z",
-"at_et": "Mon 2026-11-30 18:15 ET",
-"slot": "gameday_2h",
-"cron": "15 11,13,15,17,19,21,23 * 9-12,1-2 *",
-"group": "gameday_2h",
-"phase_expected": "game_day",
+"at_utc": "2026-12-01T09:25:00Z",
+"at_et": "Tue 2026-12-01 04:25 ET",
+"slot": "health",
+"cron": "25 9 * * *",
+"group": "health",
+"phase_expected": "game_week",
 "jobs": [
-"refresh schedule",
-"refresh rosters",
-"refresh injuries",
-"refresh news",
-"refresh weather",
-"odds-plan || true",
-"refresh odds",
-"news-impact",
-"grade",
-"project --publish",
-"simulate-season --if-new-finals",
-"health"
+"health --strict"
 ],
-"publish": true,
-"odds_refresh": true,
+"publish": false,
+"odds_refresh": false,
 "odds_note": "odds steps run only if ODDS_API_KEY is configured and NFL_ODDS_DISABLED is not set",
-"est_minutes": 9,
+"est_minutes": 3,
 "note": "predicted from scripts/phase_gate.py SLOTS + the gate's own decide(); the gate re-decides at fire time"
 },
 "slots": [
@@ -3191,7 +3129,7 @@
 "fanduel"
 ],
 "avg_confidence": 54.1,
-"last_refresh": "2026-11-30T22:53:04Z",
+"last_refresh": "2026-12-01T00:10:07Z",
 "production_model": "game-ridge-v1-2018-2026-202609151720",
 "week_accuracy": null,
 "season_accuracy": 0.495,
@@ -19443,7 +19381,7 @@
 "regime_support": "SUPPORTED",
 "regime_why": null,
 "signal_cluster_id": "2026_12_CAR_TB:TB:rush:under",
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "confidence": 82.0,
 "why": [
 [
@@ -19512,7 +19450,7 @@
 "regime_support": "SUPPORTED",
 "regime_why": null,
 "signal_cluster_id": "2026_12_CAR_TB:CAR:pass:under",
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "confidence": 57.1,
 "why": [
 [
@@ -19581,7 +19519,7 @@
 "regime_support": "PARTIAL",
 "regime_why": "in-season regime but thin calibration bucket",
 "signal_cluster_id": "2026_12_CAR_TB:CAR:pass:under",
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "confidence": 51.3,
 "why": [
 [
@@ -20351,7 +20289,7 @@
 "season": 2026,
 "week": 12,
 "game_type": "REG",
-"as_of": "2026-11-30T22:59:51Z",
+"as_of": "2026-12-01T00:15:01Z",
 "games": [
 {
 "game_id": "2026_12_GB_LA",
@@ -20923,7 +20861,7 @@
 "price": 400,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -21101,7 +21039,7 @@
 "price": 410,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -21284,7 +21222,7 @@
 "price": 480,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -21463,7 +21401,7 @@
 "price": 3500,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -21637,7 +21575,7 @@
 "price": 100,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -21820,7 +21758,7 @@
 "price": 300,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -22002,7 +21940,7 @@
 "price": 420,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -22180,7 +22118,7 @@
 "price": 850,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -22355,7 +22293,7 @@
 "price": 360,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -22540,7 +22478,7 @@
 "price": 1700,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -22715,7 +22653,7 @@
 "price": 1500,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -22897,7 +22835,7 @@
 "price": 1600,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -23072,7 +23010,7 @@
 "price": 2200,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -23246,7 +23184,7 @@
 "price": 800,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -23427,7 +23365,7 @@
 "price": 4000,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 14.99,
+"price_age_h": 16.25,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -23601,7 +23539,7 @@
 "price": -150,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -23784,7 +23722,7 @@
 "price": 300,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -23969,7 +23907,7 @@
 "price": 3300,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -24134,7 +24072,7 @@
 "price": 950,
 "book": "draftkings",
 "novig": null,
-"price_age_h": 52.19,
+"price_age_h": 53.45,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -24302,7 +24240,7 @@
 "price": 185,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -24480,7 +24418,7 @@
 "price": 195,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -24663,7 +24601,7 @@
 "price": 800,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -24841,7 +24779,7 @@
 "price": 500,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -25026,7 +24964,7 @@
 "price": 3500,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -25204,7 +25142,7 @@
 "price": 800,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -25379,7 +25317,7 @@
 "price": 400,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -25562,7 +25500,7 @@
 "price": 3000,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -25737,7 +25675,7 @@
 "price": 1900,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -25915,7 +25853,7 @@
 "price": 1800,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -26098,7 +26036,7 @@
 "price": 10000,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -26273,7 +26211,7 @@
 "price": 550,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -26456,7 +26394,7 @@
 "price": 1500,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -26639,7 +26577,7 @@
 "price": 2200,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -26817,7 +26755,7 @@
 "price": 4000,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -26992,7 +26930,7 @@
 "price": 1700,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -27178,7 +27116,7 @@
 "price": 7000,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -27361,7 +27299,7 @@
 "price": 10000,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -27536,7 +27474,7 @@
 "price": 4500,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -27717,7 +27655,7 @@
 "price": 10000,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -27892,7 +27830,7 @@
 "price": 380,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -28075,7 +28013,7 @@
 "price": 1600,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -28260,7 +28198,7 @@
 "price": 1000,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -28438,7 +28376,7 @@
 "price": 1000,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -28621,7 +28559,7 @@
 "price": 3000,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 14.99,
+"price_age_h": 16.25,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -28799,7 +28737,7 @@
 "price": 2200,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -28984,7 +28922,7 @@
 "price": 4000,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 14.99,
+"price_age_h": 16.25,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -29159,7 +29097,7 @@
 "price": 1800,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -29357,7 +29295,7 @@
 "price": 102,
 "book": "draftkings",
 "novig": 0.4661,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -29667,7 +29605,7 @@
 "price": -124,
 "book": "draftkings",
 "novig": 0.5218,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -29979,7 +29917,7 @@
 "price": -107,
 "book": "draftkings",
 "novig": 0.4875,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -30170,7 +30108,7 @@
 "price": -111,
 "book": "draftkings",
 "novig": 0.4969,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -30360,7 +30298,7 @@
 "price": 101,
 "book": "draftkings",
 "novig": 0.469,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -30560,7 +30498,7 @@
 "price": -117,
 "book": "draftkings",
 "novig": 0.5083,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -30797,7 +30735,7 @@
 "price": 118,
 "book": "fanduel",
 "novig": 0.4307,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -31049,7 +30987,7 @@
 "price": -156,
 "book": "fanduel",
 "novig": 0.5728,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -31448,7 +31386,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -31906,7 +31844,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -34868,7 +34806,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -35346,7 +35284,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -35895,7 +35833,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -36334,7 +36272,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -36730,7 +36668,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -37133,7 +37071,7 @@
 "price": 320,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -37576,7 +37514,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -38977,7 +38915,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -39456,7 +39394,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -40296,7 +40234,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -40783,7 +40721,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -41159,7 +41097,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -41598,7 +41536,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -42414,7 +42352,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -42968,7 +42906,7 @@
 "price": -122,
 "book": "fanduel",
 "novig": 0.5142,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -43354,7 +43292,7 @@
 "price": -122,
 "book": "fanduel",
 "novig": 0.5142,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -43904,7 +43842,7 @@
 "price": 106,
 "book": "fanduel",
 "novig": 0.4542,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -44291,7 +44229,7 @@
 "price": -146,
 "book": "fanduel",
 "novig": 0.5548,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -44630,7 +44568,7 @@
 "price": -168,
 "book": "fanduel",
 "novig": 0.5862,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -44996,7 +44934,7 @@
 "price": 148,
 "book": "fanduel",
 "novig": 0.3769,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -45379,7 +45317,7 @@
 "price": 106,
 "book": "fanduel",
 "novig": 0.4542,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -46763,7 +46701,7 @@
 "price": -192,
 "book": "fanduel",
 "novig": 0.6141,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -47138,7 +47076,7 @@
 "price": -114,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -47870,7 +47808,7 @@
 "price": -118,
 "book": "fanduel",
 "novig": 0.5061,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -48236,7 +48174,7 @@
 "price": -108,
 "book": "fanduel",
 "novig": 0.4858,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -48599,7 +48537,7 @@
 "price": -192,
 "book": "fanduel",
 "novig": 0.6141,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -48953,7 +48891,7 @@
 "price": 182,
 "book": "fanduel",
 "novig": 0.3318,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -49613,7 +49551,7 @@
 "price": 148,
 "book": "fanduel",
 "novig": 0.3769,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -52434,7 +52372,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -53061,7 +52999,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -53512,7 +53450,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -54038,7 +53976,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -54614,7 +54552,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 6.54,
+"price_age_h": 7.8,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -338910,7 +338848,7 @@
 ],
 "injury_uncertainty_count": 110
 },
-"age_hours": 15.0,
+"age_hours": 16.2,
 "stale": false,
 "snapshots_stored": 24,
 "history_append_only": true,
@@ -376817,26 +376755,26 @@
 "season": 2026,
 "week": 12,
 "game_type": "REG",
-"generated_at": "2026-11-30T22:58:48Z",
+"generated_at": "2026-12-01T00:14:20Z",
 "freshness": {
 "schedule": {
-"last": "2026-11-30T22:53:03Z",
+"last": "2026-12-01T00:10:07Z",
 "age_hours": 0.1,
 "stale": false
 },
 "rosters": {
 "last": "2026-11-30T22:52:27Z",
-"age_hours": 0.1,
+"age_hours": 1.4,
 "stale": false
 },
 "depth": {
 "last": "2026-11-29T03:33:02Z",
-"age_hours": 43.4,
+"age_hours": 44.7,
 "stale": true
 },
 "injuries": {
 "last": "2026-11-30T16:22:35Z",
-"age_hours": 6.6,
+"age_hours": 7.9,
 "stale": true,
 "source": "cached copy (provider unavailable)",
 "provider_errors": [
@@ -376849,49 +376787,49 @@
 },
 "news": {
 "last": "2026-11-30T22:52:32Z",
-"age_hours": 0.1,
+"age_hours": 1.4,
 "stale": false
 },
 "odds": {
-"last": "2026-11-30T22:52:41Z",
+"last": "2026-12-01T00:10:04Z",
 "age_hours": 0.1,
 "stale": false
 },
 "futures": {
 "last": "2026-11-24T22:26:57Z",
-"age_hours": 144.5,
+"age_hours": 145.8,
 "stale": false
 },
 "weather": {
 "last": "2026-11-30T22:52:34Z",
-"age_hours": 0.1,
+"age_hours": 1.4,
 "stale": false
 },
 "stats": {
-"last": "2026-11-30T22:53:04Z",
+"last": "2026-12-01T00:10:07Z",
 "age_hours": 0.1,
 "stale": false
 },
 "projections": {
 "last": "2026-11-23T21:39:39Z",
-"age_hours": 169.3,
+"age_hours": 170.6,
 "stale": true
 },
 "season_sim": {
 "last": "2026-11-30T07:59:47Z",
-"age_hours": 15.0,
+"age_hours": 16.2,
 "stale": false
 },
 "transactions": {
 "last": "2026-11-30T22:52:31Z",
-"age_hours": 0.1,
+"age_hours": 1.4,
 "stale": false
 }
 },
 "alerts": [
-"depth: 43h old",
-"injuries: stale - provider unavailable (BAD_RESPONSE); using cached injuries_2026.csv (7h old)",
-"projections: 169h old",
+"depth: 45h old",
+"injuries: stale - provider unavailable (BAD_RESPONSE); using cached injuries_2026.csv (8h old)",
+"projections: 171h old",
 "odds: 828 closing-line conflict(s) \u2014 see duplicate_odds diagnostic",
 "WARN closing-line capture: 10 Official(s) in 8 game(s) kicked off in the last 48h with no FanDuel close captured (CLV coverage gap)"
 ],
@@ -377794,7 +377732,7 @@
 ],
 "duplicate_odds_rows": 687835,
 "duplicate_odds": {
-"identical_resnapshots": 145861,
+"identical_resnapshots": 145863,
 "alternate_ladders": {
 "ladders": 44738,
 "rungs": 382862
@@ -377869,7 +377807,7 @@
 "news_articles": 12692,
 "news_entities": 23076,
 "news_impacts": 44082,
-"odds_snapshots": 1438593,
+"odds_snapshots": 1438599,
 "parlay_legs": 0,
 "player_aliases": 53867,
 "player_game_settlement": 221745,
@@ -377902,6 +377840,26 @@
 "weeks": 254
 },
 "provider_state": {
+"refresh-odds": {
+"status": "ok",
+"at": "2026-11-30T22:52:42Z",
+"errors": []
+},
+"refresh-schedule": {
+"status": "ok",
+"at": "2026-12-01T00:10:07Z",
+"errors": []
+},
+"refresh-stats": {
+"status": "ok",
+"at": "2026-12-01T00:10:07Z",
+"errors": []
+},
+"refresh-rosters": {
+"status": "ok",
+"at": "2026-11-30T22:52:27Z",
+"errors": []
+},
 "refresh-injuries": {
 "status": "partial",
 "at": "2026-11-30T22:52:30Z",
@@ -377924,26 +377882,6 @@
 "at": "2026-11-30T22:52:34Z",
 "errors": []
 },
-"refresh-odds": {
-"status": "ok",
-"at": "2026-11-30T22:52:42Z",
-"errors": []
-},
-"refresh-schedule": {
-"status": "ok",
-"at": "2026-11-30T22:53:03Z",
-"errors": []
-},
-"refresh-stats": {
-"status": "ok",
-"at": "2026-11-30T22:53:04Z",
-"errors": []
-},
-"refresh-rosters": {
-"status": "ok",
-"at": "2026-11-30T22:52:27Z",
-"errors": []
-},
 "refresh-depth-charts": {
 "status": "ok",
 "at": "2026-11-29T03:33:02Z",
@@ -377951,7 +377889,7 @@
 }
 },
 "api_usage": {
-"month": "2026-11",
+"month": "2026-12",
 "budget": 100000,
 "nfl_budget": 40000,
 "tier_set": "sustainable",
@@ -377993,50 +377931,39 @@
 "label": "pre-kick 30m"
 }
 ],
-"credits_today": 89,
-"credits_month_nfl": 12082,
-"credits_month_combined": 12202,
-"provider_remaining": 87798,
-"projected_month_end": 12202,
-"remaining_budget": 87798,
-"pct_used": 0.122,
-"pct_projected": 0.122,
-"by_endpoint": {
-"odds:featured": 300,
-"odds:event": 11779,
-"sports": 0,
-"odds:outrights": 3
-},
-"by_sport": {
-"americanfootball_nfl": 12082
-},
-"by_book_region": {
-"fanduel,draftkings": 9875,
-"fanduel": 2207,
-"-": 0
-},
-"calls": 1772,
-"avg_credits_per_call": 6.82,
+"credits_today": 0,
+"credits_month_nfl": 0,
+"credits_month_combined": 0,
+"provider_remaining": null,
+"projected_month_end": 0,
+"remaining_budget": 100000,
+"pct_used": 0.0,
+"pct_projected": 0.0,
+"by_endpoint": {},
+"by_sport": {},
+"by_book_region": {},
+"calls": 0,
+"avg_credits_per_call": null,
 "alerts": [],
-"projected_month_end_nfl": 12082,
+"projected_month_end_nfl": 0,
 "policy": "NORMAL",
 "policy_display": "NORMAL",
-"avg_daily_burn_combined": 406.7,
-"avg_daily_burn_nfl": 402.7,
+"avg_daily_burn_combined": 0.0,
+"avg_daily_burn_nfl": 0.0,
 "mlb_reserve": 60000,
 "combined_cap": 100000,
 "nfl_target": 40000,
 "mlb_target": 60000,
 "credits_week": 3287,
-"credits_month": 12082,
-"mlb_estimated_month": 120,
+"credits_month": 0,
+"mlb_estimated_month": "Insufficient Data",
 "mlb_estimate_method": "inferred from account usage minus NFL ledger",
-"combined_month": 12202,
-"combined_source": "provider x-requests-used header + NFL ledger since",
-"provider_header_at": "2026-11-30T22:52:41Z",
-"projected_month_end_combined": 12202,
-"remaining": 87798,
-"remaining_nfl": 27918,
+"combined_month": 0,
+"combined_source": "NFL ledger only (no provider usage header this month)",
+"provider_header_at": null,
+"projected_month_end_combined": 0,
+"remaining": 100000,
+"remaining_nfl": 40000,
 "refresh_tier": {
 "tier_set": "sustainable",
 "policy": "NORMAL",
@@ -378066,19 +377993,8 @@
 "key_present": true,
 "disabled": false,
 "provider": "odds_api",
-"last_success": {
-"ts": "2026-11-30T22:52:41Z",
-"endpoint": "odds:event",
-"credits": 4,
-"workflow": "scheduler"
-},
-"last_failure": {
-"ts": "2026-11-29T21:00:50Z",
-"endpoint": "odds:event",
-"error_kind": "NOT_FOUND",
-"http_status": 404,
-"workflow": "scheduler"
-},
+"last_success": "Insufficient Data",
+"last_failure": "Insufficient Data",
 "next_refresh_estimate": "Insufficient Data",
 "warning_level": "none",
 "plan_assumptions": {
@@ -378088,28 +378004,16 @@
 "mlb_usage": "inferred from account usage minus NFL ledger"
 },
 "usage_by_sport": {
-"nfl_ledger": 12082,
-"mlb_inferred": 120,
+"mlb_inferred": "Insufficient Data",
 "mlb_inference": "inferred from account usage minus NFL ledger"
 },
-"usage_by_workflow": {
-"scheduler": 12061,
-"manual": 21
-},
-"usage_by_endpoint": {
-"odds:featured": 300,
-"odds:event": 11779,
-"sports": 0,
-"odds:outrights": 3
-},
-"usage_by_sportsbook": {
-"fanduel": 12082,
-"draftkings": 9875
-},
+"usage_by_workflow": "Insufficient Data",
+"usage_by_endpoint": "Insufficient Data",
+"usage_by_sportsbook": "Insufficient Data",
 "usage_by_sportsbook_note": "credits of every request that included the book; a request costs the same whichever books it lists",
-"avg_credits_per_refresh": 100.68,
-"failed_calls_month": 53,
-"updated_at": "2026-11-30T22:58:48Z"
+"avg_credits_per_refresh": "Insufficient Data",
+"failed_calls_month": 0,
+"updated_at": "2026-12-01T00:14:20Z"
 },
 "odds_refresh_state": {
 "futures": "2026-11-24T22:26:56.594189+00:00",
@@ -378590,7 +378494,7 @@
 }
 }
 },
-"graded_at": "2026-11-30T22:53:12Z",
+"graded_at": "2026-12-01T00:10:17Z",
 "coverage": {
 "scheduled": 135,
 "final": 57,
@@ -378781,7 +378685,7 @@
 "log_loss_improvement": 0.0087
 }
 },
-"graded_at": "2026-11-30T22:53:12Z",
+"graded_at": "2026-12-01T00:10:17Z",
 "coverage": {
 "scheduled": 58,
 "final": 57,
@@ -378897,7 +378801,7 @@
 "log_loss_improvement": 0.0188
 }
 },
-"graded_at": "2026-11-30T22:53:12Z",
+"graded_at": "2026-12-01T00:10:17Z",
 "coverage": {
 "scheduled": 120,
 "final": 42,
@@ -378936,7 +378840,7 @@
 }
 },
 "usage": {
-"month": "2026-11",
+"month": "2026-12",
 "budget": 100000,
 "nfl_budget": 40000,
 "tier_set": "sustainable",
@@ -378978,50 +378882,39 @@
 "label": "pre-kick 30m"
 }
 ],
-"credits_today": 89,
-"credits_month_nfl": 12082,
-"credits_month_combined": 12202,
-"provider_remaining": 87798,
-"projected_month_end": 12202,
-"remaining_budget": 87798,
-"pct_used": 0.122,
-"pct_projected": 0.122,
-"by_endpoint": {
-"odds:featured": 300,
-"odds:event": 11779,
-"sports": 0,
-"odds:outrights": 3
-},
-"by_sport": {
-"americanfootball_nfl": 12082
-},
-"by_book_region": {
-"fanduel,draftkings": 9875,
-"fanduel": 2207,
-"-": 0
-},
-"calls": 1772,
-"avg_credits_per_call": 6.82,
+"credits_today": 0,
+"credits_month_nfl": 0,
+"credits_month_combined": 0,
+"provider_remaining": null,
+"projected_month_end": 0,
+"remaining_budget": 100000,
+"pct_used": 0.0,
+"pct_projected": 0.0,
+"by_endpoint": {},
+"by_sport": {},
+"by_book_region": {},
+"calls": 0,
+"avg_credits_per_call": null,
 "alerts": [],
-"projected_month_end_nfl": 12082,
+"projected_month_end_nfl": 0,
 "policy": "NORMAL",
 "policy_display": "NORMAL",
-"avg_daily_burn_combined": 406.7,
-"avg_daily_burn_nfl": 402.7,
+"avg_daily_burn_combined": 0.0,
+"avg_daily_burn_nfl": 0.0,
 "mlb_reserve": 60000,
 "combined_cap": 100000,
 "nfl_target": 40000,
 "mlb_target": 60000,
 "credits_week": 3287,
-"credits_month": 12082,
-"mlb_estimated_month": 120,
+"credits_month": 0,
+"mlb_estimated_month": "Insufficient Data",
 "mlb_estimate_method": "inferred from account usage minus NFL ledger",
-"combined_month": 12202,
-"combined_source": "provider x-requests-used header + NFL ledger since",
-"provider_header_at": "2026-11-30T22:52:41Z",
-"projected_month_end_combined": 12202,
-"remaining": 87798,
-"remaining_nfl": 27918,
+"combined_month": 0,
+"combined_source": "NFL ledger only (no provider usage header this month)",
+"provider_header_at": null,
+"projected_month_end_combined": 0,
+"remaining": 100000,
+"remaining_nfl": 40000,
 "refresh_tier": {
 "tier_set": "sustainable",
 "policy": "NORMAL",
@@ -379051,22 +378944,11 @@
 "key_present": true,
 "disabled": false,
 "provider": "odds_api",
-"last_success": {
-"ts": "2026-11-30T22:52:41Z",
-"endpoint": "odds:event",
-"credits": 4,
-"workflow": "scheduler"
-},
-"last_failure": {
-"ts": "2026-11-29T21:00:50Z",
-"endpoint": "odds:event",
-"error_kind": "NOT_FOUND",
-"http_status": 404,
-"workflow": "scheduler"
-},
+"last_success": "Insufficient Data",
+"last_failure": "Insufficient Data",
 "next_refresh_estimate": {
-"credits": 0,
-"requests": 0,
+"credits": 15,
+"requests": 2,
 "approved": true,
 "policy": "NORMAL"
 },
@@ -379078,28 +378960,16 @@
 "mlb_usage": "inferred from account usage minus NFL ledger"
 },
 "usage_by_sport": {
-"nfl_ledger": 12082,
-"mlb_inferred": 120,
+"mlb_inferred": "Insufficient Data",
 "mlb_inference": "inferred from account usage minus NFL ledger"
 },
-"usage_by_workflow": {
-"scheduler": 12061,
-"manual": 21
-},
-"usage_by_endpoint": {
-"odds:featured": 300,
-"odds:event": 11779,
-"sports": 0,
-"odds:outrights": 3
-},
-"usage_by_sportsbook": {
-"fanduel": 12082,
-"draftkings": 9875
-},
+"usage_by_workflow": "Insufficient Data",
+"usage_by_endpoint": "Insufficient Data",
+"usage_by_sportsbook": "Insufficient Data",
 "usage_by_sportsbook_note": "credits of every request that included the book; a request costs the same whichever books it lists",
-"avg_credits_per_refresh": 100.68,
-"failed_calls_month": 53,
-"updated_at": "2026-11-30T22:58:52Z",
+"avg_credits_per_refresh": "Insufficient Data",
+"failed_calls_month": 0,
+"updated_at": "2026-12-01T00:14:24Z",
 "credit_checks": [
 {
 "at": "2026-11-27T03:45:55Z",
@@ -379964,7 +379834,7 @@
 "detail": "build ran inside GitHub Actions",
 "where": "https://github.com/amercado19/nfl-pipeline/actions",
 "health": "healthy",
-"health_detail": "probe 404 ms at 2026-11-30T16:33:35Z"
+"health_detail": "probe 424 ms at 2026-11-30T23:00:09Z"
 },
 {
 "name": "Database Connected",
@@ -379985,7 +379855,7 @@
 "closing-line value"
 ],
 "health": "healthy",
-"health_detail": "probe 208 ms at 2026-11-30T16:33:34Z"
+"health_detail": "probe 85 ms at 2026-11-30T23:00:09Z"
 },
 {
 "name": "Weather Provider",
@@ -379993,7 +379863,7 @@
 "detail": "Open-Meteo (no key required); last run 2026-11-30T22:52:34Z",
 "where": "no credential needed",
 "health": "healthy",
-"health_detail": "probe 49 ms at 2026-11-30T16:33:34Z"
+"health_detail": "probe 119 ms at 2026-11-30T23:00:08Z"
 },
 {
 "name": "News Provider",
@@ -380001,7 +379871,7 @@
 "detail": "ESPN / CBS / PFT RSS (no key required); last run 2026-11-30T22:52:32Z",
 "where": "no credential needed",
 "health": "healthy",
-"health_detail": "probe 118 ms at 2026-11-30T16:33:34Z"
+"health_detail": "probe 79 ms at 2026-11-30T23:00:09Z"
 },
 {
 "name": "Deployment Token",
@@ -380012,7 +379882,7 @@
 "automatic dashboard publish to amercado19/nfl-dashboard"
 ],
 "health": "healthy",
-"health_detail": "last publish succeeded at 2026-11-30T16:35:15Z"
+"health_detail": "last publish succeeded at 2026-11-30T23:01:51Z"
 },
 {
 "name": "Dashboard Publisher",
@@ -380020,7 +379890,7 @@
 "detail": "reusable workflow publishes site/ to amercado19/nfl-dashboard (GitHub Pages)",
 "where": "https://amercado19.github.io/nfl-dashboard/",
 "health": "healthy",
-"health_detail": "last publish succeeded at 2026-11-30T16:35:15Z"
+"health_detail": "last publish succeeded at 2026-11-30T23:01:51Z"
 }
 ],
 "setup": {
@@ -380061,7 +379931,7 @@
 "note": "The dashboard keeps working on projections and public data while credentials are missing; only the listed features are blocked."
 },
 "runs": {
-"n_recorded": 666,
+"n_recorded": 667,
 "workflows": [
 {
 "workflow": "backtest-models",
@@ -380095,15 +379965,15 @@
 },
 {
 "workflow": "scheduler",
-"runs": 664,
-"failures_14d": 9,
+"runs": 665,
+"failures_14d": 8,
 "last": {
-"at": "2026-11-30T16:35:15Z",
+"at": "2026-11-30T23:01:51Z",
 "status": "success",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/46458509198",
-"duration_s": 764
+"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/46529923470",
+"duration_s": 567
 },
-"last_success": "2026-11-30T16:35:15Z",
+"last_success": "2026-11-30T23:01:51Z",
 "last_failure": {
 "at": "2026-11-18T07:07:42Z",
 "url": "https://github.com/amercado19/nfl-pipeline/actions/runs/44255922496",
@@ -380119,49 +379989,6 @@
 }
 ],
 "recent_failures": [
-{
-"recorded_at": "2026-11-16T23:56:50Z",
-"workflow": "scheduler",
-"run_id": "43983144356",
-"attempt": "1",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/43983144356",
-"trigger": "schedule",
-"status": "skipped",
-"started_at": null,
-"duration_s": null,
-"steps": [
-"python -m nfl_picks odds-plan || true",
-"python -m nfl_picks refresh odds",
-"python -m nfl_picks grade",
-"python -m nfl_picks project --publish"
-],
-"commands": [
-"grade",
-"odds-plan",
-"project",
-"refresh"
-],
-"alerts": [
-"rosters: 115h old",
-"depth: 45h old",
-"odds: 317 current-line conflict(s), 193 closing-line conflict(s) \u2014 see duplicate_odds diagnostic",
-"WARN closing-line capture: 12 Official(s) in 8 game(s) kicked off in the last 48h with no FanDuel close captured (CLV coverage gap)"
-],
-"failed_batches": [
-"refresh-odds"
-],
-"odds_key_present": true,
-"deploy_key_present": true,
-"push_token_present": false,
-"odds_estimated_credits": null,
-"credits_month_nfl": null,
-"publish_status": "skipped",
-"publish_duration_s": null,
-"publish_verify": null,
-"phase": null,
-"group": null,
-"recovered": true
-},
 {
 "recorded_at": "2026-11-17T03:56:57Z",
 "workflow": "scheduler",
@@ -380551,57 +380378,25 @@
 }
 ],
 "currently_failing": [],
-"last_successful_run": "2026-11-30T16:35:15Z",
+"last_successful_run": "2026-11-30T23:01:51Z",
 "status": "ok",
 "note": "one row per GitHub Actions execution (scheduler + manual); written by the run-summary step before the store is committed"
 },
 "scheduler": {
 "phase_now": "game_day",
 "watchdog": {
-"last_expected_run_utc": "2026-11-30T21:15Z",
+"last_expected_run_utc": "2026-11-30T23:15Z",
 "last_actual_start_utc": "2026-11-30T16:22Z",
 "window_hours": 26,
 "tolerances": {
 "delayed_after_min": 20,
 "missed_after_min": 90
 },
-"expected_firings": 40,
+"expected_firings": 43,
 "on_time": 0,
 "delayed": 3,
-"missed": 9,
+"missed": 8,
 "rows": [
-{
-"due_utc": "2026-11-29T21:15Z",
-"slot": "gameday_2h",
-"expected_to_run": true,
-"started_utc": null,
-"delay_min": null,
-"status": "MISSED_RECOVERED"
-},
-{
-"due_utc": "2026-11-29T23:15Z",
-"slot": "gameday_2h",
-"expected_to_run": true,
-"started_utc": null,
-"delay_min": null,
-"status": "MISSED_RECOVERED"
-},
-{
-"due_utc": "2026-11-29T23:50Z",
-"slot": "close_capture",
-"expected_to_run": false,
-"started_utc": null,
-"delay_min": null,
-"status": "SKIPPED_BY_GATE"
-},
-{
-"due_utc": "2026-11-30T00:00Z",
-"slot": "prekick_30m",
-"expected_to_run": false,
-"started_utc": null,
-"delay_min": null,
-"status": "SKIPPED_BY_GATE"
-},
 {
 "due_utc": "2026-11-30T00:02Z",
 "slot": "close_capture",
@@ -380800,7 +380595,7 @@
 "expected_to_run": true,
 "started_utc": null,
 "delay_min": null,
-"status": "MISSED_STALE"
+"status": "MISSED_RECOVERED"
 },
 {
 "due_utc": "2026-11-30T17:30Z",
@@ -380832,7 +380627,7 @@
 "expected_to_run": true,
 "started_utc": null,
 "delay_min": null,
-"status": "MISSED_STALE"
+"status": "MISSED_RECOVERED"
 },
 {
 "due_utc": "2026-11-30T19:40Z",
@@ -380888,41 +380683,62 @@
 "expected_to_run": true,
 "started_utc": null,
 "delay_min": null,
-"status": "MISSED_STALE"
+"status": "MISSED_RECOVERED"
+},
+{
+"due_utc": "2026-11-30T23:15Z",
+"slot": "gameday_2h",
+"expected_to_run": true,
+"started_utc": null,
+"delay_min": null,
+"status": "PENDING"
+},
+{
+"due_utc": "2026-11-30T23:50Z",
+"slot": "close_capture",
+"expected_to_run": false,
+"started_utc": null,
+"delay_min": null,
+"status": "PENDING"
+},
+{
+"due_utc": "2026-12-01T00:00Z",
+"slot": "prekick_30m",
+"expected_to_run": false,
+"started_utc": null,
+"delay_min": null,
+"status": "PENDING"
+},
+{
+"due_utc": "2026-12-01T00:02Z",
+"slot": "close_capture",
+"expected_to_run": false,
+"started_utc": null,
+"delay_min": null,
+"status": "PENDING"
 }
 ],
-"missed_stale": 3,
-"recovered": 6,
-"state": "MISSED_STALE",
+"missed_stale": 0,
+"recovered": 8,
+"state": "RECOVERED",
 "note": "GitHub Actions cron is best-effort: events routinely arrive late and are sometimes skipped under load. A MISSED/DELAYED row here is a SCHEDULING problem (data goes stale until the next slot), never a pipeline failure \u2014 those are tracked separately from recorded run statuses."
 },
 "next_kick": "2026-12-01T01:15:00+00:00",
 "last_kick": "2026-11-30T01:20:00+00:00",
 "next_run": {
-"at_utc": "2026-11-30T23:15:00Z",
-"at_et": "Mon 2026-11-30 18:15 ET",
-"slot": "gameday_2h",
-"cron": "15 11,13,15,17,19,21,23 * 9-12,1-2 *",
-"group": "gameday_2h",
-"phase_expected": "game_day",
+"at_utc": "2026-12-01T09:25:00Z",
+"at_et": "Tue 2026-12-01 04:25 ET",
+"slot": "health",
+"cron": "25 9 * * *",
+"group": "health",
+"phase_expected": "game_week",
 "jobs": [
-"refresh schedule",
-"refresh rosters",
-"refresh injuries",
-"refresh news",
-"refresh weather",
-"odds-plan || true",
-"refresh odds",
-"news-impact",
-"grade",
-"project --publish",
-"simulate-season --if-new-finals",
-"health"
+"health --strict"
 ],
-"publish": true,
-"odds_refresh": true,
+"publish": false,
+"odds_refresh": false,
 "odds_note": "odds steps run only if ODDS_API_KEY is configured and NFL_ODDS_DISABLED is not set",
-"est_minutes": 9,
+"est_minutes": 3,
 "note": "predicted from scripts/phase_gate.py SLOTS + the gate's own decide(); the gate re-decides at fire time"
 },
 "slots": [
@@ -381182,23 +380998,23 @@
 "dashboard_repo": "https://github.com/amercado19/nfl-dashboard",
 "site_url": "https://amercado19.github.io/nfl-dashboard/",
 "version": "nfl-picks 0.52.0",
-"commit": "5511b415e83b",
+"commit": "4c0e9faf8b93",
 "branch": "main",
 "tag": null,
 "dashboard_commit": {
 "ok": true,
-"sha": "4f3d9a3e34e4",
-"message": "Auto-publish NFL 2026-11-30 16:33 UTC",
-"date": "2026-11-30T16:33:25Z",
-"url": "https://github.com/amercado19/nfl-dashboard/commit/4f3d9a3e34e474992aac20e9b60eea5509d38d5e"
+"sha": "776e2f752c09",
+"message": "Auto-publish NFL 2026-11-30 23:00 UTC",
+"date": "2026-11-30T23:00:02Z",
+"url": "https://github.com/amercado19/nfl-dashboard/commit/776e2f752c095c80c318793c2ec93c7854f20597"
 },
 "pages": {
 "reachable": true,
 "status": 200,
-"latency_ms": 149,
+"latency_ms": 826,
 "live_version": "0.52.0",
-"live_build": "56064f7ea95b",
-"live_generated_at": "2026-11-30T16:33:12Z",
+"live_build": "5511b415e83b",
+"live_generated_at": "2026-11-30T22:59:51Z",
 "in_sync": false
 },
 "method": "GitHub Actions (scheduler) \u2192 SSH deploy key \u2192 amercado19/nfl-dashboard \u2192 GitHub Pages",
@@ -381216,15 +381032,15 @@
 "kind": "rate_limit",
 "ok": true,
 "status": 200,
-"latency_ms": 404,
+"latency_ms": 424,
 "bytes": 1232,
 "rate_limit": {
 "remaining": "4999",
 "limit": "5000"
 },
 "authenticated": true,
-"probed_at": "2026-11-30T16:33:35Z",
-"run_id": "46458509198"
+"probed_at": "2026-11-30T23:00:09Z",
+"run_id": "46529923470"
 },
 "latest_workflow": null,
 "latest_completed_workflow": null,
@@ -381237,15 +381053,15 @@
 },
 "publish": {
 "last": {
-"recorded_at": "2026-11-30T16:35:15Z",
+"recorded_at": "2026-11-30T23:01:51Z",
 "workflow": "scheduler",
-"run_id": "46458509198",
+"run_id": "46529923470",
 "attempt": "1",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/46458509198",
+"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/46529923470",
 "trigger": "schedule",
 "status": "success",
-"started_at": "2026-11-30T16:22:32Z",
-"duration_s": 764,
+"started_at": "2026-11-30T22:52:25Z",
+"duration_s": 567,
 "steps": [
 "python -m nfl_picks refresh schedule",
 "python -m nfl_picks refresh rosters",
@@ -381270,37 +381086,41 @@
 "simulate-season"
 ],
 "alerts": [
-"depth: 37h old",
+"depth: 43h old",
+"injuries: stale - provider unavailable (BAD_RESPONSE); using cached injuries_2026.csv (7h old)",
+"projections: 169h old",
 "odds: 828 closing-line conflict(s) \u2014 see duplicate_odds diagnostic",
 "WARN closing-line capture: 10 Official(s) in 8 game(s) kicked off in the last 48h with no FanDuel close captured (CLV coverage gap)"
 ],
-"failed_batches": [],
+"failed_batches": [
+"refresh-injuries"
+],
 "odds_key_present": true,
 "deploy_key_present": true,
 "push_token_present": false,
 "odds_estimated_credits": 0,
-"credits_month_nfl": 12063,
+"credits_month_nfl": 12082,
 "publish_status": "success",
-"publish_duration_s": 292,
+"publish_duration_s": 251,
 "publish_verify": {
 "ok": true,
 "checks": 196,
 "failed": [],
-"build_id": "56064f7ea95b"
+"build_id": "5511b415e83b"
 },
 "phase": null,
 "group": null
 },
 "last_success": {
-"recorded_at": "2026-11-30T16:35:15Z",
+"recorded_at": "2026-11-30T23:01:51Z",
 "workflow": "scheduler",
-"run_id": "46458509198",
+"run_id": "46529923470",
 "attempt": "1",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/46458509198",
+"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/46529923470",
 "trigger": "schedule",
 "status": "success",
-"started_at": "2026-11-30T16:22:32Z",
-"duration_s": 764,
+"started_at": "2026-11-30T22:52:25Z",
+"duration_s": 567,
 "steps": [
 "python -m nfl_picks refresh schedule",
 "python -m nfl_picks refresh rosters",
@@ -381325,23 +381145,27 @@
 "simulate-season"
 ],
 "alerts": [
-"depth: 37h old",
+"depth: 43h old",
+"injuries: stale - provider unavailable (BAD_RESPONSE); using cached injuries_2026.csv (7h old)",
+"projections: 169h old",
 "odds: 828 closing-line conflict(s) \u2014 see duplicate_odds diagnostic",
 "WARN closing-line capture: 10 Official(s) in 8 game(s) kicked off in the last 48h with no FanDuel close captured (CLV coverage gap)"
 ],
-"failed_batches": [],
+"failed_batches": [
+"refresh-injuries"
+],
 "odds_key_present": true,
 "deploy_key_present": true,
 "push_token_present": false,
 "odds_estimated_credits": 0,
-"credits_month_nfl": 12063,
+"credits_month_nfl": 12082,
 "publish_status": "success",
-"publish_duration_s": 292,
+"publish_duration_s": 251,
 "publish_verify": {
 "ok": true,
 "checks": 196,
 "failed": [],
-"build_id": "56064f7ea95b"
+"build_id": "5511b415e83b"
 },
 "phase": null,
 "group": null
@@ -381459,18 +381283,18 @@
 "phase": null,
 "group": null
 },
-"n": 560,
-"latest_duration_s": 292,
+"n": 561,
+"latest_duration_s": 251,
 "result": "success",
 "verify": {
 "ok": true,
 "checks": 196,
 "failed": [],
-"build_id": "56064f7ea95b"
+"build_id": "5511b415e83b"
 }
 },
 "runs": {
-"n_recorded": 666,
+"n_recorded": 667,
 "workflows": [
 {
 "workflow": "backtest-models",
@@ -381504,15 +381328,15 @@
 },
 {
 "workflow": "scheduler",
-"runs": 664,
-"failures_14d": 9,
+"runs": 665,
+"failures_14d": 8,
 "last": {
-"at": "2026-11-30T16:35:15Z",
+"at": "2026-11-30T23:01:51Z",
 "status": "success",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/46458509198",
-"duration_s": 764
+"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/46529923470",
+"duration_s": 567
 },
-"last_success": "2026-11-30T16:35:15Z",
+"last_success": "2026-11-30T23:01:51Z",
 "last_failure": {
 "at": "2026-11-18T07:07:42Z",
 "url": "https://github.com/amercado19/nfl-pipeline/actions/runs/44255922496",
@@ -381528,49 +381352,6 @@
 }
 ],
 "recent_failures": [
-{
-"recorded_at": "2026-11-16T23:56:50Z",
-"workflow": "scheduler",
-"run_id": "43983144356",
-"attempt": "1",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/43983144356",
-"trigger": "schedule",
-"status": "skipped",
-"started_at": null,
-"duration_s": null,
-"steps": [
-"python -m nfl_picks odds-plan || true",
-"python -m nfl_picks refresh odds",
-"python -m nfl_picks grade",
-"python -m nfl_picks project --publish"
-],
-"commands": [
-"grade",
-"odds-plan",
-"project",
-"refresh"
-],
-"alerts": [
-"rosters: 115h old",
-"depth: 45h old",
-"odds: 317 current-line conflict(s), 193 closing-line conflict(s) \u2014 see duplicate_odds diagnostic",
-"WARN closing-line capture: 12 Official(s) in 8 game(s) kicked off in the last 48h with no FanDuel close captured (CLV coverage gap)"
-],
-"failed_batches": [
-"refresh-odds"
-],
-"odds_key_present": true,
-"deploy_key_present": true,
-"push_token_present": false,
-"odds_estimated_credits": null,
-"credits_month_nfl": null,
-"publish_status": "skipped",
-"publish_duration_s": null,
-"publish_verify": null,
-"phase": null,
-"group": null,
-"recovered": true
-},
 {
 "recorded_at": "2026-11-17T03:56:57Z",
 "workflow": "scheduler",
@@ -381960,7 +381741,7 @@
 }
 ],
 "currently_failing": [],
-"last_successful_run": "2026-11-30T16:35:15Z",
+"last_successful_run": "2026-11-30T23:01:51Z",
 "status": "ok",
 "note": "one row per GitHub Actions execution (scheduler + manual); written by the run-summary step before the store is committed"
 },
@@ -381980,126 +381761,126 @@
 "fix": "HTTP 404"
 }
 ],
-"checked_at": "2026-11-30T22:58:54Z",
+"checked_at": "2026-12-01T00:14:26Z",
 "checked_in_actions": true
 },
 "providers": {
 "odds_api": {
 "label": "The Odds API",
 "health": "healthy",
-"latency_ms": 208,
+"latency_ms": 85,
 "latency_ms_median": 165,
-"last_probe": "2026-11-30T16:33:34Z",
-"last_success": "2026-11-30T16:33:34Z",
+"last_probe": "2026-11-30T23:00:09Z",
+"last_success": "2026-11-30T23:00:09Z",
 "last_failure": null,
 "success_rate": 0.995,
-"probes": 648,
+"probes": 649,
 "rate_limit": {
-"remaining": "87817",
-"used": "12183",
+"remaining": "87798",
+"used": "12202",
 "last_cost": "0"
 },
 "status": 200,
 "error": null,
 "last_job_success": "2026-11-30T22:52:42Z",
 "last_job_failure": null,
-"next_refresh": "2026-11-30T23:15:00Z",
+"next_refresh": "2026-12-01T10:30:00Z",
 "credential": "ODDS_API_KEY"
 },
 "espn": {
 "label": "ESPN",
 "health": "healthy",
-"latency_ms": 209,
+"latency_ms": 106,
 "latency_ms_median": 138,
-"last_probe": "2026-11-30T16:33:34Z",
-"last_success": "2026-11-30T16:33:34Z",
+"last_probe": "2026-11-30T23:00:08Z",
+"last_success": "2026-11-30T23:00:08Z",
 "last_failure": null,
 "success_rate": 1.0,
-"probes": 648,
+"probes": 649,
 "rate_limit": null,
 "status": 200,
 "error": null,
-"last_job_success": "2026-11-30T22:53:03Z",
+"last_job_success": "2026-12-01T00:10:07Z",
 "last_job_failure": "2026-11-30T22:52:30Z",
-"next_refresh": "2026-11-30T23:15:00Z",
+"next_refresh": "2026-12-01T10:30:00Z",
 "credential": "none required"
 },
 "nflverse": {
 "label": "nflverse",
 "health": "healthy",
-"latency_ms": 89,
+"latency_ms": 109,
 "latency_ms_median": 214,
-"last_probe": "2026-11-30T16:33:34Z",
-"last_success": "2026-11-30T16:33:34Z",
+"last_probe": "2026-11-30T23:00:08Z",
+"last_success": "2026-11-30T23:00:08Z",
 "last_failure": {
 "at": "2026-10-07T05:42:33Z",
 "error": "HTTP 404",
 "status": 404
 },
 "success_rate": 0.998,
-"probes": 648,
+"probes": 649,
 "rate_limit": null,
 "status": 200,
 "error": null,
-"last_job_success": "2026-11-30T22:53:04Z",
+"last_job_success": "2026-12-01T00:10:07Z",
 "last_job_failure": null,
-"next_refresh": "2026-11-30T23:15:00Z",
+"next_refresh": "2026-12-01T10:30:00Z",
 "credential": "none required"
 },
 "open_meteo": {
 "label": "Open-Meteo (weather)",
 "health": "healthy",
-"latency_ms": 49,
-"latency_ms_median": 505,
-"last_probe": "2026-11-30T16:33:34Z",
-"last_success": "2026-11-30T16:33:34Z",
+"latency_ms": 119,
+"latency_ms_median": 504,
+"last_probe": "2026-11-30T23:00:08Z",
+"last_success": "2026-11-30T23:00:08Z",
 "last_failure": {
 "at": "2026-11-29T21:06:22Z",
 "error": "HTTP 503",
 "status": 503
 },
 "success_rate": 0.975,
-"probes": 648,
+"probes": 649,
 "rate_limit": null,
 "status": 200,
 "error": null,
 "last_job_success": "2026-11-30T22:52:34Z",
 "last_job_failure": null,
-"next_refresh": "2026-11-30T23:15:00Z",
+"next_refresh": "2026-12-01T10:30:00Z",
 "credential": "none required"
 },
 "rss": {
 "label": "RSS news",
 "health": "healthy",
-"latency_ms": 118,
+"latency_ms": 79,
 "latency_ms_median": 72,
-"last_probe": "2026-11-30T16:33:34Z",
-"last_success": "2026-11-30T16:33:34Z",
+"last_probe": "2026-11-30T23:00:09Z",
+"last_success": "2026-11-30T23:00:09Z",
 "last_failure": null,
 "success_rate": 1.0,
-"probes": 648,
+"probes": 649,
 "rate_limit": null,
 "status": 202,
 "error": null,
 "last_job_success": "2026-11-30T22:52:32Z",
 "last_job_failure": null,
-"next_refresh": "2026-11-30T23:15:00Z",
+"next_refresh": "2026-12-01T10:30:00Z",
 "credential": "none required"
 },
 "github_api": {
 "label": "GitHub API",
 "health": "healthy",
-"latency_ms": 404,
+"latency_ms": 424,
 "latency_ms_median": 277,
-"last_probe": "2026-11-30T16:33:35Z",
-"last_success": "2026-11-30T16:33:35Z",
+"last_probe": "2026-11-30T23:00:09Z",
+"last_success": "2026-11-30T23:00:09Z",
 "last_failure": {
 "at": "2026-09-02T01:30:14Z",
 "error": "HTTP 502",
 "status": 502
 },
 "success_rate": 0.995,
-"probes": 648,
+"probes": 649,
 "rate_limit": {
 "remaining": "4999",
 "limit": "5000"
@@ -382114,13 +381895,13 @@
 "github_pages": {
 "label": "GitHub Pages (live site)",
 "health": "healthy",
-"latency_ms": 59,
+"latency_ms": 56,
 "latency_ms_median": 109,
-"last_probe": "2026-11-30T16:33:35Z",
-"last_success": "2026-11-30T16:33:35Z",
+"last_probe": "2026-11-30T23:00:09Z",
+"last_success": "2026-11-30T23:00:09Z",
 "last_failure": null,
 "success_rate": 1.0,
-"probes": 648,
+"probes": 649,
 "rate_limit": null,
 "status": 200,
 "error": null,
@@ -382134,12 +381915,12 @@
 "app_version": "nfl-picks 0.52.0",
 "pipeline_version": "0.52.0",
 "dashboard_version": "0.52.0",
-"git_commit": "5511b415e83b",
+"git_commit": "4c0e9faf8b93",
 "git_tag": null,
-"build_timestamp": "2026-11-30T22:59:50Z",
+"build_timestamp": "2026-12-01T00:15:00Z",
 "data_timestamp": null,
 "prediction_timestamp": "2026-11-30T16:25:47Z",
-"prediction_run_id": "proj-2026-w12-20261130T225318Z-15850",
+"prediction_run_id": "proj-2026-w12-20261201T001103Z-cff7c",
 "n_projection_rows": 1387571,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "feature_version": "team-v1",
@@ -382147,53 +381928,42 @@
 "explain_version": "explain-v1",
 "calibration_version": "2026-11-24T22:56:58Z",
 "calibration_method": "isotonic (PAVA), out-of-sample walk-forward rows only; applied inside the fitted support and only when the week-blocked cross-fit Brier improves on the raw probability",
-"last_deployment": "2026-11-30T16:35:15Z",
-"last_publish_attempt": "2026-11-30T16:35:15Z",
+"last_deployment": "2026-11-30T23:01:51Z",
+"last_publish_attempt": "2026-11-30T23:01:51Z",
 "last_publish_result": "success",
 "latest_workflow": {
-"at": "2026-11-30T16:35:15Z",
+"at": "2026-11-30T23:01:51Z",
 "status": "success",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/46458509198",
-"duration_s": 764
+"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/46529923470",
+"duration_s": 567
 },
-"last_successful_run": "2026-11-30T16:35:15Z",
+"last_successful_run": "2026-11-30T23:01:51Z",
 "last_commands": {
-"grade": "2026-11-30T16:35:15Z",
+"grade": "2026-11-30T23:01:51Z",
 "calibration-report": "2026-11-25T18:22:56Z",
 "retrain": "2026-11-24T23:02:18Z",
-"project": "2026-11-30T16:35:15Z",
+"project": "2026-11-30T23:01:51Z",
 "attribute-errors": "2026-11-24T21:17:57Z",
 "evaluate-week": "2026-11-24T21:17:57Z",
-"refresh": "2026-11-30T16:35:15Z"
+"refresh": "2026-11-30T23:01:51Z"
 },
 "python_version": "3.11.18",
 "schema_version": 14,
 "git_branch": "main",
 "next_scheduled_run": {
-"at_utc": "2026-11-30T23:15:00Z",
-"at_et": "Mon 2026-11-30 18:15 ET",
-"slot": "gameday_2h",
-"cron": "15 11,13,15,17,19,21,23 * 9-12,1-2 *",
-"group": "gameday_2h",
-"phase_expected": "game_day",
+"at_utc": "2026-12-01T09:25:00Z",
+"at_et": "Tue 2026-12-01 04:25 ET",
+"slot": "health",
+"cron": "25 9 * * *",
+"group": "health",
+"phase_expected": "game_week",
 "jobs": [
-"refresh schedule",
-"refresh rosters",
-"refresh injuries",
-"refresh news",
-"refresh weather",
-"odds-plan || true",
-"refresh odds",
-"news-impact",
-"grade",
-"project --publish",
-"simulate-season --if-new-finals",
-"health"
+"health --strict"
 ],
-"publish": true,
-"odds_refresh": true,
+"publish": false,
+"odds_refresh": false,
 "odds_note": "odds steps run only if ODDS_API_KEY is configured and NFL_ODDS_DISABLED is not set",
-"est_minutes": 9,
+"est_minutes": 3,
 "note": "predicted from scripts/phase_gate.py SLOTS + the gate's own decide(); the gate re-decides at fire time"
 }
 }
@@ -382202,12 +381972,12 @@
 "app_version": "nfl-picks 0.52.0",
 "pipeline_version": "0.52.0",
 "dashboard_version": "0.52.0",
-"git_commit": "5511b415e83b",
+"git_commit": "4c0e9faf8b93",
 "git_tag": null,
-"build_timestamp": "2026-11-30T22:59:50Z",
-"data_timestamp": "2026-11-30T22:53:04Z",
+"build_timestamp": "2026-12-01T00:15:00Z",
+"data_timestamp": "2026-12-01T00:10:07Z",
 "prediction_timestamp": "2026-11-30T16:25:47Z",
-"prediction_run_id": "proj-2026-w12-20261130T225318Z-15850",
+"prediction_run_id": "proj-2026-w12-20261201T001103Z-cff7c",
 "n_projection_rows": 1387571,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "feature_version": "team-v1",
@@ -382215,73 +381985,62 @@
 "explain_version": "explain-v1",
 "calibration_version": "2026-11-24T22:56:58Z",
 "calibration_method": "isotonic (PAVA), out-of-sample walk-forward rows only; applied inside the fitted support and only when the week-blocked cross-fit Brier improves on the raw probability",
-"last_deployment": "2026-11-30T16:35:15Z",
-"last_publish_attempt": "2026-11-30T16:35:15Z",
+"last_deployment": "2026-11-30T23:01:51Z",
+"last_publish_attempt": "2026-11-30T23:01:51Z",
 "last_publish_result": "success",
 "latest_workflow": {
-"at": "2026-11-30T16:35:15Z",
+"at": "2026-11-30T23:01:51Z",
 "status": "success",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/46458509198",
-"duration_s": 764
+"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/46529923470",
+"duration_s": 567
 },
-"last_successful_run": "2026-11-30T16:35:15Z",
+"last_successful_run": "2026-11-30T23:01:51Z",
 "last_commands": {
-"grade": "2026-11-30T16:35:15Z",
+"grade": "2026-11-30T23:01:51Z",
 "calibration-report": "2026-11-25T18:22:56Z",
 "retrain": "2026-11-24T23:02:18Z",
-"project": "2026-11-30T16:35:15Z",
+"project": "2026-11-30T23:01:51Z",
 "attribute-errors": "2026-11-24T21:17:57Z",
 "evaluate-week": "2026-11-24T21:17:57Z",
-"refresh": "2026-11-30T16:35:15Z"
+"refresh": "2026-11-30T23:01:51Z"
 },
 "python_version": "3.11.18",
 "schema_version": 14,
 "git_branch": "main",
 "next_scheduled_run": {
-"at_utc": "2026-11-30T23:15:00Z",
-"at_et": "Mon 2026-11-30 18:15 ET",
-"slot": "gameday_2h",
-"cron": "15 11,13,15,17,19,21,23 * 9-12,1-2 *",
-"group": "gameday_2h",
-"phase_expected": "game_day",
+"at_utc": "2026-12-01T09:25:00Z",
+"at_et": "Tue 2026-12-01 04:25 ET",
+"slot": "health",
+"cron": "25 9 * * *",
+"group": "health",
+"phase_expected": "game_week",
 "jobs": [
-"refresh schedule",
-"refresh rosters",
-"refresh injuries",
-"refresh news",
-"refresh weather",
-"odds-plan || true",
-"refresh odds",
-"news-impact",
-"grade",
-"project --publish",
-"simulate-season --if-new-finals",
-"health"
+"health --strict"
 ],
-"publish": true,
-"odds_refresh": true,
+"publish": false,
+"odds_refresh": false,
 "odds_note": "odds steps run only if ODDS_API_KEY is configured and NFL_ODDS_DISABLED is not set",
-"est_minutes": 9,
+"est_minutes": 3,
 "note": "predicted from scripts/phase_gate.py SLOTS + the gate's own decide(); the gate re-decides at fire time"
 }
 },
 "attribution": {
 "season": 2026,
 "mode": "LIVE",
-"n": 954,
+"n": 1025,
 "status": "OK",
-"generated_at": "2026-11-24T21:15:53Z",
+"generated_at": "2026-12-01T00:10:59Z",
 "model_versions": [
 "game-ridge-v1-2018-2025-202608281538",
 "game-ridge-v1-2018-2026-202609151720"
 ],
 "significant_z": 1.5,
-"total_abs_error": 28987.66,
-"avoidable_n": 33,
+"total_abs_error": 30995.511,
+"avoidable_n": 36,
 "by_category": {
 "Unexpected injury": {
 "n": 39,
-"share": 0.0409,
+"share": 0.038,
 "mean_abs_error": 35.175,
 "mean_abs_z": 2.476,
 "total_abs_error": 1371.819,
@@ -382291,30 +382050,30 @@
 "measurable": true
 },
 "Unexpected inactive": {
-"n": 232,
-"share": 0.2432,
-"mean_abs_error": 26.196,
-"mean_abs_z": 2.173,
-"total_abs_error": 6077.553,
+"n": 233,
+"share": 0.2273,
+"mean_abs_error": 26.097,
+"mean_abs_z": 2.171,
+"total_abs_error": 6080.486,
 "avoidable_n": 0,
 "over_n": 191,
 "secondary_n": 29,
 "measurable": true
 },
 "Role change": {
-"n": 31,
-"share": 0.0325,
-"mean_abs_error": 33.722,
-"mean_abs_z": 2.352,
-"total_abs_error": 1045.389,
+"n": 32,
+"share": 0.0312,
+"mean_abs_error": 32.723,
+"mean_abs_z": 2.337,
+"total_abs_error": 1047.133,
 "avoidable_n": 0,
-"over_n": 19,
-"secondary_n": 22,
+"over_n": 20,
+"secondary_n": 24,
 "measurable": true
 },
 "Depth chart error": {
 "n": 7,
-"share": 0.0073,
+"share": 0.0068,
 "mean_abs_error": 21.634,
 "mean_abs_z": 2.637,
 "total_abs_error": 151.436,
@@ -382324,96 +382083,96 @@
 "measurable": true
 },
 "Quarterback change": {
-"n": 75,
-"share": 0.0786,
-"mean_abs_error": 41.453,
-"mean_abs_z": 2.628,
-"total_abs_error": 3108.963,
-"avoidable_n": 17,
-"over_n": 54,
+"n": 87,
+"share": 0.0849,
+"mean_abs_error": 40.853,
+"mean_abs_z": 2.59,
+"total_abs_error": 3554.195,
+"avoidable_n": 20,
+"over_n": 61,
 "secondary_n": 6,
 "measurable": true
 },
 "Game script": {
-"n": 185,
-"share": 0.1939,
-"mean_abs_error": 26.855,
-"mean_abs_z": 2.601,
-"total_abs_error": 4968.159,
+"n": 202,
+"share": 0.1971,
+"mean_abs_error": 26.529,
+"mean_abs_z": 2.58,
+"total_abs_error": 5358.932,
 "avoidable_n": 0,
-"over_n": 151,
-"secondary_n": 120,
+"over_n": 157,
+"secondary_n": 140,
 "measurable": true
 },
 "Blowout": {
-"n": 71,
-"share": 0.0744,
-"mean_abs_error": 41.401,
-"mean_abs_z": 2.392,
-"total_abs_error": 2939.502,
+"n": 81,
+"share": 0.079,
+"mean_abs_error": 39.001,
+"mean_abs_z": 2.35,
+"total_abs_error": 3159.11,
 "avoidable_n": 0,
-"over_n": 57,
-"secondary_n": 49,
+"over_n": 65,
+"secondary_n": 54,
 "measurable": true
 },
 "Garbage time": {
-"n": 46,
-"share": 0.0482,
-"mean_abs_error": 26.588,
-"mean_abs_z": 2.542,
-"total_abs_error": 1223.056,
+"n": 53,
+"share": 0.0517,
+"mean_abs_error": 25.051,
+"mean_abs_z": 2.593,
+"total_abs_error": 1327.718,
 "avoidable_n": 0,
-"over_n": 43,
-"secondary_n": 15,
+"over_n": 50,
+"secondary_n": 20,
 "measurable": true
 },
 "Turnovers": {
-"n": 36,
-"share": 0.0377,
-"mean_abs_error": 27.652,
-"mean_abs_z": 2.352,
-"total_abs_error": 995.475,
+"n": 39,
+"share": 0.038,
+"mean_abs_error": 29.44,
+"mean_abs_z": 2.365,
+"total_abs_error": 1148.166,
 "avoidable_n": 0,
-"over_n": 29,
-"secondary_n": 23,
+"over_n": 30,
+"secondary_n": 25,
 "measurable": true
 },
 "Overtime": {
-"n": 51,
-"share": 0.0535,
-"mean_abs_error": 29.051,
-"mean_abs_z": 2.768,
-"total_abs_error": 1481.612,
+"n": 55,
+"share": 0.0537,
+"mean_abs_error": 28.272,
+"mean_abs_z": 2.715,
+"total_abs_error": 1554.986,
 "avoidable_n": 0,
-"over_n": 51,
+"over_n": 55,
 "secondary_n": 7,
 "measurable": true
 },
 "Explosive plays": {
-"n": 35,
-"share": 0.0367,
-"mean_abs_error": 60.009,
-"mean_abs_z": 2.898,
-"total_abs_error": 2100.298,
+"n": 36,
+"share": 0.0351,
+"mean_abs_error": 59.297,
+"mean_abs_z": 2.89,
+"total_abs_error": 2134.682,
 "avoidable_n": 0,
-"over_n": 35,
+"over_n": 36,
 "secondary_n": 21,
 "measurable": true
 },
 "Target redistribution": {
-"n": 40,
-"share": 0.0419,
-"mean_abs_error": 28.422,
-"mean_abs_z": 2.55,
-"total_abs_error": 1136.877,
+"n": 44,
+"share": 0.0429,
+"mean_abs_error": 28.866,
+"mean_abs_z": 2.58,
+"total_abs_error": 1270.107,
 "avoidable_n": 0,
-"over_n": 38,
-"secondary_n": 54,
+"over_n": 42,
+"secondary_n": 57,
 "measurable": true
 },
 "Carry redistribution": {
 "n": 4,
-"share": 0.0042,
+"share": 0.0039,
 "mean_abs_error": 44.544,
 "mean_abs_z": 6.492,
 "total_abs_error": 178.178,
@@ -382423,24 +382182,24 @@
 "measurable": true
 },
 "Variance": {
-"n": 83,
-"share": 0.087,
-"mean_abs_error": 18.984,
-"mean_abs_z": 1.941,
-"total_abs_error": 1575.702,
+"n": 93,
+"share": 0.0907,
+"mean_abs_error": 21.748,
+"mean_abs_z": 1.928,
+"total_abs_error": 2022.542,
 "avoidable_n": 0,
-"over_n": 73,
+"over_n": 82,
 "secondary_n": 0,
 "measurable": true
 },
 "Unknown": {
-"n": 19,
-"share": 0.0199,
-"mean_abs_error": 33.35,
-"mean_abs_z": 4.699,
-"total_abs_error": 633.641,
+"n": 20,
+"share": 0.0195,
+"mean_abs_error": 31.801,
+"mean_abs_z": 4.617,
+"total_abs_error": 636.021,
 "avoidable_n": 0,
-"over_n": 19,
+"over_n": 20,
 "secondary_n": 0,
 "measurable": true
 },
@@ -382463,7 +382222,7 @@
 "total_abs_error": 0.0,
 "avoidable_n": 0,
 "over_n": 0,
-"secondary_n": 0,
+"secondary_n": 5,
 "measurable": true
 },
 "Defensive matchup": {
@@ -382491,97 +382250,97 @@
 },
 "by_market": {
 "interceptions": {
-"n": 28,
-"share": 0.0294,
-"mean_abs_error": 1.722,
-"mean_abs_z": 2.484,
-"total_abs_error": 48.23,
+"n": 33,
+"share": 0.0322,
+"mean_abs_error": 1.737,
+"mean_abs_z": 2.479,
+"total_abs_error": 57.316,
 "avoidable_n": 1,
-"over_n": 28,
+"over_n": 33,
 "categories": {
+"Game script": 8,
 "Unexpected inactive": 8,
-"Game script": 7,
-"Variance": 6,
+"Variance": 7,
+"Quarterback change": 3,
 "Overtime": 2,
-"Quarterback change": 2,
-"Turnovers": 1,
-"Unknown": 1,
-"Blowout": 1
-}
-},
-"passing_attempts": {
-"n": 78,
-"share": 0.0818,
-"mean_abs_error": 15.819,
-"mean_abs_z": 2.496,
-"total_abs_error": 1233.907,
-"avoidable_n": 3,
-"over_n": 39,
-"categories": {
-"Unexpected inactive": 23,
-"Game script": 21,
-"Unexpected injury": 7,
-"Quarterback change": 7,
-"Overtime": 5,
-"Blowout": 5,
-"Garbage time": 4,
-"Variance": 3,
-"Role change": 2,
+"Unknown": 2,
+"Blowout": 2,
 "Turnovers": 1
 }
 },
-"passing_completions": {
-"n": 69,
-"share": 0.0723,
-"mean_abs_error": 11.469,
-"mean_abs_z": 2.269,
-"total_abs_error": 791.364,
-"avoidable_n": 4,
-"over_n": 26,
+"passing_attempts": {
+"n": 89,
+"share": 0.0868,
+"mean_abs_error": 15.494,
+"mean_abs_z": 2.448,
+"total_abs_error": 1378.943,
+"avoidable_n": 3,
+"over_n": 41,
 "categories": {
-"Game script": 20,
+"Game script": 27,
+"Unexpected inactive": 23,
+"Quarterback change": 9,
+"Unexpected injury": 7,
+"Blowout": 6,
+"Overtime": 5,
+"Garbage time": 5,
+"Variance": 3,
+"Role change": 2,
+"Turnovers": 2
+}
+},
+"passing_completions": {
+"n": 75,
+"share": 0.0732,
+"mean_abs_error": 11.528,
+"mean_abs_z": 2.283,
+"total_abs_error": 864.563,
+"avoidable_n": 4,
+"over_n": 27,
+"categories": {
+"Game script": 23,
 "Unexpected inactive": 17,
-"Quarterback change": 7,
+"Quarterback change": 9,
 "Unexpected injury": 6,
 "Blowout": 6,
 "Overtime": 5,
 "Variance": 4,
 "Role change": 2,
-"Garbage time": 1,
+"Garbage time": 2,
 "Turnovers": 1
 }
 },
 "passing_tds": {
-"n": 57,
-"share": 0.0597,
-"mean_abs_error": 1.858,
-"mean_abs_z": 1.891,
-"total_abs_error": 105.927,
+"n": 61,
+"share": 0.0595,
+"mean_abs_error": 1.85,
+"mean_abs_z": 1.881,
+"total_abs_error": 112.873,
 "avoidable_n": 0,
-"over_n": 39,
+"over_n": 40,
 "categories": {
+"Variance": 15,
 "Unexpected inactive": 15,
-"Variance": 14,
-"Game script": 10,
-"Blowout": 6,
+"Game script": 11,
+"Blowout": 7,
 "Turnovers": 5,
 "Overtime": 3,
+"Role change": 2,
 "Quarterback change": 2,
-"Role change": 1,
 "Unexpected injury": 1
 }
 },
 "passing_yards": {
-"n": 30,
-"share": 0.0314,
-"mean_abs_error": 173.417,
-"mean_abs_z": 1.966,
-"total_abs_error": 5202.518,
+"n": 32,
+"share": 0.0312,
+"mean_abs_error": 173.101,
+"mean_abs_z": 1.953,
+"total_abs_error": 5539.243,
 "avoidable_n": 2,
 "over_n": 17,
 "categories": {
-"Game script": 6,
-"Quarterback change": 6,
+"Game script": 7,
+"Quarterback change": 7,
 "Blowout": 4,
 "Unexpected injury": 4,
 "Unexpected inactive": 3,
@@ -382592,23 +382351,23 @@
 }
 },
 "receiving_yards": {
-"n": 259,
-"share": 0.2715,
-"mean_abs_error": 55.536,
-"mean_abs_z": 2.462,
-"total_abs_error": 14383.825,
-"avoidable_n": 7,
-"over_n": 255,
+"n": 274,
+"share": 0.2673,
+"mean_abs_error": 55.691,
+"mean_abs_z": 2.472,
+"total_abs_error": 15259.453,
+"avoidable_n": 8,
+"over_n": 270,
 "categories": {
 "Unexpected inactive": 65,
-"Game script": 35,
+"Game script": 36,
+"Blowout": 27,
 "Explosive plays": 27,
-"Blowout": 25,
-"Quarterback change": 22,
-"Variance": 18,
-"Target redistribution": 16,
-"Garbage time": 13,
-"Overtime": 12,
+"Variance": 23,
+"Quarterback change": 23,
+"Target redistribution": 18,
+"Garbage time": 15,
+"Overtime": 14,
 "Turnovers": 11,
 "Role change": 8,
 "Depth chart error": 3,
@@ -382617,25 +382376,25 @@
 }
 },
 "receptions": {
-"n": 285,
-"share": 0.2987,
-"mean_abs_error": 3.893,
+"n": 306,
+"share": 0.2985,
+"mean_abs_error": 3.867,
 "mean_abs_z": 2.273,
-"total_abs_error": 1109.588,
-"avoidable_n": 12,
-"over_n": 239,
+"total_abs_error": 1183.255,
+"avoidable_n": 14,
+"over_n": 257,
 "categories": {
-"Unexpected inactive": 71,
-"Game script": 55,
-"Variance": 25,
-"Target redistribution": 24,
-"Quarterback change": 20,
-"Overtime": 19,
-"Garbage time": 17,
-"Blowout": 15,
+"Unexpected inactive": 72,
+"Game script": 58,
+"Variance": 27,
+"Target redistribution": 26,
+"Quarterback change": 23,
+"Overtime": 21,
+"Garbage time": 20,
+"Blowout": 19,
 "Unexpected injury": 14,
 "Role change": 13,
-"Turnovers": 6,
+"Turnovers": 7,
 "Depth chart error": 3,
 "Unknown": 3
 }
@@ -382653,23 +382412,23 @@
 }
 },
 "rushing_yards": {
-"n": 147,
-"share": 0.1541,
-"mean_abs_error": 41.527,
-"mean_abs_z": 3.319,
-"total_abs_error": 6104.498,
+"n": 154,
+"share": 0.1502,
+"mean_abs_error": 42.806,
+"mean_abs_z": 3.27,
+"total_abs_error": 6592.062,
 "avoidable_n": 4,
-"over_n": 139,
+"over_n": 146,
 "categories": {
-"Game script": 30,
+"Game script": 31,
 "Unexpected inactive": 30,
 "Unknown": 13,
-"Variance": 11,
-"Turnovers": 11,
+"Variance": 12,
+"Turnovers": 12,
+"Quarterback change": 11,
 "Garbage time": 11,
-"Blowout": 9,
-"Quarterback change": 9,
-"Explosive plays": 7,
+"Blowout": 10,
+"Explosive plays": 8,
 "Unexpected injury": 5,
 "Carry redistribution": 4,
 "Overtime": 3,
@@ -382680,15 +382439,15 @@
 },
 "by_position": {
 "HB": {
-"n": 12,
-"share": 0.0126,
-"mean_abs_error": 27.241,
-"mean_abs_z": 3.043,
-"total_abs_error": 326.894,
+"n": 13,
+"share": 0.0127,
+"mean_abs_error": 27.846,
+"mean_abs_z": 2.929,
+"total_abs_error": 361.996,
 "avoidable_n": 0,
-"over_n": 11,
+"over_n": 12,
 "categories": {
-"Game script": 3,
+"Game script": 4,
 "Variance": 3,
 "Turnovers": 2,
 "Overtime": 2,
@@ -382698,7 +382457,7 @@
 },
 "Insufficient Data": {
 "n": 73,
-"share": 0.0765,
+"share": 0.0712,
 "mean_abs_error": 29.348,
 "mean_abs_z": 2.351,
 "total_abs_error": 2142.412,
@@ -382710,49 +382469,49 @@
 }
 },
 "QB": {
-"n": 299,
-"share": 0.3134,
-"mean_abs_error": 26.708,
-"mean_abs_z": 2.694,
-"total_abs_error": 7985.643,
+"n": 327,
+"share": 0.319,
+"mean_abs_error": 26.167,
+"mean_abs_z": 2.649,
+"total_abs_error": 8556.635,
 "avoidable_n": 8,
-"over_n": 196,
+"over_n": 205,
 "categories": {
-"Game script": 81,
+"Game script": 93,
 "Unexpected inactive": 49,
-"Variance": 34,
-"Blowout": 24,
-"Quarterback change": 24,
+"Variance": 36,
+"Quarterback change": 30,
+"Blowout": 27,
 "Overtime": 19,
 "Unexpected injury": 17,
-"Turnovers": 14,
-"Unknown": 13,
-"Garbage time": 11,
-"Role change": 7,
+"Turnovers": 15,
+"Unknown": 14,
+"Garbage time": 13,
+"Role change": 8,
 "Explosive plays": 4,
 "Carry redistribution": 2
 }
 },
 "RB": {
-"n": 226,
-"share": 0.2369,
-"mean_abs_error": 33.229,
-"mean_abs_z": 2.581,
-"total_abs_error": 7509.709,
+"n": 246,
+"share": 0.24,
+"mean_abs_error": 33.307,
+"mean_abs_z": 2.606,
+"total_abs_error": 8193.507,
 "avoidable_n": 11,
-"over_n": 207,
+"over_n": 227,
 "categories": {
 "Unexpected inactive": 51,
-"Game script": 39,
-"Quarterback change": 27,
-"Variance": 21,
-"Blowout": 16,
-"Target redistribution": 14,
-"Garbage time": 13,
+"Game script": 42,
+"Quarterback change": 29,
+"Variance": 24,
+"Blowout": 18,
+"Garbage time": 17,
+"Target redistribution": 16,
 "Role change": 10,
-"Explosive plays": 8,
-"Overtime": 7,
-"Turnovers": 7,
+"Overtime": 9,
+"Explosive plays": 9,
+"Turnovers": 8,
 "Unexpected injury": 5,
 "Depth chart error": 3,
 "Unknown": 3,
@@ -382760,49 +382519,49 @@
 }
 },
 "TE": {
-"n": 101,
-"share": 0.1059,
-"mean_abs_error": 25.346,
-"mean_abs_z": 2.264,
-"total_abs_error": 2559.918,
+"n": 105,
+"share": 0.1024,
+"mean_abs_error": 25.64,
+"mean_abs_z": 2.254,
+"total_abs_error": 2692.182,
 "avoidable_n": 4,
-"over_n": 90,
+"over_n": 94,
 "categories": {
 "Unexpected inactive": 25,
 "Game script": 19,
-"Variance": 10,
+"Variance": 12,
 "Target redistribution": 9,
-"Blowout": 8,
+"Blowout": 9,
 "Overtime": 8,
 "Quarterback change": 6,
 "Explosive plays": 4,
+"Garbage time": 4,
 "Turnovers": 3,
-"Garbage time": 3,
 "Role change": 2,
 "Unexpected injury": 2,
 "Depth chart error": 2
 }
 },
 "WR": {
-"n": 243,
-"share": 0.2547,
-"mean_abs_error": 34.828,
-"mean_abs_z": 2.21,
-"total_abs_error": 8463.084,
-"avoidable_n": 7,
-"over_n": 220,
+"n": 261,
+"share": 0.2546,
+"mean_abs_error": 34.67,
+"mean_abs_z": 2.195,
+"total_abs_error": 9048.779,
+"avoidable_n": 10,
+"over_n": 235,
 "categories": {
-"Game script": 43,
-"Unexpected inactive": 40,
-"Blowout": 23,
+"Game script": 44,
+"Unexpected inactive": 41,
+"Blowout": 27,
+"Quarterback change": 22,
 "Garbage time": 19,
+"Target redistribution": 19,
 "Explosive plays": 18,
-"Quarterback change": 18,
-"Target redistribution": 17,
-"Overtime": 15,
-"Variance": 15,
+"Variance": 18,
+"Overtime": 17,
 "Role change": 12,
-"Turnovers": 10,
+"Turnovers": 11,
 "Unexpected injury": 9,
 "Depth chart error": 2,
 "Unknown": 2
@@ -382812,18 +382571,18 @@
 "priorities": [
 {
 "category": "Unexpected inactive",
-"total_abs_error": 6077.553,
-"share_of_total_abs_error": 0.2097,
-"total_abs_z": 504.224,
-"n": 232,
+"total_abs_error": 6080.486,
+"share_of_total_abs_error": 0.1962,
+"total_abs_z": 505.735,
+"n": 233,
 "avoidable_n": 0,
-"mean_abs_z": 2.173,
+"mean_abs_z": 2.171,
 "by_market_abs_error": {
 "receiving_yards": 3447.264,
 "rushing_yards": 1322.025,
 "passing_yards": 548.57,
 "passing_attempts": 297.299,
-"receptions": 265.561,
+"receptions": 268.494,
 "passing_completions": 159.128,
 "passing_tds": 27.197,
 "interceptions": 10.509
@@ -382831,109 +382590,109 @@
 },
 {
 "category": "Game script",
-"total_abs_error": 4968.159,
-"share_of_total_abs_error": 0.1714,
-"total_abs_z": 481.182,
-"n": 185,
+"total_abs_error": 5358.932,
+"share_of_total_abs_error": 0.1729,
+"total_abs_z": 521.069,
+"n": 202,
 "avoidable_n": 0,
-"mean_abs_z": 2.601,
+"mean_abs_z": 2.58,
 "by_market_abs_error": {
-"receiving_yards": 2014.911,
-"rushing_yards": 1080.898,
-"passing_yards": 1039.945,
-"passing_attempts": 339.297,
-"receptions": 231.844,
-"passing_completions": 221.437,
-"passing_tds": 18.783,
-"interceptions": 13.241,
+"receiving_yards": 2098.576,
+"passing_yards": 1185.725,
+"rushing_yards": 1116.0,
+"passing_attempts": 413.798,
+"passing_completions": 256.204,
+"receptions": 245.494,
+"passing_tds": 20.436,
+"interceptions": 14.896,
 "rushing_attempts": 7.803
 }
 },
 {
 "category": "Quarterback change",
-"total_abs_error": 3108.963,
-"share_of_total_abs_error": 0.1073,
-"total_abs_z": 197.076,
-"n": 75,
-"avoidable_n": 17,
-"mean_abs_z": 2.628,
+"total_abs_error": 3554.195,
+"share_of_total_abs_error": 0.1147,
+"total_abs_z": 225.366,
+"n": 87,
+"avoidable_n": 20,
+"mean_abs_z": 2.59,
 "by_market_abs_error": {
-"receiving_yards": 1121.007,
-"passing_yards": 1063.142,
-"rushing_yards": 639.118,
-"passing_attempts": 114.665,
-"passing_completions": 91.821,
-"receptions": 72.623,
-"interceptions": 3.305,
+"passing_yards": 1254.087,
+"receiving_yards": 1186.607,
+"rushing_yards": 747.521,
+"passing_attempts": 153.758,
+"passing_completions": 121.632,
+"receptions": 81.917,
+"interceptions": 5.391,
 "passing_tds": 3.282
 }
 },
 {
 "category": "Blowout",
-"total_abs_error": 2939.502,
-"share_of_total_abs_error": 0.1014,
-"total_abs_z": 169.853,
-"n": 71,
+"total_abs_error": 3159.11,
+"share_of_total_abs_error": 0.1019,
+"total_abs_z": 190.327,
+"n": 81,
 "avoidable_n": 0,
-"mean_abs_z": 2.392,
+"mean_abs_z": 2.35,
 "by_market_abs_error": {
-"receiving_yards": 1630.289,
+"receiving_yards": 1764.255,
+"rushing_yards": 592.473,
 "passing_yards": 571.318,
-"rushing_yards": 536.264,
-"passing_attempts": 67.074,
+"passing_attempts": 76.715,
+"receptions": 73.188,
 "passing_completions": 62.884,
-"receptions": 56.951,
-"passing_tds": 12.337,
-"interceptions": 2.385
+"passing_tds": 14.379,
+"interceptions": 3.898
 }
 },
 {
 "category": "Explosive plays",
-"total_abs_error": 2100.298,
-"share_of_total_abs_error": 0.0725,
-"total_abs_z": 101.446,
-"n": 35,
+"total_abs_error": 2134.682,
+"share_of_total_abs_error": 0.0689,
+"total_abs_z": 104.03,
+"n": 36,
 "avoidable_n": 0,
-"mean_abs_z": 2.898,
+"mean_abs_z": 2.89,
 "by_market_abs_error": {
 "receiving_yards": 1615.352,
-"rushing_yards": 324.457,
+"rushing_yards": 358.841,
 "passing_yards": 160.489
 }
 },
 {
 "category": "Variance",
-"total_abs_error": 1575.702,
-"share_of_total_abs_error": 0.0544,
-"total_abs_z": 161.083,
-"n": 83,
+"total_abs_error": 2022.542,
+"share_of_total_abs_error": 0.0653,
+"total_abs_z": 179.337,
+"n": 93,
 "avoidable_n": 0,
-"mean_abs_z": 1.941,
+"mean_abs_z": 1.928,
 "by_market_abs_error": {
-"receiving_yards": 719.685,
-"rushing_yards": 370.989,
+"receiving_yards": 1044.516,
+"rushing_yards": 486.841,
 "passing_yards": 298.691,
-"receptions": 79.036,
+"receptions": 82.234,
 "passing_completions": 38.259,
 "passing_attempts": 34.162,
-"passing_tds": 25.963,
-"interceptions": 8.917
+"passing_tds": 27.47,
+"interceptions": 10.369
 }
 },
 {
 "category": "Overtime",
-"total_abs_error": 1481.612,
-"share_of_total_abs_error": 0.0511,
-"total_abs_z": 141.16,
-"n": 51,
+"total_abs_error": 1554.986,
+"share_of_total_abs_error": 0.0502,
+"total_abs_z": 149.31,
+"n": 55,
 "avoidable_n": 0,
-"mean_abs_z": 2.768,
+"mean_abs_z": 2.715,
 "by_market_abs_error": {
-"receiving_yards": 712.253,
+"receiving_yards": 780.535,
 "passing_yards": 384.872,
 "rushing_yards": 129.264,
 "passing_attempts": 97.813,
-"receptions": 84.123,
+"receptions": 89.215,
 "passing_completions": 63.333,
 "passing_tds": 6.175,
 "interceptions": 3.779
@@ -382942,7 +382701,7 @@
 {
 "category": "Unexpected injury",
 "total_abs_error": 1371.819,
-"share_of_total_abs_error": 0.0473,
+"share_of_total_abs_error": 0.0443,
 "total_abs_z": 96.549,
 "n": 39,
 "avoidable_n": 9,
@@ -382959,41 +382718,59 @@
 },
 {
 "category": "Garbage time",
-"total_abs_error": 1223.056,
-"share_of_total_abs_error": 0.0422,
-"total_abs_z": 116.945,
-"n": 46,
+"total_abs_error": 1327.718,
+"share_of_total_abs_error": 0.0428,
+"total_abs_z": 137.428,
+"n": 53,
 "avoidable_n": 0,
-"mean_abs_z": 2.542,
+"mean_abs_z": 2.593,
 "by_market_abs_error": {
-"receiving_yards": 794.321,
+"receiving_yards": 866.519,
 "rushing_yards": 293.465,
-"receptions": 63.823,
-"passing_attempts": 61.616,
-"passing_completions": 9.831
+"receptions": 76.933,
+"passing_attempts": 72.349,
+"passing_completions": 18.452
 }
 },
 {
 "category": "Target redistribution",
-"total_abs_error": 1136.877,
-"share_of_total_abs_error": 0.0392,
-"total_abs_z": 102.001,
-"n": 40,
+"total_abs_error": 1270.107,
+"share_of_total_abs_error": 0.041,
+"total_abs_z": 113.517,
+"n": 44,
 "avoidable_n": 0,
-"mean_abs_z": 2.55,
+"mean_abs_z": 2.58,
 "by_market_abs_error": {
-"receiving_yards": 1027.656,
-"receptions": 109.221
+"receiving_yards": 1154.742,
+"receptions": 115.365
+}
+},
+{
+"category": "Turnovers",
+"total_abs_error": 1148.166,
+"share_of_total_abs_error": 0.037,
+"total_abs_z": 92.235,
+"n": 39,
+"avoidable_n": 0,
+"mean_abs_z": 2.365,
+"by_market_abs_error": {
+"receiving_yards": 548.284,
+"rushing_yards": 526.775,
+"receptions": 28.429,
+"passing_attempts": 21.494,
+"passing_completions": 11.753,
+"passing_tds": 9.021,
+"interceptions": 2.41
 }
 },
 {
 "category": "Role change",
-"total_abs_error": 1045.389,
-"share_of_total_abs_error": 0.0361,
-"total_abs_z": 72.907,
-"n": 31,
+"total_abs_error": 1047.133,
+"share_of_total_abs_error": 0.0338,
+"total_abs_z": 74.79,
+"n": 32,
 "avoidable_n": 0,
-"mean_abs_z": 2.352,
+"mean_abs_z": 2.337,
 "by_market_abs_error": {
 "receiving_yards": 389.721,
 "passing_yards": 367.054,
@@ -383001,46 +382778,28 @@
 "passing_attempts": 50.631,
 "receptions": 43.036,
 "passing_completions": 33.555,
-"passing_tds": 1.563
-}
-},
-{
-"category": "Turnovers",
-"total_abs_error": 995.475,
-"share_of_total_abs_error": 0.0343,
-"total_abs_z": 84.655,
-"n": 36,
-"avoidable_n": 0,
-"mean_abs_z": 2.352,
-"by_market_abs_error": {
-"receiving_yards": 548.284,
-"rushing_yards": 389.161,
-"receptions": 24.42,
-"passing_completions": 11.753,
-"passing_attempts": 10.426,
-"passing_tds": 9.021,
-"interceptions": 2.41
+"passing_tds": 3.307
 }
 },
 {
 "category": "Unknown",
-"total_abs_error": 633.641,
-"share_of_total_abs_error": 0.0219,
-"total_abs_z": 89.29,
-"n": 19,
+"total_abs_error": 636.021,
+"share_of_total_abs_error": 0.0205,
+"total_abs_z": 92.347,
+"n": 20,
 "avoidable_n": 0,
-"mean_abs_z": 4.699,
+"mean_abs_z": 4.617,
 "by_market_abs_error": {
 "rushing_yards": 395.297,
 "receiving_yards": 219.433,
 "receptions": 15.227,
-"interceptions": 3.684
+"interceptions": 6.064
 }
 },
 {
 "category": "Carry redistribution",
 "total_abs_error": 178.178,
-"share_of_total_abs_error": 0.0061,
+"share_of_total_abs_error": 0.0057,
 "total_abs_z": 25.968,
 "n": 4,
 "avoidable_n": 0,
@@ -383052,7 +382811,7 @@
 {
 "category": "Depth chart error",
 "total_abs_error": 151.436,
-"share_of_total_abs_error": 0.0052,
+"share_of_total_abs_error": 0.0049,
 "total_abs_z": 18.459,
 "n": 7,
 "avoidable_n": 7,
@@ -383768,6 +383527,40 @@
 "mode": "LIVE"
 },
 {
+"game_id": "2026_12_CHI_DET",
+"season": 2026,
+"week": 12,
+"entity_id": "00-0036275",
+"player_name": "D.Swift",
+"team": "CHI",
+"position": "RB",
+"market": "receiving_yards",
+"expected": 13.335,
+"actual": 97.0,
+"error": 83.665,
+"z": 6.179,
+"sd": 13.54,
+"primary_reason": "Game script",
+"secondary_reason": null,
+"evidence": {
+"primary": {
+"team_plays": 73.0,
+"plays_dev": 0.129,
+"pass_rate": 0.685,
+"pass_rate_dev": 0.09,
+"proe": 3.464
+},
+"sd_source": "projection",
+"played": 1,
+"injury_state": "CHI:Questionable=3;DET:IR=1;DET:Questionable=5"
+},
+"model_version": "game-ridge-v1-2018-2026-202609151720",
+"feature_version": "team-v1/player-v1",
+"data_available_before_kickoff": "2026-11-24T15:22:47Z",
+"avoidable": false,
+"mode": "LIVE"
+},
+{
 "game_id": "2026_10_SF_DAL",
 "season": 2026,
 "week": 10,
@@ -383959,40 +383752,6 @@
 "data_available_before_kickoff": "2026-09-25T09:48:06Z",
 "avoidable": false,
 "mode": "LIVE"
-},
-{
-"game_id": "2026_09_TB_CHI",
-"season": 2026,
-"week": 9,
-"entity_id": "00-0039918",
-"player_name": "C.Williams",
-"team": "CHI",
-"position": "QB",
-"market": "interceptions",
-"expected": 0.409,
-"actual": 4.0,
-"error": 3.591,
-"z": 5.587,
-"sd": 0.643,
-"primary_reason": "Game script",
-"secondary_reason": null,
-"evidence": {
-"primary": {
-"team_plays": 58.0,
-"plays_dev": -0.185,
-"pass_rate": 0.707,
-"pass_rate_dev": 0.153,
-"proe": 9.078
-},
-"sd_source": "projection",
-"played": 1,
-"injury_state": "CHI:IR=2;CHI:Questionable=3;TB:IR=2;TB:Out=1;TB:Questionable=1"
-},
-"model_version": "game-ridge-v1-2018-2026-202609151720",
-"feature_version": "team-v1/player-v1",
-"data_available_before_kickoff": "2026-11-05T01:06:17Z",
-"avoidable": false,
-"mode": "LIVE"
 }
 ],
 "not_measurable": {
@@ -384002,19 +383761,19 @@
 },
 "sources": {
 "games": 272,
-"team_game_stats": 326,
-"player_game_stats": 3187,
-"injuries": 7748,
-"weather_observations": 837,
+"team_game_stats": 356,
+"player_game_stats": 3472,
+"injuries": 7983,
+"weather_observations": 1780,
 "depth_chart_snapshots": 1,
 "pbp_garbage_time": "cached play-by-play",
 "market_mae_proxy_from": "none",
-"rows_evaluated": 10626
+"rows_evaluated": 11710
 },
 "skipped": {
-"binary_market": 2250,
+"binary_market": 2509,
 "no_game": 0,
-"no_sd": 7
+"no_sd": 9
 }
 },
 "explain_meta": {
@@ -389856,7 +389615,7 @@
 "season": 2026,
 "method": "Opponent-adjusted EPA/play allowed: ridge regression (lambda=40) on offense + defense indicators. Regular season; garbage time (win prob <5% or >95%), kneels, spikes and 2-pt tries excluded. Rush = designed runs; pass = dropbacks incl. sacks and scrambles. Rank 1 = toughest of 32.",
 "source": "nflverse play_by_play_2026",
-"generated_at": "2026-11-30T22:59:50Z",
+"generated_at": "2026-12-01T00:15:00Z",
 "backtest": {
 "generated": "2026-10-30",
 "script": "scripts/research/defense_matchup_backtest.py",
@@ -390598,189 +390357,41 @@
 "weekly_eval": {
 "latest": {
 "season": 2026,
-"week": 11,
-"status": "OK",
-"generated_at": "2026-11-24T21:15:46Z",
+"week": 12,
+"status": "INSUFFICIENT DATA",
+"generated_at": "2026-12-01T00:10:45Z",
 "mode": "LIVE",
-"rows_projected": 128,
-"rows_dnp": 54,
-"dnp_rate": 0.4219,
-"by_market": {
-"receptions": {
-"n": 15,
-"mae": 1.652,
-"bias": -0.3969,
-"rmse": 2.3282,
-"coverage_80": 0.8,
-"mean_pred": 2.7364,
-"mean_actual": 3.1333
-},
-"targets": {
-"n": 15,
-"mae": 1.9658,
-"bias": -0.5959,
-"rmse": 2.6791,
-"coverage_80": 0.7333,
-"mean_pred": 3.8707,
-"mean_actual": 4.4667
-},
-"receiving_yards": {
-"n": 15,
-"mae": 28.4159,
-"bias": -7.6414,
-"rmse": 39.1269,
-"coverage_80": 0.7333,
-"mean_pred": 29.4253,
-"mean_actual": 37.0667
-},
-"rushing_yards": {
-"n": 9,
-"mae": 15.7804,
-"bias": -4.3934,
-"rmse": 25.4076,
-"coverage_80": 0.7778,
-"mean_pred": 15.8289,
-"mean_actual": 20.2222
-},
-"rushing_attempts": {
-"n": 6,
-"mae": 2.798,
-"bias": -0.3946,
-"rmse": 3.7301,
-"coverage_80": 0.6667,
-"mean_pred": 6.1054,
-"mean_actual": 6.5
-},
-"rush_rec_yards": {
-"n": 4,
-"status": "INSUFFICIENT DATA"
-},
-"passing_yards": {
-"n": 2,
-"status": "INSUFFICIENT DATA"
-},
-"passing_attempts": {
-"n": 2,
-"status": "INSUFFICIENT DATA"
-},
-"passing_completions": {
-"n": 2,
-"status": "INSUFFICIENT DATA"
-},
-"passing_tds": {
-"n": 2,
-"status": "INSUFFICIENT DATA"
-},
-"interceptions": {
-"n": 2,
-"status": "INSUFFICIENT DATA"
-}
-},
-"by_position": {
-"WR": {
-"n": 27,
-"mae": 10.2749,
-"bias": 2.0113,
-"rmse": 23.2526,
-"coverage_80": 0.8889,
-"mean_pred": 14.5298,
-"mean_actual": 12.5185
-},
-"RB": {
-"n": 12,
-"mae": 9.9797,
-"bias": -8.7488,
-"rmse": 14.3106,
-"coverage_80": 0.8333,
-"mean_pred": 13.9178,
-"mean_actual": 22.6667
-},
-"TE": {
-"n": 9,
-"mae": 10.8672,
-"bias": -9.9453,
-"rmse": 21.1603,
-"coverage_80": 0.6667,
-"mean_pred": 9.3881,
-"mean_actual": 19.3333
-},
-"QB": {
-"n": 14,
-"mae": 11.4163,
-"bias": -10.775,
-"rmse": 22.5124,
-"coverage_80": 0.8571,
-"mean_pred": 44.725,
-"mean_actual": 55.5
-},
-"HB": {
-"n": 12,
-"mae": 20.1126,
-"bias": -3.538,
-"rmse": 32.4618,
-"coverage_80": 0.5,
-"mean_pred": 21.3786,
-"mean_actual": 24.9167
-}
-},
-"confidence_buckets": {
-"65+": {
-"n": 30,
-"mae": 13.1854,
-"bias": 1.9336,
-"rmse": 23.5197,
-"coverage_80": 0.8333,
-"mean_pred": 37.7336,
-"mean_actual": 35.8
-},
-"45-65": {
-"n": 32,
-"mae": 11.1757,
-"bias": -9.8129,
-"rmse": 24.5259,
-"coverage_80": 0.75,
-"mean_pred": 9.5308,
-"mean_actual": 19.3438
-},
-"30-45": {
-"n": 8,
-"mae": 16.9099,
-"bias": -10.5744,
-"rmse": 24.8342,
-"coverage_80": 0.625,
-"mean_pred": 9.4256,
-"mean_actual": 20.0
-},
-"0-30": {
-"n": 4,
-"status": "INSUFFICIENT DATA"
-}
-},
+"rows_projected": 0,
+"rows_dnp": 0,
+"dnp_rate": null,
+"by_market": {},
+"by_position": {},
+"confidence_buckets": {},
 "pit_histogram": {
 "bins": 10,
 "counts": [
-2,
-12,
-4,
-2,
-1,
-13,
-8,
-8,
-4,
-11
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
 ],
-"n": 65,
+"n": 0,
 "note": "flat \u21d2 projected distributions are calibrated; U-shape \u21d2 too narrow; hump \u21d2 too wide"
 },
 "games": {
 "n_margin": 0,
 "margin_mae": null,
 "margin_bias": null,
-"total_mae": 12.7179,
+"total_mae": null,
 "brier_home": null
 },
-"model_version": "game-ridge-v1-2018-2026-202609151720",
+"model_version": null,
 "note": "Evaluates the projection revision current at grading time against box scores; earlier revisions are retained in store/projections."
 },
 "history": [
@@ -390794,6 +390405,17 @@
 "rec_yds_mae": 19.0457,
 "rec_yds_cov": 0.8125,
 "rush_att_bias": -1.0541
+},
+{
+"season": 2026,
+"week": 12,
+"rows": 0,
+"dnp_rate": null,
+"margin_mae": null,
+"brier_home": null,
+"rec_yds_mae": null,
+"rec_yds_cov": null,
+"rush_att_bias": null
 }
 ]
 },
@@ -422522,12 +422144,17 @@ null,
 "2026-11-30T16:22:33Z",
 null,
 158
+],
+[
+"2026-12-01T00:10:04Z",
+null,
+155
 ]
 ],
 "current": {
 "line": null,
-"price": 158,
-"at": "2026-11-30T16:22:33Z"
+"price": 155,
+"at": "2026-12-01T00:10:04Z"
 }
 },
 "2026_12_CAR_TB|moneyline|TB|home|draft kings@espn": {
@@ -422601,12 +422228,17 @@ null,
 "2026-11-30T16:22:33Z",
 null,
 -188
+],
+[
+"2026-12-01T00:10:04Z",
+null,
+-184
 ]
 ],
 "current": {
 "line": null,
-"price": -188,
-"at": "2026-11-30T16:22:33Z"
+"price": -184,
+"at": "2026-12-01T00:10:04Z"
 }
 },
 "2026_12_CAR_TB|spread|CAR|away|draft kings@espn": {
@@ -422645,12 +422277,17 @@ null,
 "2026-11-30T07:58:02Z",
 3.5,
 -114
+],
+[
+"2026-12-01T00:10:04Z",
+3.5,
+-121
 ]
 ],
 "current": {
 "line": 3.5,
-"price": -114,
-"at": "2026-11-30T07:58:02Z"
+"price": -121,
+"at": "2026-12-01T00:10:04Z"
 }
 },
 "2026_12_CAR_TB|spread|TB|home|draft kings@espn": {
@@ -422689,12 +422326,17 @@ null,
 "2026-11-30T07:58:02Z",
 -3.5,
 -105
+],
+[
+"2026-12-01T00:10:04Z",
+-3.5,
+101
 ]
 ],
 "current": {
 "line": -3.5,
-"price": -105,
-"at": "2026-11-30T07:58:02Z"
+"price": 101,
+"at": "2026-12-01T00:10:04Z"
 }
 },
 "2026_12_CAR_TB|total|2026_12_CAR_TB|over|draft kings@espn": {
@@ -422723,12 +422365,17 @@ null,
 "2026-11-30T07:58:02Z",
 43.5,
 -114
+],
+[
+"2026-12-01T00:10:04Z",
+43.5,
+-110
 ]
 ],
 "current": {
 "line": 43.5,
-"price": -114,
-"at": "2026-11-30T07:58:02Z"
+"price": -110,
+"at": "2026-12-01T00:10:04Z"
 }
 },
 "2026_12_CAR_TB|total|2026_12_CAR_TB|under|draft kings@espn": {
@@ -422757,12 +422404,17 @@ null,
 "2026-11-30T07:58:02Z",
 43.5,
 -105
+],
+[
+"2026-12-01T00:10:04Z",
+43.5,
+-109
 ]
 ],
 "current": {
 "line": 43.5,
-"price": -105,
-"at": "2026-11-30T07:58:02Z"
+"price": -109,
+"at": "2026-12-01T00:10:04Z"
 }
 },
 "2026_12_CHI_DET|moneyline|CHI|away|draft kings@espn": {
@@ -427177,7 +426829,7 @@ null,
 }
 ],
 "missing_credentials": [],
-"checked_at": "2026-11-30T22:59:51Z"
+"checked_at": "2026-12-01T00:15:01Z"
 },
 "model_changelog": [
 {
@@ -720952,7 +720604,7 @@ null,
 "complete": true
 },
 "published": true,
-"graded_at": "2026-11-30T22:53:14Z",
+"graded_at": "2026-12-01T00:10:19Z",
 "grading_policy_version": 2,
 "corrections": [
 {
@@ -736756,7 +736408,7 @@ null,
 "complete": false
 },
 "published": false,
-"graded_at": "2026-11-30T22:53:11Z",
+"graded_at": "2026-12-01T00:10:16Z",
 "grading_policy_version": 2,
 "corrections": [
 {
@@ -754583,7 +754235,7 @@ null,
 }
 }
 ],
-"generated_at": "2026-11-30T22:59:55Z"
+"generated_at": "2026-12-01T00:15:06Z"
 },
 "audit_shadows": {
 "season": 2026,
@@ -754760,7 +754412,7 @@ null,
 },
 "ticket_history_capture": {
 "pending": 0,
-"frozen": 2,
+"frozen": 0,
 "skipped_locked_without_pending": 0,
 "dropped_superseded": 0,
 "week_started": 1
@@ -754811,7 +754463,7 @@ null,
 "results_detail": {
 "version": 1,
 "season": 2026,
-"generated_at": "2026-11-30T22:59:56Z",
+"generated_at": "2026-12-01T00:15:08Z",
 "props": [
 {
 "game_id": "2026_12_CAR_TB",
@@ -954248,13 +953900,13 @@ null,
 "projection": 0.6368,
 "actual": null,
 "result": "PENDING",
-"reason": null
+"reason": "game not final"
 }
 ],
 "low_confidence": true,
 "result": "PENDING",
 "reduced": false,
-"stored_result": null,
+"stored_result": "PENDING",
 "result_mismatch": false,
 "legs_won": 0,
 "legs_lost": 0,
@@ -954304,7 +953956,7 @@ null,
 "projection": null,
 "actual": null,
 "result": "PENDING",
-"reason": null
+"reason": "game not final"
 },
 {
 "key": "2026_12_CAR_TB|00-0036555|anytime_td|yes|0.5",
@@ -954322,12 +953974,12 @@ null,
 "projection": null,
 "actual": null,
 "result": "PENDING",
-"reason": null
+"reason": "game not final"
 }
 ],
 "result": "PENDING",
 "reduced": false,
-"stored_result": null,
+"stored_result": "PENDING",
 "result_mismatch": false,
 "legs_won": 0,
 "legs_lost": 0,
@@ -1034347,8 +1033999,8 @@ null,
 "canonical_identity": "game_id | player_id | market | side | line (milestone T+ = OVER T-0.5)"
 },
 "research_board_capture": {
-"games_frozen": 1,
-"props": 392
+"games_frozen": 0,
+"props": 0
 },
 "pnl": {
 "season": 2026,
