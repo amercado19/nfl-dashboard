@@ -1,9 +1,9 @@
 {
  "ok": true,
- "verified_at": "2026-12-07T16:27:35Z",
+ "verified_at": "2026-12-07T21:52:40Z",
  "site": "site",
- "build_id": "28cfcea8b27e",
- "version": "nfl-picks 0.56.2",
+ "build_id": "7900e42f9bd6",
+ "version": "nfl-picks 0.56.3",
  "checks": 198,
  "failed": []
 }
