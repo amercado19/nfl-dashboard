@@ -1,13 +1,13 @@
 {
 "version": "nfl-picks 0.62.3",
-"generated_at": "2026-12-28T20:32:47Z",
+"generated_at": "2026-12-28T21:43:51Z",
 "season": 2026,
 "week": 16,
 "game_type": "REG",
 "deploy": {
 "version": "nfl-picks 0.62.3",
-"commit": "4f612b56bf34",
-"built_at": "2026-12-28T20:32:47Z",
+"commit": "1df2cdd3d5ed",
+"built_at": "2026-12-28T21:43:51Z",
 "repo_url": "https://github.com/amercado19/nfl-pipeline",
 "issues_url": "https://github.com/amercado19/nfl-pipeline/issues/new/choose",
 "actions_url": "https://github.com/amercado19/nfl-pipeline/actions",
@@ -32,7 +32,7 @@
 "game_lines": {
 "label": "Game lines (free ESPN/DK)",
 "state": "LIVE",
-"detail": "1080 rows, last 2026-12-28T20:19:01Z"
+"detail": "1080 rows, last 2026-12-28T21:35:06Z"
 },
 "prop_odds": {
 "label": "Player prop odds (Odds API)",
@@ -1244,73 +1244,73 @@
 ],
 "freshness": {
 "schedule": {
-"last": "2026-12-28T20:19:01Z",
-"age_hours": 0.2,
+"last": "2026-12-28T21:35:06Z",
+"age_hours": 0.1,
 "stale": false
 },
 "rosters": {
 "last": "2026-12-28T20:18:23Z",
-"age_hours": 0.2,
+"age_hours": 1.4,
 "stale": false
 },
 "depth": {
 "last": "2026-12-23T17:36:05Z",
-"age_hours": 122.9,
+"age_hours": 124.1,
 "stale": true
 },
 "injuries": {
 "last": "2026-12-28T20:18:25Z",
-"age_hours": 0.2,
+"age_hours": 1.4,
 "stale": false
 },
 "news": {
 "last": "2026-12-28T20:18:27Z",
-"age_hours": 0.2,
+"age_hours": 1.4,
 "stale": false
 },
 "odds": {
-"last": "2026-12-28T20:18:55Z",
-"age_hours": 0.2,
+"last": "2026-12-28T21:34:55Z",
+"age_hours": 0.1,
 "stale": false
 },
 "futures": {
 "last": "2026-12-22T19:21:19Z",
-"age_hours": 145.2,
+"age_hours": 146.3,
 "stale": false
 },
 "weather": {
 "last": "2026-12-28T20:18:32Z",
-"age_hours": 0.2,
+"age_hours": 1.4,
 "stale": false
 },
 "stats": {
-"last": "2026-12-28T20:19:01Z",
-"age_hours": 0.2,
+"last": "2026-12-28T21:35:07Z",
+"age_hours": 0.1,
 "stale": false
 },
 "projections": {
-"last": "2026-12-28T20:19:27Z",
-"age_hours": 0.2,
+"last": "2026-12-28T21:36:54Z",
+"age_hours": 0.1,
 "stale": false
 },
 "season_sim": {
 "last": "2026-12-28T09:01:13Z",
-"age_hours": 11.5,
+"age_hours": 12.7,
 "stale": false
 },
 "transactions": {
 "last": "2026-12-28T20:18:26Z",
-"age_hours": 0.2,
+"age_hours": 1.4,
 "stale": false
 }
 },
 "alerts": [
-"depth: 123h old",
+"depth: 124h old",
 "odds: 2 conflicting duplicate(s), 26 current-line conflict(s), 838 closing-line conflict(s) \u2014 see duplicate_odds diagnostic",
 "WARN closing-line capture: 11 Official(s) in 8 game(s) kicked off in the last 48h with no FanDuel close captured (CLV coverage gap)"
 ],
 "workflow_runs": {
-"n_recorded": 822,
+"n_recorded": 823,
 "workflows": [
 {
 "workflow": "backtest-models",
@@ -1344,15 +1344,15 @@
 },
 {
 "workflow": "scheduler",
-"runs": 820,
+"runs": 821,
 "failures_14d": 0,
 "last": {
-"at": "2026-12-28T13:59:59Z",
+"at": "2026-12-28T20:36:34Z",
 "status": "success",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/52306878070",
-"duration_s": 815
+"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/52376111384",
+"duration_s": 1094
 },
-"last_success": "2026-12-28T13:59:59Z",
+"last_success": "2026-12-28T20:36:34Z",
 "last_failure": {
 "at": "2026-11-18T07:07:42Z",
 "url": "https://github.com/amercado19/nfl-pipeline/actions/runs/44255922496",
@@ -1369,7 +1369,7 @@
 ],
 "recent_failures": [],
 "currently_failing": [],
-"last_successful_run": "2026-12-28T13:59:59Z",
+"last_successful_run": "2026-12-28T20:36:34Z",
 "status": "ok",
 "note": "one row per GitHub Actions execution (scheduler + manual); written by the run-summary step before the store is committed"
 },
@@ -1380,7 +1380,7 @@
 "detail": "build ran inside GitHub Actions",
 "where": "https://github.com/amercado19/nfl-pipeline/actions",
 "health": "healthy",
-"health_detail": "probe 265 ms at 2026-12-28T13:57:32Z"
+"health_detail": "probe 275 ms at 2026-12-28T20:33:12Z"
 },
 {
 "name": "Database Connected",
@@ -1401,7 +1401,7 @@
 "closing-line value"
 ],
 "health": "healthy",
-"health_detail": "probe 153 ms at 2026-12-28T13:57:32Z"
+"health_detail": "probe 184 ms at 2026-12-28T20:33:12Z"
 },
 {
 "name": "Weather Provider",
@@ -1409,7 +1409,7 @@
 "detail": "Open-Meteo (no key required); last run 2026-12-28T20:18:32Z",
 "where": "no credential needed",
 "health": "healthy",
-"health_detail": "probe 115 ms at 2026-12-28T13:57:32Z"
+"health_detail": "probe 198 ms at 2026-12-28T20:33:12Z"
 },
 {
 "name": "News Provider",
@@ -1417,7 +1417,7 @@
 "detail": "ESPN / CBS / PFT RSS (no key required); last run 2026-12-28T20:18:27Z",
 "where": "no credential needed",
 "health": "healthy",
-"health_detail": "probe 57 ms at 2026-12-28T13:57:32Z"
+"health_detail": "probe 98 ms at 2026-12-28T20:33:12Z"
 },
 {
 "name": "Deployment Token",
@@ -1428,7 +1428,7 @@
 "automatic dashboard publish to amercado19/nfl-dashboard"
 ],
 "health": "healthy",
-"health_detail": "last publish succeeded at 2026-12-28T13:59:59Z"
+"health_detail": "last publish succeeded at 2026-12-28T20:36:34Z"
 },
 {
 "name": "Dashboard Publisher",
@@ -1436,49 +1436,25 @@
 "detail": "reusable workflow publishes site/ to amercado19/nfl-dashboard (GitHub Pages)",
 "where": "https://amercado19.github.io/nfl-dashboard/",
 "health": "healthy",
-"health_detail": "last publish succeeded at 2026-12-28T13:59:59Z"
+"health_detail": "last publish succeeded at 2026-12-28T20:36:34Z"
 }
 ],
 "provider_failures": [],
 "scheduler": {
 "phase_now": "game_day",
 "watchdog": {
-"last_expected_run_utc": "2026-12-28T19:15Z",
-"last_actual_start_utc": "2026-12-28T13:46Z",
+"last_expected_run_utc": "2026-12-28T21:15Z",
+"last_actual_start_utc": "2026-12-28T20:18Z",
 "window_hours": 26,
 "tolerances": {
 "delayed_after_min": 20,
 "missed_after_min": 90
 },
-"expected_firings": 44,
+"expected_firings": 45,
 "on_time": 1,
-"delayed": 3,
-"missed": 9,
+"delayed": 4,
+"missed": 8,
 "rows": [
-{
-"due_utc": "2026-12-27T20:30Z",
-"slot": "prekick_30m",
-"expected_to_run": false,
-"started_utc": null,
-"delay_min": null,
-"status": "SKIPPED_BY_GATE"
-},
-{
-"due_utc": "2026-12-27T20:40Z",
-"slot": "close_capture",
-"expected_to_run": false,
-"started_utc": null,
-"delay_min": null,
-"status": "SKIPPED_BY_GATE"
-},
-{
-"due_utc": "2026-12-27T20:52Z",
-"slot": "close_capture",
-"expected_to_run": false,
-"started_utc": null,
-"delay_min": null,
-"status": "SKIPPED_BY_GATE"
-},
 {
 "due_utc": "2026-12-27T21:15Z",
 "slot": "gameday_2h",
@@ -1653,7 +1629,7 @@
 "expected_to_run": true,
 "started_utc": null,
 "delay_min": null,
-"status": "MISSED_STALE"
+"status": "MISSED_RECOVERED"
 },
 {
 "due_utc": "2026-12-28T16:00Z",
@@ -1709,7 +1685,7 @@
 "expected_to_run": true,
 "started_utc": null,
 "delay_min": null,
-"status": "MISSED_STALE"
+"status": "MISSED_RECOVERED"
 },
 {
 "due_utc": "2026-12-28T17:30Z",
@@ -1739,9 +1715,9 @@
 "due_utc": "2026-12-28T19:15Z",
 "slot": "gameday_2h",
 "expected_to_run": true,
-"started_utc": null,
-"delay_min": null,
-"status": "PENDING"
+"started_utc": "2026-12-28T20:18Z",
+"delay_min": 63,
+"status": "DELAYED"
 },
 {
 "due_utc": "2026-12-28T19:40Z",
@@ -1749,7 +1725,7 @@
 "expected_to_run": false,
 "started_utc": null,
 "delay_min": null,
-"status": "PENDING"
+"status": "SKIPPED_BY_GATE"
 },
 {
 "due_utc": "2026-12-28T19:52Z",
@@ -1757,7 +1733,7 @@
 "expected_to_run": false,
 "started_utc": null,
 "delay_min": null,
-"status": "PENDING"
+"status": "SKIPPED_BY_GATE"
 },
 {
 "due_utc": "2026-12-28T20:00Z",
@@ -1765,7 +1741,7 @@
 "expected_to_run": false,
 "started_utc": null,
 "delay_min": null,
-"status": "PENDING"
+"status": "SKIPPED_BY_GATE"
 },
 {
 "due_utc": "2026-12-28T20:30Z",
@@ -1774,18 +1750,42 @@
 "started_utc": null,
 "delay_min": null,
 "status": "PENDING"
+},
+{
+"due_utc": "2026-12-28T20:40Z",
+"slot": "close_capture",
+"expected_to_run": false,
+"started_utc": null,
+"delay_min": null,
+"status": "PENDING"
+},
+{
+"due_utc": "2026-12-28T20:52Z",
+"slot": "close_capture",
+"expected_to_run": false,
+"started_utc": null,
+"delay_min": null,
+"status": "PENDING"
+},
+{
+"due_utc": "2026-12-28T21:15Z",
+"slot": "gameday_2h",
+"expected_to_run": true,
+"started_utc": null,
+"delay_min": null,
+"status": "PENDING"
 }
 ],
-"missed_stale": 2,
-"recovered": 7,
-"state": "MISSED_STALE",
+"missed_stale": 0,
+"recovered": 8,
+"state": "RECOVERED",
 "note": "GitHub Actions cron is best-effort: events routinely arrive late and are sometimes skipped under load. A MISSED/DELAYED row here is a SCHEDULING problem (data goes stale until the next slot), never a pipeline failure \u2014 those are tracked separately from recorded run statuses."
 },
 "next_kick": "2026-12-29T01:15:00+00:00",
 "last_kick": "2026-12-28T01:20:00+00:00",
 "next_run": {
-"at_utc": "2026-12-28T21:15:00Z",
-"at_et": "Mon 2026-12-28 16:15 ET",
+"at_utc": "2026-12-28T23:15:00Z",
+"at_et": "Mon 2026-12-28 18:15 ET",
 "slot": "gameday_2h",
 "cron": "15 11,13,15,17,19,21,23 * 9-12,1-2 *",
 "group": "gameday_2h",
@@ -2777,7 +2777,7 @@
 "fanduel"
 ],
 "avg_confidence": 56.5,
-"last_refresh": "2026-12-28T20:19:27Z",
+"last_refresh": "2026-12-28T21:36:54Z",
 "production_model": "game-ridge-v1-2018-2026-202609151720",
 "week_accuracy": null,
 "season_accuracy": 0.451,
@@ -18430,7 +18430,7 @@
 "data_quality": 0.983,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "price": {
 "line": null,
 "price": -340,
@@ -18506,9 +18506,9 @@
 "games_min": 14.0
 },
 "prev": {
-"mean": 6.1748,
-"prob": 0.6821,
-"at": "2026-12-28T13:47:34Z"
+"mean": 6.8491,
+"prob": 0.7076,
+"at": "2026-12-28T20:19:27Z"
 }
 },
 {
@@ -18530,7 +18530,7 @@
 "data_quality": 0.983,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "price": {
 "line": null,
 "price": 275,
@@ -18564,9 +18564,9 @@
 "qb_notes": null,
 "features": null,
 "prev": {
-"mean": 6.1748,
-"prob": 0.3179,
-"at": "2026-12-28T13:47:34Z"
+"mean": 6.8491,
+"prob": 0.2924,
+"at": "2026-12-28T20:19:27Z"
 }
 },
 {
@@ -18588,7 +18588,7 @@
 "data_quality": 0.983,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "price": {
 "line": -7.0,
 "price": -105,
@@ -18622,9 +18622,9 @@
 "qb_notes": null,
 "features": null,
 "prev": {
-"mean": 6.1748,
-"prob": 0.4958,
-"at": "2026-12-28T13:47:34Z"
+"mean": 6.8491,
+"prob": 0.4944,
+"at": "2026-12-28T20:19:27Z"
 }
 },
 {
@@ -18646,7 +18646,7 @@
 "data_quality": 0.983,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "price": {
 "line": 7.0,
 "price": -115,
@@ -18680,9 +18680,9 @@
 "qb_notes": null,
 "features": null,
 "prev": {
-"mean": 6.1748,
-"prob": 0.5042,
-"at": "2026-12-28T13:47:34Z"
+"mean": 6.8491,
+"prob": 0.5056,
+"at": "2026-12-28T20:19:27Z"
 }
 },
 {
@@ -18704,7 +18704,7 @@
 "data_quality": 0.983,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "price": {
 "line": 50.5,
 "price": -105,
@@ -18738,9 +18738,9 @@
 "qb_notes": null,
 "features": null,
 "prev": {
-"mean": 50.7562,
-"prob": 0.5038,
-"at": "2026-12-28T13:47:34Z"
+"mean": 50.5423,
+"prob": 0.5139,
+"at": "2026-12-28T20:19:27Z"
 }
 },
 {
@@ -18762,7 +18762,7 @@
 "data_quality": 0.983,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "price": {
 "line": 50.5,
 "price": -115,
@@ -18796,9 +18796,9 @@
 "qb_notes": null,
 "features": null,
 "prev": {
-"mean": 50.7562,
-"prob": 0.5038,
-"at": "2026-12-28T13:47:34Z"
+"mean": 50.5423,
+"prob": 0.5139,
+"at": "2026-12-28T20:19:27Z"
 }
 },
 {
@@ -18820,7 +18820,7 @@
 "data_quality": 0.983,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "price": {},
 "edge": null,
 "ev": null,
@@ -18843,9 +18843,9 @@
 "qb_notes": null,
 "features": null,
 "prev": {
-"mean": 28.4655,
+"mean": 28.6957,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 }
 },
 {
@@ -18867,7 +18867,7 @@
 "data_quality": 0.983,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "price": {},
 "edge": null,
 "ev": null,
@@ -18890,9 +18890,9 @@
 "qb_notes": null,
 "features": null,
 "prev": {
-"mean": 22.2907,
+"mean": 21.8466,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 }
 }
 ],
@@ -18916,7 +18916,7 @@
 "regime_support": "PARTIAL",
 "regime_why": "in-season regime but thin calibration bucket",
 "signal_cluster_id": "2026_16_NYG_DET:NYG:rush:over",
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "confidence": 73.5,
 "why": [
 [
@@ -18985,7 +18985,7 @@
 "regime_support": null,
 "regime_why": null,
 "signal_cluster_id": "2026_16_NYG_DET:NYG:pass:under",
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "confidence": 67.1,
 "why": [
 [
@@ -19054,7 +19054,7 @@
 "regime_support": null,
 "regime_why": null,
 "signal_cluster_id": "2026_16_NYG_DET:DET:pass:under",
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "confidence": 69.0,
 "why": [
 [
@@ -19492,45 +19492,45 @@
 "name": "Jahmyr Gibbs",
 "team": "DET",
 "position": "RB",
-"p": 0.1927
+"p": 0.2054
 },
 {
 "entity_id": "00-0040715",
 "name": "Cam Skattebo",
 "team": "NYG",
 "position": "RB",
-"p": 0.1279
+"p": 0.1213
 },
 {
 "entity_id": "00-0039337",
 "name": "Malik Nabers",
 "team": "NYG",
 "position": "WR",
-"p": 0.0909
+"p": 0.0844
 },
 {
 "entity_id": "00-0037838",
 "name": "Isaiah Likely",
 "team": "NYG",
 "position": "TE",
-"p": 0.0782
-},
-{
-"entity_id": "00-0037240",
-"name": "Jameson Williams",
-"team": "DET",
-"position": "WR",
-"p": 0.0738
+"p": 0.0752
 },
 {
 "entity_id": "00-0039065",
 "name": "Sam LaPorta",
 "team": "DET",
 "position": "TE",
-"p": 0.0721
+"p": 0.075
+},
+{
+"entity_id": "00-0037240",
+"name": "Jameson Williams",
+"team": "DET",
+"position": "WR",
+"p": 0.0737
 }
 ],
-"frozen_at": "2026-12-28T13:57:12Z",
+"frozen_at": "2026-12-28T20:32:49Z",
 "frozen_complete": true,
 "actual": null,
 "hit": null,
@@ -19736,13 +19736,13 @@
 "lock_time_utc": "2026-12-29T01:15:00Z",
 "state": "LIVE",
 "locked": false,
-"locked_at": "2026-12-28T20:32:49Z",
+"locked_at": "2026-12-28T21:43:53Z",
 "card_delayed": false,
-"source_age_min_at_lock": 282,
+"source_age_min_at_lock": 211,
 "source_max_age_min": 720,
 "source_stale_at_lock": false,
 "run_source": "ci",
-"run_id": "52376111384"
+"run_id": "52389233620"
 },
 "prop_coverage": {
 "picks": 1,
@@ -19868,7 +19868,7 @@
 "season": 2026,
 "week": 16,
 "game_type": "REG",
-"as_of": "2026-12-28T20:32:47Z",
+"as_of": "2026-12-28T21:43:51Z",
 "games": [
 {
 "game_id": "2026_16_HOU_PHI",
@@ -20402,7 +20402,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaicbot8qhzrvddilbtp",
 "opponent": "NYG",
@@ -20660,9 +20660,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 236.2918,
-"prob": 0.3513,
-"at": "2026-12-28T13:47:34Z"
+"mean": 236.4255,
+"prob": 0.3589,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -20676,7 +20676,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -20847,7 +20847,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaicbot8qhzrvddilbtp",
 "opponent": "NYG",
@@ -20910,9 +20910,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 31.0735,
-"prob": 0.3466,
-"at": "2026-12-28T13:47:34Z"
+"mean": 30.974,
+"prob": 0.3648,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -20926,7 +20926,7 @@
 "price": -103,
 "book": "draftkings",
 "novig": 0.4791,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -21034,7 +21034,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaicbot8qhzrvddilbtp",
 "opponent": "NYG",
@@ -21097,9 +21097,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 21.5197,
-"prob": 0.3824,
-"at": "2026-12-28T13:47:34Z"
+"mean": 21.5049,
+"prob": 0.3493,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -21113,7 +21113,7 @@
 "price": -125,
 "book": "draftkings",
 "novig": 0.5239,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -21229,7 +21229,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaicbot8qhzrvddilbtp",
 "opponent": "NYG",
@@ -21331,9 +21331,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 1.7672,
-"prob": 0.2072,
-"at": "2026-12-28T13:47:34Z"
+"mean": 1.7635,
+"prob": 0.2053,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -21347,7 +21347,7 @@
 "price": -215,
 "book": "fanduel",
 "novig": 0.6414,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -21477,7 +21477,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaicbot8qhzrvddilbtp",
 "opponent": "NYG",
@@ -21540,9 +21540,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 0.5195,
-"prob": 0.3467,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.5118,
+"prob": 0.346,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -21556,7 +21556,7 @@
 "price": -165,
 "book": "draftkings",
 "novig": 0.5878,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -21673,7 +21673,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaicbot8qhzrvddilbtp",
 "opponent": "NYG",
@@ -21823,9 +21823,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.8006,
-"prob": 0.0019,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.7636,
+"prob": 0.0024,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -21839,7 +21839,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -22002,7 +22002,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaicbot8qhzrvddilbtp",
 "opponent": "NYG",
@@ -22050,9 +22050,9 @@
 "raw_prob": 0.0351,
 "calibrated": true,
 "prev": {
-"mean": 0.0363,
-"prob": 0.0555,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0352,
+"prob": 0.0544,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -22066,7 +22066,7 @@
 "price": 950,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -22177,7 +22177,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaicbot8qhzrvddilbtp",
 "opponent": "NYG",
@@ -22195,9 +22195,9 @@
 "raw_prob": 0.5808,
 "calibrated": false,
 "prev": {
-"mean": 0.0363,
-"prob": 0.58,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0352,
+"prob": 0.5808,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -22285,7 +22285,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaicbot8qhzrvddilbtp",
 "opponent": "NYG",
@@ -22303,9 +22303,9 @@
 "raw_prob": 0.2332,
 "calibrated": false,
 "prev": {
-"mean": 0.0363,
-"prob": 0.234,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0352,
+"prob": 0.2332,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -22393,7 +22393,7 @@
 "data_quality": 0.575,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ncp2use4rj3s9jgfppep",
 "opponent": "NYG",
@@ -22413,7 +22413,7 @@
 "prev": {
 "mean": 0.0,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -22504,7 +22504,7 @@
 "data_quality": 0.954,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3weqkxsrjw9y4lb16gv",
 "opponent": "NYG",
@@ -22522,9 +22522,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.5079,
+"mean": 0.5018,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -22670,7 +22670,7 @@
 "data_quality": 0.954,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3weqkxsrjw9y4lb16gv",
 "opponent": "NYG",
@@ -22688,9 +22688,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.6274,
+"mean": 0.617,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -22795,7 +22795,7 @@
 "data_quality": 0.954,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3weqkxsrjw9y4lb16gv",
 "opponent": "NYG",
@@ -22813,9 +22813,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 5.7914,
+"mean": 5.8282,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -22961,7 +22961,7 @@
 "data_quality": 0.964,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ghmaeofuj87fm97yhvcp",
 "opponent": "NYG",
@@ -22979,9 +22979,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.718,
+"mean": 0.7094,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -23127,7 +23127,7 @@
 "data_quality": 0.964,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ghmaeofuj87fm97yhvcp",
 "opponent": "NYG",
@@ -23145,9 +23145,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.9613,
+"mean": 0.9588,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -23252,7 +23252,7 @@
 "data_quality": 0.964,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ghmaeofuj87fm97yhvcp",
 "opponent": "NYG",
@@ -23270,9 +23270,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 6.4743,
+"mean": 6.3244,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -23418,7 +23418,7 @@
 "data_quality": 0.964,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ghmaeofuj87fm97yhvcp",
 "opponent": "NYG",
@@ -23466,9 +23466,9 @@
 "raw_prob": 0.0188,
 "calibrated": true,
 "prev": {
-"mean": 0.0177,
-"prob": 0.032,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0189,
+"prob": 0.0336,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -23482,7 +23482,7 @@
 "price": 800,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -23593,7 +23593,7 @@
 "data_quality": 0.964,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ghmaeofuj87fm97yhvcp",
 "opponent": "NYG",
@@ -23611,9 +23611,9 @@
 "raw_prob": 0.0188,
 "calibrated": false,
 "prev": {
-"mean": 0.0177,
-"prob": 0.0177,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0189,
+"prob": 0.0188,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -23701,7 +23701,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fd8nwhm6pvxfyzphzl6i",
 "opponent": "NYG",
@@ -23899,9 +23899,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 5.2967,
-"prob": 0.2329,
-"at": "2026-12-28T13:47:34Z"
+"mean": 5.2933,
+"prob": 0.2294,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -23915,7 +23915,7 @@
 "price": -154,
 "book": "fanduel",
 "novig": 0.567,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -24099,7 +24099,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fd8nwhm6pvxfyzphzl6i",
 "opponent": "NYG",
@@ -24117,9 +24117,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 7.8884,
+"mean": 7.841,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -24234,7 +24234,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fd8nwhm6pvxfyzphzl6i",
 "opponent": "NYG",
@@ -24504,9 +24504,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 62.297,
+"mean": 62.361,
 "prob": 0.3014,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -24520,7 +24520,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -24705,7 +24705,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fd8nwhm6pvxfyzphzl6i",
 "opponent": "NYG",
@@ -24753,9 +24753,9 @@
 "raw_prob": 0.4241,
 "calibrated": true,
 "prev": {
-"mean": 0.5526,
-"prob": 0.3948,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.5291,
+"prob": 0.3819,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -24769,7 +24769,7 @@
 "price": -115,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -24890,7 +24890,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fd8nwhm6pvxfyzphzl6i",
 "opponent": "NYG",
@@ -24938,9 +24938,9 @@
 "raw_prob": 0.0674,
 "calibrated": false,
 "prev": {
-"mean": 0.5526,
-"prob": 0.0683,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.5291,
+"prob": 0.0674,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -24954,7 +24954,7 @@
 "price": 650,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -25075,7 +25075,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fd8nwhm6pvxfyzphzl6i",
 "opponent": "NYG",
@@ -25093,9 +25093,9 @@
 "raw_prob": 0.4241,
 "calibrated": false,
 "prev": {
-"mean": 0.5526,
-"prob": 0.4409,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.5291,
+"prob": 0.4241,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -25193,7 +25193,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fd8nwhm6pvxfyzphzl6i",
 "opponent": "NYG",
@@ -25211,9 +25211,9 @@
 "raw_prob": 0.0915,
 "calibrated": false,
 "prev": {
-"mean": 0.5526,
-"prob": 0.0975,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.5291,
+"prob": 0.0915,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -25311,7 +25311,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fd8nwhm6pvxfyzphzl6i",
 "opponent": "NYG",
@@ -25329,9 +25329,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.1554,
+"mean": 0.1543,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -25479,7 +25479,7 @@
 "data_quality": 0.655,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hkqb4imkum3vxxkwuetl",
 "opponent": "NYG",
@@ -25497,9 +25497,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 31.3768,
+"mean": 31.6665,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -25659,7 +25659,7 @@
 "data_quality": 0.655,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hkqb4imkum3vxxkwuetl",
 "opponent": "NYG",
@@ -25677,9 +25677,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.9525,
+"mean": 0.9458,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -25839,7 +25839,7 @@
 "data_quality": 0.655,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hkqb4imkum3vxxkwuetl",
 "opponent": "NYG",
@@ -25857,9 +25857,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 8.1791,
+"mean": 8.3142,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -26019,7 +26019,7 @@
 "data_quality": 0.655,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hkqb4imkum3vxxkwuetl",
 "opponent": "NYG",
@@ -26037,9 +26037,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 1.1636,
+"mean": 1.1624,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -26158,7 +26158,7 @@
 "data_quality": 0.655,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hkqb4imkum3vxxkwuetl",
 "opponent": "NYG",
@@ -26176,9 +26176,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 39.5559,
+"mean": 39.9807,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -26313,7 +26313,7 @@
 "data_quality": 0.655,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hkqb4imkum3vxxkwuetl",
 "opponent": "NYG",
@@ -26361,9 +26361,9 @@
 "raw_prob": 0.292,
 "calibrated": true,
 "prev": {
-"mean": 0.3195,
-"prob": 0.2732,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.3396,
+"prob": 0.2811,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -26377,7 +26377,7 @@
 "price": 700,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -26501,7 +26501,7 @@
 "data_quality": 0.655,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hkqb4imkum3vxxkwuetl",
 "opponent": "NYG",
@@ -26519,9 +26519,9 @@
 "raw_prob": 0.276,
 "calibrated": false,
 "prev": {
-"mean": 0.3195,
-"prob": 0.2648,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.3396,
+"prob": 0.276,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -26623,7 +26623,7 @@
 "data_quality": 0.655,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hkqb4imkum3vxxkwuetl",
 "opponent": "NYG",
@@ -26641,9 +26641,9 @@
 "raw_prob": 0.0228,
 "calibrated": false,
 "prev": {
-"mean": 0.3195,
-"prob": 0.0221,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.3396,
+"prob": 0.0228,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -26745,7 +26745,7 @@
 "data_quality": 0.655,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hkqb4imkum3vxxkwuetl",
 "opponent": "NYG",
@@ -26763,9 +26763,9 @@
 "raw_prob": 0.0449,
 "calibrated": false,
 "prev": {
-"mean": 0.3195,
-"prob": 0.036,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.3396,
+"prob": 0.0449,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -26867,7 +26867,7 @@
 "data_quality": 0.655,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hkqb4imkum3vxxkwuetl",
 "opponent": "NYG",
@@ -26915,9 +26915,9 @@
 "raw_prob": 0.0429,
 "calibrated": false,
 "prev": {
-"mean": 0.3195,
-"prob": 0.036,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.3396,
+"prob": 0.0429,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -26931,7 +26931,7 @@
 "price": 4500,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -27055,7 +27055,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/byiptqggtglvy5qrw5wp",
 "opponent": "NYG",
@@ -27265,9 +27265,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 3.9154,
+"mean": 3.9478,
 "prob": 0.2755,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -27281,7 +27281,7 @@
 "price": -166,
 "book": "fanduel",
 "novig": 0.583,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -27455,7 +27455,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/byiptqggtglvy5qrw5wp",
 "opponent": "NYG",
@@ -27473,9 +27473,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 6.2277,
+"mean": 6.2503,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -27580,7 +27580,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/byiptqggtglvy5qrw5wp",
 "opponent": "NYG",
@@ -27889,9 +27889,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 61.1963,
+"mean": 61.5652,
 "prob": 0.3014,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -27905,7 +27905,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -28080,7 +28080,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/byiptqggtglvy5qrw5wp",
 "opponent": "NYG",
@@ -28128,9 +28128,9 @@
 "raw_prob": 0.3506,
 "calibrated": true,
 "prev": {
-"mean": 0.4067,
-"prob": 0.3267,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.403,
+"prob": 0.326,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -28144,7 +28144,7 @@
 "price": 140,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -28263,7 +28263,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/byiptqggtglvy5qrw5wp",
 "opponent": "NYG",
@@ -28311,9 +28311,9 @@
 "raw_prob": 0.0737,
 "calibrated": false,
 "prev": {
-"mean": 0.4067,
-"prob": 0.0738,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.403,
+"prob": 0.0737,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -28327,7 +28327,7 @@
 "price": 900,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -28446,7 +28446,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/byiptqggtglvy5qrw5wp",
 "opponent": "NYG",
@@ -28464,9 +28464,9 @@
 "raw_prob": 0.3481,
 "calibrated": false,
 "prev": {
-"mean": 0.4067,
-"prob": 0.3487,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.403,
+"prob": 0.3481,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -28562,7 +28562,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/byiptqggtglvy5qrw5wp",
 "opponent": "NYG",
@@ -28580,9 +28580,9 @@
 "raw_prob": 0.0494,
 "calibrated": false,
 "prev": {
-"mean": 0.4067,
-"prob": 0.0519,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.403,
+"prob": 0.0494,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -28678,7 +28678,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/byiptqggtglvy5qrw5wp",
 "opponent": "NYG",
@@ -28696,9 +28696,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.7791,
+"mean": 0.7713,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -28836,7 +28836,7 @@
 "data_quality": 0.867,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ttdp5v9tl0zqmb0dmmuv",
 "opponent": "NYG",
@@ -28854,9 +28854,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.387,
+"mean": 0.3985,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -29002,7 +29002,7 @@
 "data_quality": 0.867,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ttdp5v9tl0zqmb0dmmuv",
 "opponent": "NYG",
@@ -29020,9 +29020,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.5283,
+"mean": 0.5399,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -29127,7 +29127,7 @@
 "data_quality": 0.867,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ttdp5v9tl0zqmb0dmmuv",
 "opponent": "NYG",
@@ -29145,9 +29145,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 4.2047,
+"mean": 4.2901,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -29293,7 +29293,7 @@
 "data_quality": 0.951,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxlk7ysg2nfq6h6ntdcu",
 "opponent": "NYG",
@@ -29527,9 +29527,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 4.0777,
-"prob": 0.2759,
-"at": "2026-12-28T13:47:34Z"
+"mean": 4.0578,
+"prob": 0.2755,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -29543,7 +29543,7 @@
 "price": -144,
 "book": "fanduel",
 "novig": 0.5511,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -29717,7 +29717,7 @@
 "data_quality": 0.951,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxlk7ysg2nfq6h6ntdcu",
 "opponent": "NYG",
@@ -29735,9 +29735,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 5.6997,
+"mean": 5.6778,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -29842,7 +29842,7 @@
 "data_quality": 0.951,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxlk7ysg2nfq6h6ntdcu",
 "opponent": "NYG",
@@ -30139,9 +30139,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 42.6941,
+"mean": 42.7226,
 "prob": 0.3014,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -30155,7 +30155,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -30324,7 +30324,7 @@
 "data_quality": 0.951,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxlk7ysg2nfq6h6ntdcu",
 "opponent": "NYG",
@@ -30372,9 +30372,9 @@
 "raw_prob": 0.3578,
 "calibrated": true,
 "prev": {
-"mean": 0.42,
-"prob": 0.3324,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.4226,
+"prob": 0.3315,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -30388,7 +30388,7 @@
 "price": 140,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -30507,7 +30507,7 @@
 "data_quality": 0.951,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxlk7ysg2nfq6h6ntdcu",
 "opponent": "NYG",
@@ -30555,9 +30555,9 @@
 "raw_prob": 0.075,
 "calibrated": false,
 "prev": {
-"mean": 0.42,
-"prob": 0.0721,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.4226,
+"prob": 0.075,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -30571,7 +30571,7 @@
 "price": 900,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -30690,7 +30690,7 @@
 "data_quality": 0.951,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxlk7ysg2nfq6h6ntdcu",
 "opponent": "NYG",
@@ -30708,9 +30708,9 @@
 "raw_prob": 0.3576,
 "calibrated": false,
 "prev": {
-"mean": 0.42,
-"prob": 0.359,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.4226,
+"prob": 0.3576,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -30806,7 +30806,7 @@
 "data_quality": 0.951,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxlk7ysg2nfq6h6ntdcu",
 "opponent": "NYG",
@@ -30824,9 +30824,9 @@
 "raw_prob": 0.0605,
 "calibrated": false,
 "prev": {
-"mean": 0.42,
-"prob": 0.056,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.4226,
+"prob": 0.0605,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -30922,7 +30922,7 @@
 "data_quality": 0.982,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
 "opponent": "NYG",
@@ -31132,9 +31132,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 72.8761,
-"prob": 0.3665,
-"at": "2026-12-28T13:47:34Z"
+"mean": 73.4371,
+"prob": 0.255,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -31148,7 +31148,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -31326,7 +31326,7 @@
 "data_quality": 0.982,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
 "opponent": "NYG",
@@ -31548,9 +31548,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 4.0765,
-"prob": 0.2764,
-"at": "2026-12-28T13:47:34Z"
+"mean": 4.0563,
+"prob": 0.277,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -31564,7 +31564,7 @@
 "price": -140,
 "book": "fanduel",
 "novig": 0.5458,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -31742,7 +31742,7 @@
 "data_quality": 0.982,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
 "opponent": "NYG",
@@ -32024,9 +32024,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 36.3068,
+"mean": 35.9369,
 "prob": 0.3014,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -32040,7 +32040,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -32213,7 +32213,7 @@
 "data_quality": 0.982,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
 "opponent": "NYG",
@@ -32231,9 +32231,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 5.0929,
+"mean": 5.0633,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -32342,7 +32342,7 @@
 "data_quality": 0.982,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
 "opponent": "NYG",
@@ -32360,9 +32360,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 109.1829,
+"mean": 109.374,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -32495,7 +32495,7 @@
 "data_quality": 0.982,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
 "opponent": "NYG",
@@ -32543,9 +32543,9 @@
 "raw_prob": 0.7097,
 "calibrated": true,
 "prev": {
-"mean": 1.0666,
-"prob": 0.6075,
-"at": "2026-12-28T13:47:34Z"
+"mean": 1.0852,
+"prob": 0.6143,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -32559,7 +32559,7 @@
 "price": -350,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -32682,7 +32682,7 @@
 "data_quality": 0.982,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
 "opponent": "NYG",
@@ -32700,9 +32700,9 @@
 "raw_prob": 0.5791,
 "calibrated": false,
 "prev": {
-"mean": 1.0666,
-"prob": 0.569,
-"at": "2026-12-28T13:47:34Z"
+"mean": 1.0852,
+"prob": 0.5791,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -32802,7 +32802,7 @@
 "data_quality": 0.982,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
 "opponent": "NYG",
@@ -32820,9 +32820,9 @@
 "raw_prob": 0.2641,
 "calibrated": false,
 "prev": {
-"mean": 1.0666,
-"prob": 0.2605,
-"at": "2026-12-28T13:47:34Z"
+"mean": 1.0852,
+"prob": 0.2641,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -32922,7 +32922,7 @@
 "data_quality": 0.982,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
 "opponent": "NYG",
@@ -32940,9 +32940,9 @@
 "raw_prob": 0.2982,
 "calibrated": false,
 "prev": {
-"mean": 1.0666,
-"prob": 0.2887,
-"at": "2026-12-28T13:47:34Z"
+"mean": 1.0852,
+"prob": 0.2982,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -33042,7 +33042,7 @@
 "data_quality": 0.982,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
 "opponent": "NYG",
@@ -33090,9 +33090,9 @@
 "raw_prob": 0.2054,
 "calibrated": false,
 "prev": {
-"mean": 1.0666,
-"prob": 0.1927,
-"at": "2026-12-28T13:47:34Z"
+"mean": 1.0852,
+"prob": 0.2054,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -33106,7 +33106,7 @@
 "price": 250,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -33229,7 +33229,7 @@
 "data_quality": 0.825,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/abqcluf2gbejhiyjjtoz",
 "opponent": "NYG",
@@ -33247,9 +33247,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 13.507,
+"mean": 13.481,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -33398,7 +33398,7 @@
 "data_quality": 0.825,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/abqcluf2gbejhiyjjtoz",
 "opponent": "NYG",
@@ -33416,9 +33416,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.9203,
+"mean": 0.9375,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -33567,7 +33567,7 @@
 "data_quality": 0.825,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/abqcluf2gbejhiyjjtoz",
 "opponent": "NYG",
@@ -33585,9 +33585,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 5.4267,
+"mean": 5.5571,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -33736,7 +33736,7 @@
 "data_quality": 0.825,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/abqcluf2gbejhiyjjtoz",
 "opponent": "NYG",
@@ -33754,9 +33754,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 1.104,
+"mean": 1.1194,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -33864,7 +33864,7 @@
 "data_quality": 0.825,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/abqcluf2gbejhiyjjtoz",
 "opponent": "NYG",
@@ -33882,9 +33882,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 18.9337,
+"mean": 19.0381,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -34016,7 +34016,7 @@
 "data_quality": 0.825,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/abqcluf2gbejhiyjjtoz",
 "opponent": "NYG",
@@ -34064,9 +34064,9 @@
 "raw_prob": 0.1169,
 "calibrated": true,
 "prev": {
-"mean": 0.1183,
-"prob": 0.1344,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.121,
+"prob": 0.1376,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -34080,7 +34080,7 @@
 "price": 700,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -34202,7 +34202,7 @@
 "data_quality": 0.825,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/abqcluf2gbejhiyjjtoz",
 "opponent": "NYG",
@@ -34220,9 +34220,9 @@
 "raw_prob": 0.0946,
 "calibrated": false,
 "prev": {
-"mean": 0.1183,
-"prob": 0.0952,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.121,
+"prob": 0.0946,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -34321,7 +34321,7 @@
 "data_quality": 0.825,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/abqcluf2gbejhiyjjtoz",
 "opponent": "NYG",
@@ -34339,9 +34339,9 @@
 "raw_prob": 0.0236,
 "calibrated": false,
 "prev": {
-"mean": 0.1183,
-"prob": 0.0193,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.121,
+"prob": 0.0236,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -34440,7 +34440,7 @@
 "data_quality": 0.825,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/abqcluf2gbejhiyjjtoz",
 "opponent": "NYG",
@@ -34488,9 +34488,9 @@
 "raw_prob": 0.0205,
 "calibrated": false,
 "prev": {
-"mean": 0.1183,
-"prob": 0.0222,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.121,
+"prob": 0.0205,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -34504,7 +34504,7 @@
 "price": 4500,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -34626,7 +34626,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ducfhbiy2a8loytcjymn",
 "opponent": "NYG",
@@ -34644,9 +34644,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 1.0051,
+"mean": 1.0244,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -34792,7 +34792,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ducfhbiy2a8loytcjymn",
 "opponent": "NYG",
@@ -34810,9 +34810,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 2.005,
+"mean": 1.9957,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -34917,7 +34917,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ducfhbiy2a8loytcjymn",
 "opponent": "NYG",
@@ -34935,9 +34935,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 14.4462,
+"mean": 14.4672,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -35083,7 +35083,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ducfhbiy2a8loytcjymn",
 "opponent": "NYG",
@@ -35131,9 +35131,9 @@
 "raw_prob": 0.0673,
 "calibrated": true,
 "prev": {
-"mean": 0.0654,
-"prob": 0.0863,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0685,
+"prob": 0.09,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -35147,7 +35147,7 @@
 "price": 350,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -35258,7 +35258,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ducfhbiy2a8loytcjymn",
 "opponent": "NYG",
@@ -35306,9 +35306,9 @@
 "raw_prob": 0.014,
 "calibrated": false,
 "prev": {
-"mean": 0.0654,
-"prob": 0.0129,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0685,
+"prob": 0.014,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -35322,7 +35322,7 @@
 "price": 1900,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -35433,7 +35433,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ducfhbiy2a8loytcjymn",
 "opponent": "NYG",
@@ -35451,9 +35451,9 @@
 "raw_prob": 0.0673,
 "calibrated": false,
 "prev": {
-"mean": 0.0654,
-"prob": 0.0638,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0685,
+"prob": 0.0673,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -35541,7 +35541,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bw0kytk1nwrdln9t3wzg",
 "opponent": "DET",
@@ -35559,9 +35559,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.0954,
+"mean": 0.0937,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -35703,7 +35703,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bw0kytk1nwrdln9t3wzg",
 "opponent": "DET",
@@ -35721,9 +35721,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.1465,
+"mean": 0.1444,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -35824,7 +35824,7 @@
 "data_quality": 0.984,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bw0kytk1nwrdln9t3wzg",
 "opponent": "DET",
@@ -35842,9 +35842,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.999,
+"mean": 0.9901,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -35994,7 +35994,7 @@
 "data_quality": 0.873,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/e5qyxnibbyawi0pvfpjl",
 "opponent": "DET",
@@ -36014,7 +36014,7 @@
 "prev": {
 "mean": 0.0,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -36105,7 +36105,7 @@
 "data_quality": 0.964,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nm7ezh46zd5bdxaxz6a9",
 "opponent": "DET",
@@ -36123,9 +36123,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.2133,
+"mean": 0.2163,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -36257,7 +36257,7 @@
 "data_quality": 0.964,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nm7ezh46zd5bdxaxz6a9",
 "opponent": "DET",
@@ -36275,9 +36275,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.1715,
+"mean": 0.1801,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -36417,7 +36417,7 @@
 "data_quality": 0.972,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xy2r2msxjqneml2c1cdc",
 "opponent": "DET",
@@ -36435,9 +36435,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 14.1757,
+"mean": 13.4788,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -36594,7 +36594,7 @@
 "data_quality": 0.972,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xy2r2msxjqneml2c1cdc",
 "opponent": "DET",
@@ -36612,9 +36612,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.7009,
+"mean": 0.7297,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -36763,7 +36763,7 @@
 "data_quality": 0.972,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xy2r2msxjqneml2c1cdc",
 "opponent": "DET",
@@ -36781,9 +36781,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 4.6984,
+"mean": 4.9053,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -36940,7 +36940,7 @@
 "data_quality": 0.972,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xy2r2msxjqneml2c1cdc",
 "opponent": "DET",
@@ -36958,9 +36958,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.8266,
+"mean": 0.8571,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -37068,7 +37068,7 @@
 "data_quality": 0.972,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xy2r2msxjqneml2c1cdc",
 "opponent": "DET",
@@ -37086,9 +37086,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 18.8741,
+"mean": 18.3841,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -37220,7 +37220,7 @@
 "data_quality": 0.972,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xy2r2msxjqneml2c1cdc",
 "opponent": "DET",
@@ -37268,9 +37268,9 @@
 "raw_prob": 0.1026,
 "calibrated": true,
 "prev": {
-"mean": 0.1031,
-"prob": 0.1203,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.1077,
+"prob": 0.1244,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -37284,7 +37284,7 @@
 "price": 2500,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -37397,7 +37397,7 @@
 "data_quality": 0.972,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xy2r2msxjqneml2c1cdc",
 "opponent": "DET",
@@ -37415,9 +37415,9 @@
 "raw_prob": 0.0957,
 "calibrated": false,
 "prev": {
-"mean": 0.1031,
-"prob": 0.0915,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.1077,
+"prob": 0.0957,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -37508,7 +37508,7 @@
 "data_quality": 0.512,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q6fs5e2eotgeh47xeo74",
 "opponent": "DET",
@@ -37526,9 +37526,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.9948,
+"mean": 1.0497,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -37677,7 +37677,7 @@
 "data_quality": 0.512,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q6fs5e2eotgeh47xeo74",
 "opponent": "DET",
@@ -37695,9 +37695,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 1.6055,
+"mean": 1.6234,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -37805,7 +37805,7 @@
 "data_quality": 0.512,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q6fs5e2eotgeh47xeo74",
 "opponent": "DET",
@@ -37823,9 +37823,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 12.387,
+"mean": 13.4262,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -37982,7 +37982,7 @@
 "data_quality": 0.512,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q6fs5e2eotgeh47xeo74",
 "opponent": "DET",
@@ -38000,9 +38000,9 @@
 "raw_prob": 0.0231,
 "calibrated": true,
 "prev": {
-"mean": 0.0294,
-"prob": 0.0475,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0231,
+"prob": 0.0394,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -38093,7 +38093,7 @@
 "data_quality": 0.512,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q6fs5e2eotgeh47xeo74",
 "opponent": "DET",
@@ -38111,9 +38111,9 @@
 "raw_prob": 0.0231,
 "calibrated": false,
 "prev": {
-"mean": 0.0294,
-"prob": 0.0294,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0231,
+"prob": 0.0231,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -38204,7 +38204,7 @@
 "data_quality": 0.512,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q6fs5e2eotgeh47xeo74",
 "opponent": "DET",
@@ -38222,9 +38222,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.1407,
+"mean": 0.0897,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -38349,7 +38349,7 @@
 "data_quality": 0.976,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b1pahldt9ixp9lssxi2d",
 "opponent": "DET",
@@ -38571,9 +38571,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 4.9297,
-"prob": 0.4411,
-"at": "2026-12-28T13:47:34Z"
+"mean": 4.9295,
+"prob": 0.4529,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -38587,7 +38587,7 @@
 "price": 112,
 "book": "fanduel",
 "novig": 0.4415,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -38770,7 +38770,7 @@
 "data_quality": 0.976,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b1pahldt9ixp9lssxi2d",
 "opponent": "DET",
@@ -38788,9 +38788,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 7.1434,
+"mean": 7.1587,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -38897,7 +38897,7 @@
 "data_quality": 0.976,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b1pahldt9ixp9lssxi2d",
 "opponent": "DET",
@@ -39179,9 +39179,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 54.3114,
+"mean": 53.8687,
 "prob": 0.3014,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -39195,7 +39195,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -39366,7 +39366,7 @@
 "data_quality": 0.976,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b1pahldt9ixp9lssxi2d",
 "opponent": "DET",
@@ -39414,9 +39414,9 @@
 "raw_prob": 0.3661,
 "calibrated": true,
 "prev": {
-"mean": 0.4264,
+"mean": 0.4298,
 "prob": 0.3378,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -39430,7 +39430,7 @@
 "price": 155,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -39543,7 +39543,7 @@
 "data_quality": 0.976,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b1pahldt9ixp9lssxi2d",
 "opponent": "DET",
@@ -39591,9 +39591,9 @@
 "raw_prob": 0.0752,
 "calibrated": false,
 "prev": {
-"mean": 0.4264,
-"prob": 0.0782,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.4298,
+"prob": 0.0752,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -39607,7 +39607,7 @@
 "price": 1400,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -39720,7 +39720,7 @@
 "data_quality": 0.976,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b1pahldt9ixp9lssxi2d",
 "opponent": "DET",
@@ -39738,9 +39738,9 @@
 "raw_prob": 0.3661,
 "calibrated": false,
 "prev": {
-"mean": 0.4264,
+"mean": 0.4298,
 "prob": 0.3661,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -39830,7 +39830,7 @@
 "data_quality": 0.976,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b1pahldt9ixp9lssxi2d",
 "opponent": "DET",
@@ -39848,9 +39848,9 @@
 "raw_prob": 0.0594,
 "calibrated": false,
 "prev": {
-"mean": 0.4264,
-"prob": 0.0566,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.4298,
+"prob": 0.0594,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -39940,7 +39940,7 @@
 "data_quality": 0.794,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wz31n6opyil361qpqr9h",
 "opponent": "DET",
@@ -39958,9 +39958,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.7215,
+"mean": 0.7266,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -40110,7 +40110,7 @@
 "data_quality": 0.794,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wz31n6opyil361qpqr9h",
 "opponent": "DET",
@@ -40128,9 +40128,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 0.929,
+"mean": 0.9264,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -40239,7 +40239,7 @@
 "data_quality": 0.794,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wz31n6opyil361qpqr9h",
 "opponent": "DET",
@@ -40257,9 +40257,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 6.4995,
+"mean": 6.3999,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -40409,7 +40409,7 @@
 "data_quality": 0.794,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wz31n6opyil361qpqr9h",
 "opponent": "DET",
@@ -40457,9 +40457,9 @@
 "raw_prob": 0.0187,
 "calibrated": true,
 "prev": {
-"mean": 0.0198,
-"prob": 0.0347,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0189,
+"prob": 0.0334,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -40473,7 +40473,7 @@
 "price": 1600,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -40588,7 +40588,7 @@
 "data_quality": 0.794,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wz31n6opyil361qpqr9h",
 "opponent": "DET",
@@ -40606,9 +40606,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 4.1464,
+"mean": 4.0801,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -40758,7 +40758,7 @@
 "data_quality": 0.894,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fqgvjckxe03pr4eup6m7",
 "opponent": "DET",
@@ -40871,9 +40871,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 0.3849,
-"prob": null,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.3764,
+"prob": 0.248,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -40887,7 +40887,7 @@
 "price": 114,
 "book": "draftkings",
 "novig": 0.4405,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -41038,7 +41038,7 @@
 "data_quality": 0.894,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fqgvjckxe03pr4eup6m7",
 "opponent": "DET",
@@ -41056,9 +41056,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 1.0236,
+"mean": 1.0295,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -41165,7 +41165,7 @@
 "data_quality": 0.894,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fqgvjckxe03pr4eup6m7",
 "opponent": "DET",
@@ -41351,9 +41351,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 3.2661,
-"prob": null,
-"at": "2026-12-28T13:47:34Z"
+"mean": 3.0882,
+"prob": 0.0021,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -41367,7 +41367,7 @@
 "price": -125,
 "book": "fanduel",
 "novig": 0.5239,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -41543,7 +41543,7 @@
 "data_quality": 0.893,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3edoyyuomqlovvp9ixc",
 "opponent": "DET",
@@ -41741,9 +41741,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 5.352,
+"mean": 5.3663,
 "prob": 0.3098,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -41757,7 +41757,7 @@
 "price": 142,
 "book": "fanduel",
 "novig": 0.3859,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -41928,7 +41928,7 @@
 "data_quality": 0.893,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3edoyyuomqlovvp9ixc",
 "opponent": "DET",
@@ -41946,9 +41946,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 9.1162,
+"mean": 9.1338,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -42055,7 +42055,7 @@
 "data_quality": 0.893,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3edoyyuomqlovvp9ixc",
 "opponent": "DET",
@@ -42277,9 +42277,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 66.2729,
-"prob": 0.3001,
-"at": "2026-12-28T13:47:34Z"
+"mean": 65.9781,
+"prob": 0.2652,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -42293,7 +42293,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -42470,7 +42470,7 @@
 "data_quality": 0.893,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3edoyyuomqlovvp9ixc",
 "opponent": "DET",
@@ -42518,9 +42518,9 @@
 "raw_prob": 0.4125,
 "calibrated": true,
 "prev": {
-"mean": 0.5083,
-"prob": 0.3811,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.4946,
+"prob": 0.3731,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -42534,7 +42534,7 @@
 "price": 160,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -42646,7 +42646,7 @@
 "data_quality": 0.893,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3edoyyuomqlovvp9ixc",
 "opponent": "DET",
@@ -42694,9 +42694,9 @@
 "raw_prob": 0.0844,
 "calibrated": false,
 "prev": {
-"mean": 0.5083,
-"prob": 0.0909,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.4946,
+"prob": 0.0844,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -42710,7 +42710,7 @@
 "price": 1200,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -42823,7 +42823,7 @@
 "data_quality": 0.893,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3edoyyuomqlovvp9ixc",
 "opponent": "DET",
@@ -42841,9 +42841,9 @@
 "raw_prob": 0.4125,
 "calibrated": false,
 "prev": {
-"mean": 0.5083,
-"prob": 0.423,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.4946,
+"prob": 0.4125,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -42933,7 +42933,7 @@
 "data_quality": 0.893,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3edoyyuomqlovvp9ixc",
 "opponent": "DET",
@@ -42951,9 +42951,9 @@
 "raw_prob": 0.0755,
 "calibrated": false,
 "prev": {
-"mean": 0.5083,
-"prob": 0.0786,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.4946,
+"prob": 0.0755,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -43043,7 +43043,7 @@
 "data_quality": 0.961,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b9nje50lohbprf06xoom",
 "opponent": "DET",
@@ -43301,9 +43301,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 19.456,
+"mean": 18.9967,
 "prob": 0.2675,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -43317,7 +43317,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -43494,7 +43494,7 @@
 "data_quality": 0.961,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b9nje50lohbprf06xoom",
 "opponent": "DET",
@@ -43668,9 +43668,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 1.2183,
-"prob": 0.2755,
-"at": "2026-12-28T13:47:34Z"
+"mean": 1.2173,
+"prob": 0.5282,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -43684,7 +43684,7 @@
 "price": -136,
 "book": "fanduel",
 "novig": 0.5379,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -43872,7 +43872,7 @@
 "data_quality": 0.961,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b9nje50lohbprf06xoom",
 "opponent": "DET",
@@ -44058,9 +44058,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 10.1123,
+"mean": 10.1091,
 "prob": 0.3014,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -44074,7 +44074,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -44245,7 +44245,7 @@
 "data_quality": 0.961,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b9nje50lohbprf06xoom",
 "opponent": "DET",
@@ -44263,9 +44263,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 1.5147,
+"mean": 1.5155,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -44372,7 +44372,7 @@
 "data_quality": 0.961,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b9nje50lohbprf06xoom",
 "opponent": "DET",
@@ -44390,9 +44390,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 29.5683,
+"mean": 29.1058,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -44523,7 +44523,7 @@
 "data_quality": 0.961,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b9nje50lohbprf06xoom",
 "opponent": "DET",
@@ -44571,9 +44571,9 @@
 "raw_prob": 0.1884,
 "calibrated": true,
 "prev": {
-"mean": 0.2155,
-"prob": 0.2077,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.204,
+"prob": 0.199,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -44587,7 +44587,7 @@
 "price": 390,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -44708,7 +44708,7 @@
 "data_quality": 0.961,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b9nje50lohbprf06xoom",
 "opponent": "DET",
@@ -44726,9 +44726,9 @@
 "raw_prob": 0.164,
 "calibrated": false,
 "prev": {
-"mean": 0.2155,
-"prob": 0.1732,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.204,
+"prob": 0.164,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -44826,7 +44826,7 @@
 "data_quality": 0.961,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b9nje50lohbprf06xoom",
 "opponent": "DET",
@@ -44844,9 +44844,9 @@
 "raw_prob": 0.0289,
 "calibrated": false,
 "prev": {
-"mean": 0.2155,
-"prob": 0.0288,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.204,
+"prob": 0.0289,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -44944,7 +44944,7 @@
 "data_quality": 0.961,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b9nje50lohbprf06xoom",
 "opponent": "DET",
@@ -44962,9 +44962,9 @@
 "raw_prob": 0.0149,
 "calibrated": false,
 "prev": {
-"mean": 0.2155,
-"prob": 0.0161,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.204,
+"prob": 0.0149,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -45062,7 +45062,7 @@
 "data_quality": 0.961,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b9nje50lohbprf06xoom",
 "opponent": "DET",
@@ -45110,9 +45110,9 @@
 "raw_prob": 0.0372,
 "calibrated": false,
 "prev": {
-"mean": 0.2155,
-"prob": 0.0393,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.204,
+"prob": 0.0372,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -45126,7 +45126,7 @@
 "price": 2700,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -45247,7 +45247,7 @@
 "data_quality": 0.961,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fv2jbzlocr1o3ahkru43",
 "opponent": "DET",
@@ -45265,9 +45265,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 1.188,
+"mean": 1.2383,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -45415,7 +45415,7 @@
 "data_quality": 0.961,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fv2jbzlocr1o3ahkru43",
 "opponent": "DET",
@@ -45433,9 +45433,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 2.0355,
+"mean": 2.0961,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -45542,7 +45542,7 @@
 "data_quality": 0.961,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fv2jbzlocr1o3ahkru43",
 "opponent": "DET",
@@ -45560,9 +45560,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 14.6568,
+"mean": 15.4212,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -45710,7 +45710,7 @@
 "data_quality": 0.961,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fv2jbzlocr1o3ahkru43",
 "opponent": "DET",
@@ -45758,9 +45758,9 @@
 "raw_prob": 0.0474,
 "calibrated": true,
 "prev": {
-"mean": 0.0475,
-"prob": 0.0679,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0481,
+"prob": 0.0687,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -45774,7 +45774,7 @@
 "price": 1600,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -45887,7 +45887,7 @@
 "data_quality": 0.961,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "TE",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fv2jbzlocr1o3ahkru43",
 "opponent": "DET",
@@ -45905,9 +45905,9 @@
 "raw_prob": 0.0474,
 "calibrated": false,
 "prev": {
-"mean": 0.0475,
-"prob": 0.0467,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0481,
+"prob": 0.0474,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -45997,7 +45997,7 @@
 "data_quality": 0.946,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eeecyzrxuih3pv2sywvx",
 "opponent": "DET",
@@ -46243,9 +46243,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 212.5391,
-"prob": 0.4016,
-"at": "2026-12-28T13:47:34Z"
+"mean": 213.0595,
+"prob": 0.3014,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -46259,7 +46259,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -46426,7 +46426,7 @@
 "data_quality": 0.946,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eeecyzrxuih3pv2sywvx",
 "opponent": "DET",
@@ -46489,9 +46489,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 31.4988,
-"prob": 0.3824,
-"at": "2026-12-28T13:47:34Z"
+"mean": 31.6575,
+"prob": 0.3967,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -46505,7 +46505,7 @@
 "price": -103,
 "book": "draftkings",
 "novig": 0.4782,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -46616,7 +46616,7 @@
 "data_quality": 0.946,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eeecyzrxuih3pv2sywvx",
 "opponent": "DET",
@@ -46679,9 +46679,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 19.4201,
+"mean": 19.5213,
 "prob": 0.531,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "over",
@@ -46695,7 +46695,7 @@
 "price": -106,
 "book": "draftkings",
 "novig": 0.4854,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -46813,7 +46813,7 @@
 "data_quality": 0.946,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eeecyzrxuih3pv2sywvx",
 "opponent": "DET",
@@ -46915,9 +46915,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 1.2735,
+"mean": 1.2562,
 "prob": 0.3457,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -46931,7 +46931,7 @@
 "price": -198,
 "book": "fanduel",
 "novig": 0.6242,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -47063,7 +47063,7 @@
 "data_quality": 0.946,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eeecyzrxuih3pv2sywvx",
 "opponent": "DET",
@@ -47126,9 +47126,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 1.0145,
+"mean": 1.0189,
 "prob": 0.5634,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "over",
@@ -47142,7 +47142,7 @@
 "price": -134,
 "book": "draftkings",
 "novig": 0.54,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -47260,7 +47260,7 @@
 "data_quality": 0.946,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eeecyzrxuih3pv2sywvx",
 "opponent": "DET",
@@ -47446,9 +47446,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 1.1183,
+"mean": 1.0345,
 "prob": 0.0002,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -47462,7 +47462,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -47635,7 +47635,7 @@
 "data_quality": 0.946,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eeecyzrxuih3pv2sywvx",
 "opponent": "DET",
@@ -47683,9 +47683,9 @@
 "raw_prob": 0.0277,
 "calibrated": true,
 "prev": {
-"mean": 0.0315,
-"prob": 0.0495,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0284,
+"prob": 0.0453,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -47699,7 +47699,7 @@
 "price": 600,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -47812,7 +47812,7 @@
 "data_quality": 0.946,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eeecyzrxuih3pv2sywvx",
 "opponent": "DET",
@@ -47830,9 +47830,9 @@
 "raw_prob": 0.3694,
 "calibrated": false,
 "prev": {
-"mean": 0.0315,
-"prob": 0.3806,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0284,
+"prob": 0.3694,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -47922,7 +47922,7 @@
 "data_quality": 0.946,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "QB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eeecyzrxuih3pv2sywvx",
 "opponent": "DET",
@@ -47940,9 +47940,9 @@
 "raw_prob": 0.0983,
 "calibrated": false,
 "prev": {
-"mean": 0.0315,
-"prob": 0.0991,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.0284,
+"prob": 0.0983,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -48032,7 +48032,7 @@
 "data_quality": 0.939,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hlggiqdfvj1f4kntkafr",
 "opponent": "DET",
@@ -48329,9 +48329,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 63.7365,
-"prob": 0.465,
-"at": "2026-12-28T13:47:34Z"
+"mean": 63.9768,
+"prob": 0.4933,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "over",
@@ -48345,7 +48345,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -48535,7 +48535,7 @@
 "data_quality": 0.939,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hlggiqdfvj1f4kntkafr",
 "opponent": "DET",
@@ -48709,9 +48709,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 1.8568,
+"mean": 1.8412,
 "prob": 0.4693,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "over",
@@ -48725,7 +48725,7 @@
 "price": 112,
 "book": "fanduel",
 "novig": 0.4415,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -48909,7 +48909,7 @@
 "data_quality": 0.939,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hlggiqdfvj1f4kntkafr",
 "opponent": "DET",
@@ -49131,9 +49131,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 14.3401,
-"prob": 0.4327,
-"at": "2026-12-28T13:47:34Z"
+"mean": 14.2685,
+"prob": 0.4859,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "over",
@@ -49147,7 +49147,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -49331,7 +49331,7 @@
 "data_quality": 0.939,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hlggiqdfvj1f4kntkafr",
 "opponent": "DET",
@@ -49349,9 +49349,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 2.5143,
+"mean": 2.4907,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -49459,7 +49459,7 @@
 "data_quality": 0.939,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hlggiqdfvj1f4kntkafr",
 "opponent": "DET",
@@ -49477,9 +49477,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 78.0766,
+"mean": 78.2453,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -49611,7 +49611,7 @@
 "data_quality": 0.939,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hlggiqdfvj1f4kntkafr",
 "opponent": "DET",
@@ -49659,9 +49659,9 @@
 "raw_prob": 0.5264,
 "calibrated": true,
 "prev": {
-"mean": 0.6924,
-"prob": 0.4665,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.6774,
+"prob": 0.4609,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -49675,7 +49675,7 @@
 "price": 140,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -49796,7 +49796,7 @@
 "data_quality": 0.939,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hlggiqdfvj1f4kntkafr",
 "opponent": "DET",
@@ -49814,9 +49814,9 @@
 "raw_prob": 0.4898,
 "calibrated": false,
 "prev": {
-"mean": 0.6924,
-"prob": 0.4942,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.6774,
+"prob": 0.4898,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -49915,7 +49915,7 @@
 "data_quality": 0.939,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hlggiqdfvj1f4kntkafr",
 "opponent": "DET",
@@ -49933,9 +49933,9 @@
 "raw_prob": 0.0619,
 "calibrated": false,
 "prev": {
-"mean": 0.6924,
-"prob": 0.0636,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.6774,
+"prob": 0.0619,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -50034,7 +50034,7 @@
 "data_quality": 0.939,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hlggiqdfvj1f4kntkafr",
 "opponent": "DET",
@@ -50052,9 +50052,9 @@
 "raw_prob": 0.1335,
 "calibrated": false,
 "prev": {
-"mean": 0.6924,
-"prob": 0.138,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.6774,
+"prob": 0.1335,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -50153,7 +50153,7 @@
 "data_quality": 0.939,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "RB",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hlggiqdfvj1f4kntkafr",
 "opponent": "DET",
@@ -50201,9 +50201,9 @@
 "raw_prob": 0.1213,
 "calibrated": false,
 "prev": {
-"mean": 0.6924,
-"prob": 0.1279,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.6774,
+"prob": 0.1213,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -50217,7 +50217,7 @@
 "price": 900,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -50338,7 +50338,7 @@
 "data_quality": 0.796,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tpls1aptxx9x8xaqvjtj",
 "opponent": "DET",
@@ -50536,9 +50536,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 2.2411,
-"prob": 0.2774,
-"at": "2026-12-28T13:47:34Z"
+"mean": 2.2597,
+"prob": 0.2778,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -50552,7 +50552,7 @@
 "price": -102,
 "book": "fanduel",
 "novig": 0.4718,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -50728,7 +50728,7 @@
 "data_quality": 0.796,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tpls1aptxx9x8xaqvjtj",
 "opponent": "DET",
@@ -50746,9 +50746,9 @@
 "raw_prob": null,
 "calibrated": false,
 "prev": {
-"mean": 4.8924,
+"mean": 4.9168,
 "prob": null,
-"at": "2026-12-28T13:47:34Z"
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -50855,7 +50855,7 @@
 "data_quality": 0.796,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tpls1aptxx9x8xaqvjtj",
 "opponent": "DET",
@@ -51102,9 +51102,9 @@
 "raw_prob": null,
 "calibrated": true,
 "prev": {
-"mean": 32.4044,
-"prob": 0.2567,
-"at": "2026-12-28T13:47:34Z"
+"mean": 32.8439,
+"prob": 0.2652,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "under",
@@ -51118,7 +51118,7 @@
 "price": -113,
 "book": "fanduel",
 "novig": 0.5,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "INFORMATIVE_TWO_SIDED",
 "mi_method": "two_sided_devig",
 "mi_version": 1,
@@ -51295,7 +51295,7 @@
 "data_quality": 0.796,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tpls1aptxx9x8xaqvjtj",
 "opponent": "DET",
@@ -51343,9 +51343,9 @@
 "raw_prob": 0.161,
 "calibrated": true,
 "prev": {
-"mean": 0.1731,
-"prob": 0.1788,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.1701,
+"prob": 0.1762,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -51359,7 +51359,7 @@
 "price": 410,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -51480,7 +51480,7 @@
 "data_quality": 0.796,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tpls1aptxx9x8xaqvjtj",
 "opponent": "DET",
@@ -51528,9 +51528,9 @@
 "raw_prob": 0.029,
 "calibrated": false,
 "prev": {
-"mean": 0.1731,
-"prob": 0.0295,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.1701,
+"prob": 0.029,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "side": "yes",
@@ -51544,7 +51544,7 @@
 "price": 3000,
 "book": "fanduel",
 "novig": null,
-"price_age_h": 0.16,
+"price_age_h": 1.37,
 "mi_class": "PARTIAL_MARKET",
 "mi_method": "implied_one_sided",
 "mi_version": 1,
@@ -51665,7 +51665,7 @@
 "data_quality": 0.796,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "sim_run_id": "sim-2026_16_NYG_DET-1698704547",
-"created_at": "2026-12-28T20:19:27Z",
+"created_at": "2026-12-28T21:36:54Z",
 "position": "WR",
 "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tpls1aptxx9x8xaqvjtj",
 "opponent": "DET",
@@ -51683,9 +51683,9 @@
 "raw_prob": 0.161,
 "calibrated": false,
 "prev": {
-"mean": 0.1731,
-"prob": 0.1641,
-"at": "2026-12-28T13:47:34Z"
+"mean": 0.1701,
+"prob": 0.161,
+"at": "2026-12-28T20:19:27Z"
 },
 "pick": {
 "action": "NO_LINE",
@@ -299916,7 +299916,7 @@
 ],
 "injury_uncertainty_count": 97
 },
-"age_hours": 11.5,
+"age_hours": 12.7,
 "stale": false,
 "snapshots_stored": 24,
 "history_append_only": true,
@@ -338107,71 +338107,71 @@
 "season": 2026,
 "week": 16,
 "game_type": "REG",
-"generated_at": "2026-12-28T20:31:23Z",
+"generated_at": "2026-12-28T21:43:04Z",
 "freshness": {
 "schedule": {
-"last": "2026-12-28T20:19:01Z",
-"age_hours": 0.2,
+"last": "2026-12-28T21:35:06Z",
+"age_hours": 0.1,
 "stale": false
 },
 "rosters": {
 "last": "2026-12-28T20:18:23Z",
-"age_hours": 0.2,
+"age_hours": 1.4,
 "stale": false
 },
 "depth": {
 "last": "2026-12-23T17:36:05Z",
-"age_hours": 122.9,
+"age_hours": 124.1,
 "stale": true
 },
 "injuries": {
 "last": "2026-12-28T20:18:25Z",
-"age_hours": 0.2,
+"age_hours": 1.4,
 "stale": false
 },
 "news": {
 "last": "2026-12-28T20:18:27Z",
-"age_hours": 0.2,
+"age_hours": 1.4,
 "stale": false
 },
 "odds": {
-"last": "2026-12-28T20:18:55Z",
-"age_hours": 0.2,
+"last": "2026-12-28T21:34:55Z",
+"age_hours": 0.1,
 "stale": false
 },
 "futures": {
 "last": "2026-12-22T19:21:19Z",
-"age_hours": 145.2,
+"age_hours": 146.3,
 "stale": false
 },
 "weather": {
 "last": "2026-12-28T20:18:32Z",
-"age_hours": 0.2,
+"age_hours": 1.4,
 "stale": false
 },
 "stats": {
-"last": "2026-12-28T20:19:01Z",
-"age_hours": 0.2,
+"last": "2026-12-28T21:35:07Z",
+"age_hours": 0.1,
 "stale": false
 },
 "projections": {
-"last": "2026-12-28T20:19:27Z",
-"age_hours": 0.2,
+"last": "2026-12-28T21:36:54Z",
+"age_hours": 0.1,
 "stale": false
 },
 "season_sim": {
 "last": "2026-12-28T09:01:13Z",
-"age_hours": 11.5,
+"age_hours": 12.7,
 "stale": false
 },
 "transactions": {
 "last": "2026-12-28T20:18:26Z",
-"age_hours": 0.2,
+"age_hours": 1.4,
 "stale": false
 }
 },
 "alerts": [
-"depth: 123h old",
+"depth: 124h old",
 "odds: 2 conflicting duplicate(s), 26 current-line conflict(s), 838 closing-line conflict(s) \u2014 see duplicate_odds diagnostic",
 "WARN closing-line capture: 11 Official(s) in 8 game(s) kicked off in the last 48h with no FanDuel close captured (CLV coverage gap)"
 ],
@@ -339063,7 +339063,7 @@
 ],
 "duplicate_odds_rows": 948456,
 "duplicate_odds": {
-"identical_resnapshots": 195266,
+"identical_resnapshots": 195268,
 "alternate_ladders": {
 "ladders": 60038,
 "rungs": 510813
@@ -339145,7 +339145,7 @@
 "conduct_events": 91,
 "current_alt_odds": 63797,
 "current_odds": 34634,
-"data_migrations": 42,
+"data_migrations": 43,
 "depth_charts": 2445,
 "drives": 55129,
 "feature_snapshots": 0,
@@ -339161,7 +339161,7 @@
 "news_articles": 16405,
 "news_entities": 29398,
 "news_impacts": 62663,
-"odds_snapshots": 5097570,
+"odds_snapshots": 5097574,
 "parlay_legs": 0,
 "player_aliases": 57373,
 "player_game_settlement": 227646,
@@ -339169,7 +339169,7 @@
 "players": 26524,
 "practice_reports": 0,
 "prediction_outcomes": 20548,
-"projections": 1729649,
+"projections": 1729825,
 "recovery_progress": 0,
 "rosters": 299611,
 "saved_parlays": 0,
@@ -339194,24 +339194,9 @@
 "weeks": 254
 },
 "provider_state": {
-"refresh-weather": {
-"status": "ok",
-"at": "2026-12-28T20:18:32Z",
-"errors": []
-},
-"refresh-odds": {
-"status": "ok",
-"at": "2026-12-28T20:18:57Z",
-"errors": []
-},
 "refresh-schedule": {
 "status": "ok",
-"at": "2026-12-28T20:19:01Z",
-"errors": []
-},
-"refresh-stats": {
-"status": "ok",
-"at": "2026-12-28T20:19:01Z",
+"at": "2026-12-28T21:35:06Z",
 "errors": []
 },
 "refresh-rosters": {
@@ -339232,6 +339217,21 @@
 "refresh-news": {
 "status": "ok",
 "at": "2026-12-28T20:18:27Z",
+"errors": []
+},
+"refresh-weather": {
+"status": "ok",
+"at": "2026-12-28T20:18:32Z",
+"errors": []
+},
+"refresh-odds": {
+"status": "ok",
+"at": "2026-12-28T20:18:57Z",
+"errors": []
+},
+"refresh-stats": {
+"status": "ok",
+"at": "2026-12-28T21:35:07Z",
 "errors": []
 }
 },
@@ -339312,7 +339312,7 @@
 "combined_cap": 100000,
 "nfl_target": 40000,
 "mlb_target": 60000,
-"credits_week": 2776,
+"credits_week": 2693,
 "credits_month": 11807,
 "mlb_estimated_month": 540,
 "mlb_estimate_method": "inferred from account usage minus NFL ledger",
@@ -339394,7 +339394,7 @@
 "usage_by_sportsbook_note": "credits of every request that included the book; a request costs the same whichever books it lists",
 "avg_credits_per_refresh": 112.45,
 "failed_calls_month": 32,
-"updated_at": "2026-12-28T20:31:23Z"
+"updated_at": "2026-12-28T21:43:04Z"
 },
 "odds_refresh_state": {
 "futures": "2026-12-22T19:21:18.620997+00:00",
@@ -339999,7 +339999,7 @@
 }
 }
 },
-"graded_at": "2026-12-28T20:19:14Z",
+"graded_at": "2026-12-28T21:35:18Z",
 "coverage": {
 "scheduled": 135,
 "final": 118,
@@ -340179,7 +340179,7 @@
 "log_loss_improvement": 0.0086
 }
 },
-"graded_at": "2026-12-28T20:19:14Z",
+"graded_at": "2026-12-28T21:35:18Z",
 "coverage": {
 "scheduled": 58,
 "final": 58,
@@ -340244,7 +340244,7 @@
 "log_loss_improvement": 0.0088
 }
 },
-"graded_at": "2026-12-28T20:19:14Z",
+"graded_at": "2026-12-28T21:35:18Z",
 "coverage": {
 "scheduled": 120,
 "final": 103,
@@ -340354,7 +340354,7 @@
 "combined_cap": 100000,
 "nfl_target": 40000,
 "mlb_target": 60000,
-"credits_week": 2776,
+"credits_week": 2693,
 "credits_month": 11807,
 "mlb_estimated_month": 540,
 "mlb_estimate_method": "inferred from account usage minus NFL ledger",
@@ -340407,8 +340407,8 @@
 "workflow": "scheduler"
 },
 "next_refresh_estimate": {
-"credits": 0,
-"requests": 0,
+"credits": 15,
+"requests": 2,
 "approved": true,
 "policy": "NORMAL"
 },
@@ -340441,7 +340441,7 @@
 "usage_by_sportsbook_note": "credits of every request that included the book; a request costs the same whichever books it lists",
 "avg_credits_per_refresh": 112.45,
 "failed_calls_month": 32,
-"updated_at": "2026-12-28T20:31:31Z",
+"updated_at": "2026-12-28T21:43:16Z",
 "credit_checks": [
 {
 "at": "2026-12-25T21:30:32Z",
@@ -341300,7 +341300,7 @@
 "detail": "build ran inside GitHub Actions",
 "where": "https://github.com/amercado19/nfl-pipeline/actions",
 "health": "healthy",
-"health_detail": "probe 265 ms at 2026-12-28T13:57:32Z"
+"health_detail": "probe 275 ms at 2026-12-28T20:33:12Z"
 },
 {
 "name": "Database Connected",
@@ -341321,7 +341321,7 @@
 "closing-line value"
 ],
 "health": "healthy",
-"health_detail": "probe 153 ms at 2026-12-28T13:57:32Z"
+"health_detail": "probe 184 ms at 2026-12-28T20:33:12Z"
 },
 {
 "name": "Weather Provider",
@@ -341329,7 +341329,7 @@
 "detail": "Open-Meteo (no key required); last run 2026-12-28T20:18:32Z",
 "where": "no credential needed",
 "health": "healthy",
-"health_detail": "probe 115 ms at 2026-12-28T13:57:32Z"
+"health_detail": "probe 198 ms at 2026-12-28T20:33:12Z"
 },
 {
 "name": "News Provider",
@@ -341337,7 +341337,7 @@
 "detail": "ESPN / CBS / PFT RSS (no key required); last run 2026-12-28T20:18:27Z",
 "where": "no credential needed",
 "health": "healthy",
-"health_detail": "probe 57 ms at 2026-12-28T13:57:32Z"
+"health_detail": "probe 98 ms at 2026-12-28T20:33:12Z"
 },
 {
 "name": "Deployment Token",
@@ -341348,7 +341348,7 @@
 "automatic dashboard publish to amercado19/nfl-dashboard"
 ],
 "health": "healthy",
-"health_detail": "last publish succeeded at 2026-12-28T13:59:59Z"
+"health_detail": "last publish succeeded at 2026-12-28T20:36:34Z"
 },
 {
 "name": "Dashboard Publisher",
@@ -341356,7 +341356,7 @@
 "detail": "reusable workflow publishes site/ to amercado19/nfl-dashboard (GitHub Pages)",
 "where": "https://amercado19.github.io/nfl-dashboard/",
 "health": "healthy",
-"health_detail": "last publish succeeded at 2026-12-28T13:59:59Z"
+"health_detail": "last publish succeeded at 2026-12-28T20:36:34Z"
 }
 ],
 "setup": {
@@ -341397,7 +341397,7 @@
 "note": "The dashboard keeps working on projections and public data while credentials are missing; only the listed features are blocked."
 },
 "runs": {
-"n_recorded": 822,
+"n_recorded": 823,
 "workflows": [
 {
 "workflow": "backtest-models",
@@ -341431,15 +341431,15 @@
 },
 {
 "workflow": "scheduler",
-"runs": 820,
+"runs": 821,
 "failures_14d": 0,
 "last": {
-"at": "2026-12-28T13:59:59Z",
+"at": "2026-12-28T20:36:34Z",
 "status": "success",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/52306878070",
-"duration_s": 815
+"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/52376111384",
+"duration_s": 1094
 },
-"last_success": "2026-12-28T13:59:59Z",
+"last_success": "2026-12-28T20:36:34Z",
 "last_failure": {
 "at": "2026-11-18T07:07:42Z",
 "url": "https://github.com/amercado19/nfl-pipeline/actions/runs/44255922496",
@@ -341456,49 +341456,25 @@
 ],
 "recent_failures": [],
 "currently_failing": [],
-"last_successful_run": "2026-12-28T13:59:59Z",
+"last_successful_run": "2026-12-28T20:36:34Z",
 "status": "ok",
 "note": "one row per GitHub Actions execution (scheduler + manual); written by the run-summary step before the store is committed"
 },
 "scheduler": {
 "phase_now": "game_day",
 "watchdog": {
-"last_expected_run_utc": "2026-12-28T19:15Z",
-"last_actual_start_utc": "2026-12-28T13:46Z",
+"last_expected_run_utc": "2026-12-28T21:15Z",
+"last_actual_start_utc": "2026-12-28T20:18Z",
 "window_hours": 26,
 "tolerances": {
 "delayed_after_min": 20,
 "missed_after_min": 90
 },
-"expected_firings": 44,
+"expected_firings": 45,
 "on_time": 1,
-"delayed": 3,
-"missed": 9,
+"delayed": 4,
+"missed": 8,
 "rows": [
-{
-"due_utc": "2026-12-27T20:30Z",
-"slot": "prekick_30m",
-"expected_to_run": false,
-"started_utc": null,
-"delay_min": null,
-"status": "SKIPPED_BY_GATE"
-},
-{
-"due_utc": "2026-12-27T20:40Z",
-"slot": "close_capture",
-"expected_to_run": false,
-"started_utc": null,
-"delay_min": null,
-"status": "SKIPPED_BY_GATE"
-},
-{
-"due_utc": "2026-12-27T20:52Z",
-"slot": "close_capture",
-"expected_to_run": false,
-"started_utc": null,
-"delay_min": null,
-"status": "SKIPPED_BY_GATE"
-},
 {
 "due_utc": "2026-12-27T21:15Z",
 "slot": "gameday_2h",
@@ -341673,7 +341649,7 @@
 "expected_to_run": true,
 "started_utc": null,
 "delay_min": null,
-"status": "MISSED_STALE"
+"status": "MISSED_RECOVERED"
 },
 {
 "due_utc": "2026-12-28T16:00Z",
@@ -341729,7 +341705,7 @@
 "expected_to_run": true,
 "started_utc": null,
 "delay_min": null,
-"status": "MISSED_STALE"
+"status": "MISSED_RECOVERED"
 },
 {
 "due_utc": "2026-12-28T17:30Z",
@@ -341759,9 +341735,9 @@
 "due_utc": "2026-12-28T19:15Z",
 "slot": "gameday_2h",
 "expected_to_run": true,
-"started_utc": null,
-"delay_min": null,
-"status": "PENDING"
+"started_utc": "2026-12-28T20:18Z",
+"delay_min": 63,
+"status": "DELAYED"
 },
 {
 "due_utc": "2026-12-28T19:40Z",
@@ -341769,7 +341745,7 @@
 "expected_to_run": false,
 "started_utc": null,
 "delay_min": null,
-"status": "PENDING"
+"status": "SKIPPED_BY_GATE"
 },
 {
 "due_utc": "2026-12-28T19:52Z",
@@ -341777,7 +341753,7 @@
 "expected_to_run": false,
 "started_utc": null,
 "delay_min": null,
-"status": "PENDING"
+"status": "SKIPPED_BY_GATE"
 },
 {
 "due_utc": "2026-12-28T20:00Z",
@@ -341785,7 +341761,7 @@
 "expected_to_run": false,
 "started_utc": null,
 "delay_min": null,
-"status": "PENDING"
+"status": "SKIPPED_BY_GATE"
 },
 {
 "due_utc": "2026-12-28T20:30Z",
@@ -341794,18 +341770,42 @@
 "started_utc": null,
 "delay_min": null,
 "status": "PENDING"
+},
+{
+"due_utc": "2026-12-28T20:40Z",
+"slot": "close_capture",
+"expected_to_run": false,
+"started_utc": null,
+"delay_min": null,
+"status": "PENDING"
+},
+{
+"due_utc": "2026-12-28T20:52Z",
+"slot": "close_capture",
+"expected_to_run": false,
+"started_utc": null,
+"delay_min": null,
+"status": "PENDING"
+},
+{
+"due_utc": "2026-12-28T21:15Z",
+"slot": "gameday_2h",
+"expected_to_run": true,
+"started_utc": null,
+"delay_min": null,
+"status": "PENDING"
 }
 ],
-"missed_stale": 2,
-"recovered": 7,
-"state": "MISSED_STALE",
+"missed_stale": 0,
+"recovered": 8,
+"state": "RECOVERED",
 "note": "GitHub Actions cron is best-effort: events routinely arrive late and are sometimes skipped under load. A MISSED/DELAYED row here is a SCHEDULING problem (data goes stale until the next slot), never a pipeline failure \u2014 those are tracked separately from recorded run statuses."
 },
 "next_kick": "2026-12-29T01:15:00+00:00",
 "last_kick": "2026-12-28T01:20:00+00:00",
 "next_run": {
-"at_utc": "2026-12-28T21:15:00Z",
-"at_et": "Mon 2026-12-28 16:15 ET",
+"at_utc": "2026-12-28T23:15:00Z",
+"at_et": "Mon 2026-12-28 18:15 ET",
 "slot": "gameday_2h",
 "cron": "15 11,13,15,17,19,21,23 * 9-12,1-2 *",
 "group": "gameday_2h",
@@ -342088,23 +342088,21 @@
 "dashboard_repo": "https://github.com/amercado19/nfl-dashboard",
 "site_url": "https://amercado19.github.io/nfl-dashboard/",
 "version": "nfl-picks 0.62.3",
-"commit": "4f612b56bf34",
+"commit": "1df2cdd3d5ed",
 "branch": "main",
 "tag": null,
 "dashboard_commit": {
-"ok": true,
-"sha": "2e7eac34f70a",
-"message": "Auto-publish NFL 2026-12-28 13:57 UTC",
-"date": "2026-12-28T13:57:24Z",
-"url": "https://github.com/amercado19/nfl-dashboard/commit/2e7eac34f70abe951ed2378f49763fc08b3d8710"
+"ok": false,
+"sha": "INSUFFICIENT DATA",
+"error": "HTTP 403"
 },
 "pages": {
 "reachable": true,
 "status": 200,
-"latency_ms": 577,
+"latency_ms": 541,
 "live_version": "0.62.3",
-"live_build": "eed3001d7b69",
-"live_generated_at": "2026-12-28T13:57:10Z",
+"live_build": "4f612b56bf34",
+"live_generated_at": "2026-12-28T20:32:47Z",
 "in_sync": false
 },
 "method": "GitHub Actions (scheduler) \u2192 SSH deploy key \u2192 amercado19/nfl-dashboard \u2192 GitHub Pages",
@@ -342114,7 +342112,7 @@
 },
 "repository_connectivity": {
 "pipeline_api": false,
-"dashboard_api": true,
+"dashboard_api": false,
 "site": true
 },
 "github_api": {
@@ -342122,15 +342120,15 @@
 "kind": "rate_limit",
 "ok": true,
 "status": 200,
-"latency_ms": 265,
+"latency_ms": 275,
 "bytes": 1232,
 "rate_limit": {
 "remaining": "4999",
 "limit": "5000"
 },
 "authenticated": true,
-"probed_at": "2026-12-28T13:57:32Z",
-"run_id": "52306878070"
+"probed_at": "2026-12-28T20:33:12Z",
+"run_id": "52376111384"
 },
 "latest_workflow": null,
 "latest_completed_workflow": null,
@@ -342143,15 +342141,15 @@
 },
 "publish": {
 "last": {
-"recorded_at": "2026-12-28T13:59:59Z",
+"recorded_at": "2026-12-28T20:36:34Z",
 "workflow": "scheduler",
-"run_id": "52306878070",
+"run_id": "52376111384",
 "attempt": "1",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/52306878070",
+"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/52376111384",
 "trigger": "schedule",
 "status": "success",
-"started_at": "2026-12-28T13:46:25Z",
-"duration_s": 815,
+"started_at": "2026-12-28T20:18:20Z",
+"duration_s": 1094,
 "steps": [
 "python -m nfl_picks refresh schedule",
 "python -m nfl_picks refresh rosters",
@@ -342176,7 +342174,7 @@
 "simulate-season"
 ],
 "alerts": [
-"depth: 116h old",
+"depth: 123h old",
 "odds: 2 conflicting duplicate(s), 26 current-line conflict(s), 838 closing-line conflict(s) \u2014 see duplicate_odds diagnostic",
 "WARN closing-line capture: 11 Official(s) in 8 game(s) kicked off in the last 48h with no FanDuel close captured (CLV coverage gap)"
 ],
@@ -342185,28 +342183,28 @@
 "deploy_key_present": true,
 "push_token_present": false,
 "odds_estimated_credits": 0,
-"credits_month_nfl": 11788,
+"credits_month_nfl": 11807,
 "publish_status": "success",
-"publish_duration_s": 323,
+"publish_duration_s": 438,
 "publish_verify": {
 "ok": true,
 "checks": 198,
 "failed": [],
-"build_id": "eed3001d7b69"
+"build_id": "4f612b56bf34"
 },
 "phase": null,
 "group": null
 },
 "last_success": {
-"recorded_at": "2026-12-28T13:59:59Z",
+"recorded_at": "2026-12-28T20:36:34Z",
 "workflow": "scheduler",
-"run_id": "52306878070",
+"run_id": "52376111384",
 "attempt": "1",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/52306878070",
+"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/52376111384",
 "trigger": "schedule",
 "status": "success",
-"started_at": "2026-12-28T13:46:25Z",
-"duration_s": 815,
+"started_at": "2026-12-28T20:18:20Z",
+"duration_s": 1094,
 "steps": [
 "python -m nfl_picks refresh schedule",
 "python -m nfl_picks refresh rosters",
@@ -342231,7 +342229,7 @@
 "simulate-season"
 ],
 "alerts": [
-"depth: 116h old",
+"depth: 123h old",
 "odds: 2 conflicting duplicate(s), 26 current-line conflict(s), 838 closing-line conflict(s) \u2014 see duplicate_odds diagnostic",
 "WARN closing-line capture: 11 Official(s) in 8 game(s) kicked off in the last 48h with no FanDuel close captured (CLV coverage gap)"
 ],
@@ -342240,14 +342238,14 @@
 "deploy_key_present": true,
 "push_token_present": false,
 "odds_estimated_credits": 0,
-"credits_month_nfl": 11788,
+"credits_month_nfl": 11807,
 "publish_status": "success",
-"publish_duration_s": 323,
+"publish_duration_s": 438,
 "publish_verify": {
 "ok": true,
 "checks": 198,
 "failed": [],
-"build_id": "eed3001d7b69"
+"build_id": "4f612b56bf34"
 },
 "phase": null,
 "group": null
@@ -342355,18 +342353,18 @@
 "phase": null,
 "group": null
 },
-"n": 696,
-"latest_duration_s": 323,
+"n": 697,
+"latest_duration_s": 438,
 "result": "success",
 "verify": {
 "ok": true,
 "checks": 198,
 "failed": [],
-"build_id": "eed3001d7b69"
+"build_id": "4f612b56bf34"
 }
 },
 "runs": {
-"n_recorded": 822,
+"n_recorded": 823,
 "workflows": [
 {
 "workflow": "backtest-models",
@@ -342400,15 +342398,15 @@
 },
 {
 "workflow": "scheduler",
-"runs": 820,
+"runs": 821,
 "failures_14d": 0,
 "last": {
-"at": "2026-12-28T13:59:59Z",
+"at": "2026-12-28T20:36:34Z",
 "status": "success",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/52306878070",
-"duration_s": 815
+"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/52376111384",
+"duration_s": 1094
 },
-"last_success": "2026-12-28T13:59:59Z",
+"last_success": "2026-12-28T20:36:34Z",
 "last_failure": {
 "at": "2026-11-18T07:07:42Z",
 "url": "https://github.com/amercado19/nfl-pipeline/actions/runs/44255922496",
@@ -342425,7 +342423,7 @@
 ],
 "recent_failures": [],
 "currently_failing": [],
-"last_successful_run": "2026-12-28T13:59:59Z",
+"last_successful_run": "2026-12-28T20:36:34Z",
 "status": "ok",
 "note": "one row per GitHub Actions execution (scheduler + manual); written by the run-summary step before the store is committed"
 },
@@ -342435,60 +342433,60 @@
 "problem": "GitHub API not reachable from the runner",
 "system": "api.github.com",
 "credential": "GH_TOKEN (built-in)",
-"fix": "HTTP 404"
+"fix": "HTTP 403"
 }
 ],
-"checked_at": "2026-12-28T20:31:34Z",
+"checked_at": "2026-12-28T21:43:17Z",
 "checked_in_actions": true
 },
 "providers": {
 "odds_api": {
 "label": "The Odds API",
 "health": "healthy",
-"latency_ms": 153,
+"latency_ms": 184,
 "latency_ms_median": 162,
-"last_probe": "2026-12-28T13:57:32Z",
-"last_success": "2026-12-28T13:57:32Z",
+"last_probe": "2026-12-28T20:33:12Z",
+"last_success": "2026-12-28T20:33:12Z",
 "last_failure": null,
 "success_rate": 1.0,
 "probes": 714,
 "rate_limit": {
-"remaining": "87672",
-"used": "12328",
+"remaining": "87653",
+"used": "12347",
 "last_cost": "0"
 },
 "status": 200,
 "error": null,
 "last_job_success": "2026-12-28T20:18:57Z",
 "last_job_failure": null,
-"next_refresh": "2026-12-28T21:15:00Z",
+"next_refresh": "2026-12-28T23:15:00Z",
 "credential": "ODDS_API_KEY"
 },
 "espn": {
 "label": "ESPN",
 "health": "healthy",
-"latency_ms": 111,
+"latency_ms": 207,
 "latency_ms_median": 142,
-"last_probe": "2026-12-28T13:57:31Z",
-"last_success": "2026-12-28T13:57:31Z",
+"last_probe": "2026-12-28T20:33:11Z",
+"last_success": "2026-12-28T20:33:11Z",
 "last_failure": null,
 "success_rate": 1.0,
 "probes": 714,
 "rate_limit": null,
 "status": 200,
 "error": null,
-"last_job_success": "2026-12-28T20:19:01Z",
+"last_job_success": "2026-12-28T21:35:06Z",
 "last_job_failure": null,
-"next_refresh": "2026-12-28T21:15:00Z",
+"next_refresh": "2026-12-28T23:15:00Z",
 "credential": "none required"
 },
 "nflverse": {
 "label": "nflverse",
 "health": "healthy",
-"latency_ms": 249,
+"latency_ms": 212,
 "latency_ms_median": 205,
-"last_probe": "2026-12-28T13:57:32Z",
-"last_success": "2026-12-28T13:57:32Z",
+"last_probe": "2026-12-28T20:33:11Z",
+"last_success": "2026-12-28T20:33:11Z",
 "last_failure": {
 "at": "2026-10-07T05:42:33Z",
 "error": "HTTP 404",
@@ -342499,18 +342497,18 @@
 "rate_limit": null,
 "status": 200,
 "error": null,
-"last_job_success": "2026-12-28T20:19:01Z",
+"last_job_success": "2026-12-28T21:35:07Z",
 "last_job_failure": null,
-"next_refresh": "2026-12-28T21:15:00Z",
+"next_refresh": "2026-12-28T23:15:00Z",
 "credential": "none required"
 },
 "open_meteo": {
 "label": "Open-Meteo (weather)",
 "health": "healthy",
-"latency_ms": 115,
-"latency_ms_median": 311,
-"last_probe": "2026-12-28T13:57:32Z",
-"last_success": "2026-12-28T13:57:32Z",
+"latency_ms": 198,
+"latency_ms_median": 310,
+"last_probe": "2026-12-28T20:33:12Z",
+"last_success": "2026-12-28T20:33:12Z",
 "last_failure": {
 "at": "2026-12-03T11:58:47Z",
 "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
@@ -342523,16 +342521,16 @@
 "error": null,
 "last_job_success": "2026-12-28T20:18:32Z",
 "last_job_failure": null,
-"next_refresh": "2026-12-28T21:15:00Z",
+"next_refresh": "2026-12-28T23:15:00Z",
 "credential": "none required"
 },
 "rss": {
 "label": "RSS news",
 "health": "healthy",
-"latency_ms": 57,
+"latency_ms": 98,
 "latency_ms_median": 73,
-"last_probe": "2026-12-28T13:57:32Z",
-"last_success": "2026-12-28T13:57:32Z",
+"last_probe": "2026-12-28T20:33:12Z",
+"last_success": "2026-12-28T20:33:12Z",
 "last_failure": null,
 "success_rate": 1.0,
 "probes": 714,
@@ -342541,16 +342539,16 @@
 "error": null,
 "last_job_success": "2026-12-28T20:18:27Z",
 "last_job_failure": null,
-"next_refresh": "2026-12-28T21:15:00Z",
+"next_refresh": "2026-12-28T23:15:00Z",
 "credential": "none required"
 },
 "github_api": {
 "label": "GitHub API",
 "health": "healthy",
-"latency_ms": 265,
+"latency_ms": 275,
 "latency_ms_median": 272,
-"last_probe": "2026-12-28T13:57:32Z",
-"last_success": "2026-12-28T13:57:32Z",
+"last_probe": "2026-12-28T20:33:12Z",
+"last_success": "2026-12-28T20:33:12Z",
 "last_failure": null,
 "success_rate": 1.0,
 "probes": 715,
@@ -342568,10 +342566,10 @@
 "github_pages": {
 "label": "GitHub Pages (live site)",
 "health": "healthy",
-"latency_ms": 48,
+"latency_ms": 98,
 "latency_ms_median": 104,
-"last_probe": "2026-12-28T13:57:32Z",
-"last_success": "2026-12-28T13:57:32Z",
+"last_probe": "2026-12-28T20:33:12Z",
+"last_success": "2026-12-28T20:33:12Z",
 "last_failure": null,
 "success_rate": 1.0,
 "probes": 715,
@@ -342588,44 +342586,44 @@
 "app_version": "nfl-picks 0.62.3",
 "pipeline_version": "0.62.3",
 "dashboard_version": "0.62.3",
-"git_commit": "4f612b56bf34",
+"git_commit": "1df2cdd3d5ed",
 "git_tag": null,
-"build_timestamp": "2026-12-28T20:32:45Z",
+"build_timestamp": "2026-12-28T21:43:50Z",
 "data_timestamp": null,
-"prediction_timestamp": "2026-12-28T20:19:27Z",
-"prediction_run_id": "proj-2026-w16-20261228T201927Z-6ed3a",
-"n_projection_rows": 1729649,
+"prediction_timestamp": "2026-12-28T21:36:54Z",
+"prediction_run_id": "proj-2026-w16-20261228T213654Z-2cc57",
+"n_projection_rows": 1729825,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "feature_version": "team-v1",
 "simulation_version": "game-sim-v1 (n_sims 10000)",
 "explain_version": "explain-v1",
 "calibration_version": "2026-12-22T19:46:27Z",
 "calibration_method": "isotonic (PAVA), out-of-sample walk-forward rows only; applied inside the fitted support and only when the week-blocked cross-fit Brier improves on the raw probability",
-"last_deployment": "2026-12-28T13:59:59Z",
-"last_publish_attempt": "2026-12-28T13:59:59Z",
+"last_deployment": "2026-12-28T20:36:34Z",
+"last_publish_attempt": "2026-12-28T20:36:34Z",
 "last_publish_result": "success",
 "latest_workflow": {
-"at": "2026-12-28T13:59:59Z",
+"at": "2026-12-28T20:36:34Z",
 "status": "success",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/52306878070",
-"duration_s": 815
+"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/52376111384",
+"duration_s": 1094
 },
-"last_successful_run": "2026-12-28T13:59:59Z",
+"last_successful_run": "2026-12-28T20:36:34Z",
 "last_commands": {
-"grade": "2026-12-28T13:59:59Z",
+"grade": "2026-12-28T20:36:34Z",
 "calibration-report": "2026-12-23T15:22:20Z",
 "retrain": "2026-12-22T20:00:17Z",
-"project": "2026-12-28T13:59:59Z",
+"project": "2026-12-28T20:36:34Z",
 "attribute-errors": "2026-12-28T09:13:59Z",
 "evaluate-week": "2026-12-28T09:13:59Z",
-"refresh": "2026-12-28T13:59:59Z"
+"refresh": "2026-12-28T20:36:34Z"
 },
 "python_version": "3.11.18",
 "schema_version": 15,
 "git_branch": "main",
 "next_scheduled_run": {
-"at_utc": "2026-12-28T21:15:00Z",
-"at_et": "Mon 2026-12-28 16:15 ET",
+"at_utc": "2026-12-28T23:15:00Z",
+"at_et": "Mon 2026-12-28 18:15 ET",
 "slot": "gameday_2h",
 "cron": "15 11,13,15,17,19,21,23 * 9-12,1-2 *",
 "group": "gameday_2h",
@@ -342656,44 +342654,44 @@
 "app_version": "nfl-picks 0.62.3",
 "pipeline_version": "0.62.3",
 "dashboard_version": "0.62.3",
-"git_commit": "4f612b56bf34",
+"git_commit": "1df2cdd3d5ed",
 "git_tag": null,
-"build_timestamp": "2026-12-28T20:32:45Z",
-"data_timestamp": "2026-12-28T20:19:27Z",
-"prediction_timestamp": "2026-12-28T20:19:27Z",
-"prediction_run_id": "proj-2026-w16-20261228T201927Z-6ed3a",
-"n_projection_rows": 1729649,
+"build_timestamp": "2026-12-28T21:43:50Z",
+"data_timestamp": "2026-12-28T21:36:54Z",
+"prediction_timestamp": "2026-12-28T21:36:54Z",
+"prediction_run_id": "proj-2026-w16-20261228T213654Z-2cc57",
+"n_projection_rows": 1729825,
 "model_version": "game-ridge-v1-2018-2026-202609151720",
 "feature_version": "team-v1",
 "simulation_version": "game-sim-v1 (n_sims 10000)",
 "explain_version": "explain-v1",
 "calibration_version": "2026-12-22T19:46:27Z",
 "calibration_method": "isotonic (PAVA), out-of-sample walk-forward rows only; applied inside the fitted support and only when the week-blocked cross-fit Brier improves on the raw probability",
-"last_deployment": "2026-12-28T13:59:59Z",
-"last_publish_attempt": "2026-12-28T13:59:59Z",
+"last_deployment": "2026-12-28T20:36:34Z",
+"last_publish_attempt": "2026-12-28T20:36:34Z",
 "last_publish_result": "success",
 "latest_workflow": {
-"at": "2026-12-28T13:59:59Z",
+"at": "2026-12-28T20:36:34Z",
 "status": "success",
-"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/52306878070",
-"duration_s": 815
+"url": "https://github.com/amercado19/nfl-pipeline/actions/runs/52376111384",
+"duration_s": 1094
 },
-"last_successful_run": "2026-12-28T13:59:59Z",
+"last_successful_run": "2026-12-28T20:36:34Z",
 "last_commands": {
-"grade": "2026-12-28T13:59:59Z",
+"grade": "2026-12-28T20:36:34Z",
 "calibration-report": "2026-12-23T15:22:20Z",
 "retrain": "2026-12-22T20:00:17Z",
-"project": "2026-12-28T13:59:59Z",
+"project": "2026-12-28T20:36:34Z",
 "attribute-errors": "2026-12-28T09:13:59Z",
 "evaluate-week": "2026-12-28T09:13:59Z",
-"refresh": "2026-12-28T13:59:59Z"
+"refresh": "2026-12-28T20:36:34Z"
 },
 "python_version": "3.11.18",
 "schema_version": 15,
 "git_branch": "main",
 "next_scheduled_run": {
-"at_utc": "2026-12-28T21:15:00Z",
-"at_et": "Mon 2026-12-28 16:15 ET",
+"at_utc": "2026-12-28T23:15:00Z",
+"at_et": "Mon 2026-12-28 18:15 ET",
 "slot": "gameday_2h",
 "cron": "15 11,13,15,17,19,21,23 * 9-12,1-2 *",
 "group": "gameday_2h",
@@ -342722,15 +342720,15 @@
 "attribution": {
 "season": 2026,
 "mode": "LIVE",
-"n": 1352,
+"n": 1353,
 "status": "OK",
-"generated_at": "2026-12-28T09:00:57Z",
+"generated_at": "2026-12-28T21:36:51Z",
 "model_versions": [
 "game-ridge-v1-2018-2025-202608281538",
 "game-ridge-v1-2018-2026-202609151720"
 ],
 "significant_z": 1.5,
-"total_abs_error": 40907.514,
+"total_abs_error": 40911.465,
 "avoidable_n": 48,
 "by_category": {
 "Unexpected injury": {
@@ -342745,11 +342743,11 @@
 "measurable": true
 },
 "Unexpected inactive": {
-"n": 346,
-"share": 0.2559,
-"mean_abs_error": 25.579,
-"mean_abs_z": 2.167,
-"total_abs_error": 8850.44,
+"n": 347,
+"share": 0.2565,
+"mean_abs_error": 25.517,
+"mean_abs_z": 2.165,
+"total_abs_error": 8854.391,
 "avoidable_n": 0,
 "over_n": 282,
 "secondary_n": 41,
@@ -342757,7 +342755,7 @@
 },
 "Role change": {
 "n": 37,
-"share": 0.0274,
+"share": 0.0273,
 "mean_abs_error": 35.531,
 "mean_abs_z": 2.546,
 "total_abs_error": 1314.649,
@@ -342768,7 +342766,7 @@
 },
 "Depth chart error": {
 "n": 14,
-"share": 0.0104,
+"share": 0.0103,
 "mean_abs_error": 27.627,
 "mean_abs_z": 2.572,
 "total_abs_error": 386.784,
@@ -342779,7 +342777,7 @@
 },
 "Quarterback change": {
 "n": 113,
-"share": 0.0836,
+"share": 0.0835,
 "mean_abs_error": 38.799,
 "mean_abs_z": 2.461,
 "total_abs_error": 4384.291,
@@ -342790,7 +342788,7 @@
 },
 "Game script": {
 "n": 265,
-"share": 0.196,
+"share": 0.1959,
 "mean_abs_error": 28.196,
 "mean_abs_z": 2.51,
 "total_abs_error": 7471.821,
@@ -342801,7 +342799,7 @@
 },
 "Blowout": {
 "n": 116,
-"share": 0.0858,
+"share": 0.0857,
 "mean_abs_error": 37.99,
 "mean_abs_z": 2.297,
 "total_abs_error": 4406.792,
@@ -342834,7 +342832,7 @@
 },
 "Overtime": {
 "n": 60,
-"share": 0.0444,
+"share": 0.0443,
 "mean_abs_error": 27.911,
 "mean_abs_z": 2.672,
 "total_abs_error": 1674.653,
@@ -342878,7 +342876,7 @@
 },
 "Variance": {
 "n": 106,
-"share": 0.0784,
+"share": 0.0783,
 "mean_abs_error": 23.707,
 "mean_abs_z": 1.911,
 "total_abs_error": 2512.989,
@@ -342966,7 +342964,7 @@
 },
 "passing_attempts": {
 "n": 120,
-"share": 0.0888,
+"share": 0.0887,
 "mean_abs_error": 15.15,
 "mean_abs_z": 2.408,
 "total_abs_error": 1818.005,
@@ -343008,7 +343006,7 @@
 },
 "passing_tds": {
 "n": 85,
-"share": 0.0629,
+"share": 0.0628,
 "mean_abs_error": 1.873,
 "mean_abs_z": 1.905,
 "total_abs_error": 159.178,
@@ -343049,7 +343047,7 @@
 },
 "receiving_yards": {
 "n": 358,
-"share": 0.2648,
+"share": 0.2646,
 "mean_abs_error": 55.676,
 "mean_abs_z": 2.433,
 "total_abs_error": 19932.12,
@@ -343073,15 +343071,15 @@
 }
 },
 "receptions": {
-"n": 404,
-"share": 0.2988,
+"n": 405,
+"share": 0.2993,
 "mean_abs_error": 3.809,
-"mean_abs_z": 2.256,
-"total_abs_error": 1538.685,
+"mean_abs_z": 2.255,
+"total_abs_error": 1542.636,
 "avoidable_n": 18,
 "over_n": 342,
 "categories": {
-"Unexpected inactive": 110,
+"Unexpected inactive": 111,
 "Game script": 78,
 "Target redistribution": 32,
 "Quarterback change": 29,
@@ -343110,7 +343108,7 @@
 },
 "rushing_yards": {
 "n": 188,
-"share": 0.1391,
+"share": 0.139,
 "mean_abs_error": 46.706,
 "mean_abs_z": 3.126,
 "total_abs_error": 8780.725,
@@ -343168,7 +343166,7 @@
 },
 "QB": {
 "n": 438,
-"share": 0.324,
+"share": 0.3237,
 "mean_abs_error": 25.689,
 "mean_abs_z": 2.527,
 "total_abs_error": 11251.878,
@@ -343192,7 +343190,7 @@
 },
 "RB": {
 "n": 313,
-"share": 0.2315,
+"share": 0.2313,
 "mean_abs_error": 34.857,
 "mean_abs_z": 2.561,
 "total_abs_error": 10910.121,
@@ -343242,15 +343240,15 @@
 }
 },
 "WR": {
-"n": 362,
-"share": 0.2678,
-"mean_abs_error": 34.651,
-"mean_abs_z": 2.19,
-"total_abs_error": 12543.578,
+"n": 363,
+"share": 0.2683,
+"mean_abs_error": 34.566,
+"mean_abs_z": 2.188,
+"total_abs_error": 12547.529,
 "avoidable_n": 12,
 "over_n": 327,
 "categories": {
-"Unexpected inactive": 78,
+"Unexpected inactive": 79,
 "Game script": 62,
 "Blowout": 37,
 "Quarterback change": 32,
@@ -343270,17 +343268,17 @@
 "priorities": [
 {
 "category": "Unexpected inactive",
-"total_abs_error": 8850.44,
+"total_abs_error": 8854.391,
 "share_of_total_abs_error": 0.2164,
-"total_abs_z": 749.618,
-"n": 346,
+"total_abs_z": 751.344,
+"n": 347,
 "avoidable_n": 0,
-"mean_abs_z": 2.167,
+"mean_abs_z": 2.165,
 "by_market_abs_error": {
 "receiving_yards": 4907.975,
 "rushing_yards": 2163.413,
 "passing_yards": 714.232,
-"receptions": 396.836,
+"receptions": 400.787,
 "passing_attempts": 353.178,
 "passing_completions": 249.523,
 "passing_tds": 39.682,
@@ -343290,7 +343288,7 @@
 {
 "category": "Game script",
 "total_abs_error": 7471.821,
-"share_of_total_abs_error": 0.1827,
+"share_of_total_abs_error": 0.1826,
 "total_abs_z": 665.198,
 "n": 265,
 "avoidable_n": 0,
@@ -344463,15 +344461,15 @@
 "games": 272,
 "team_game_stats": 478,
 "player_game_stats": 4669,
-"injuries": 12132,
-"weather_observations": 5424,
+"injuries": 12135,
+"weather_observations": 5490,
 "depth_chart_snapshots": 1,
 "pbp_garbage_time": "cached play-by-play",
 "market_mae_proxy_from": "none",
-"rows_evaluated": 16040
+"rows_evaluated": 16074
 },
 "skipped": {
-"binary_market": 3513,
+"binary_market": 3521,
 "no_game": 0,
 "no_sd": 12
 }
@@ -350310,7 +350308,7 @@
 "season": 2026,
 "method": "Opponent-adjusted EPA/play allowed: ridge regression (lambda=40) on offense + defense indicators. Regular season; garbage time (win prob <5% or >95%), kneels, spikes and 2-pt tries excluded. Rush = designed runs; pass = dropbacks incl. sacks and scrambles. Rank 1 = toughest of 32.",
 "source": "nflverse play_by_play_2026",
-"generated_at": "2026-12-28T20:32:45Z",
+"generated_at": "2026-12-28T21:43:50Z",
 "backtest": {
 "generated": "2026-10-30",
 "script": "scripts/research/defense_matchup_backtest.py",
@@ -350358,7 +350356,7 @@
 },
 "backtest_source": "store/audits/defense_matchup_backtest_2023_2026.json",
 "note": "Context only - not a pick signal until a test against FanDuel lines passes.",
-"source_modified_at": "2026-12-28T08:58:02Z",
+"source_modified_at": "2026-12-28T21:34:59Z",
 "teams": {
 "ARI": {
 "overall": {
@@ -351054,153 +351052,36 @@
 "season": 2026,
 "week": 16,
 "status": "OK",
-"generated_at": "2026-12-28T09:00:39Z",
+"generated_at": "2026-12-28T21:36:40Z",
 "mode": "LIVE",
-"rows_projected": 213,
-"rows_dnp": 136,
-"dnp_rate": 0.6385,
-"by_market": {
-"passing_yards": {
-"n": 2,
-"status": "INSUFFICIENT DATA"
-},
-"passing_attempts": {
-"n": 2,
-"status": "INSUFFICIENT DATA"
-},
-"passing_completions": {
-"n": 2,
-"status": "INSUFFICIENT DATA"
-},
-"passing_tds": {
-"n": 2,
-"status": "INSUFFICIENT DATA"
-},
-"interceptions": {
-"n": 2,
-"status": "INSUFFICIENT DATA"
-},
-"rushing_yards": {
-"n": 9,
-"mae": 17.6079,
-"bias": -6.3861,
-"rmse": 22.6721,
-"coverage_80": 0.5556,
-"mean_pred": 21.5028,
-"mean_actual": 27.8889
-},
-"rushing_attempts": {
-"n": 7,
-"mae": 3.387,
-"bias": -0.1786,
-"rmse": 4.1064,
-"coverage_80": 0.7143,
-"mean_pred": 6.9642,
-"mean_actual": 7.1429
-},
-"receptions": {
-"n": 14,
-"mae": 1.4754,
-"bias": -0.3327,
-"rmse": 2.1506,
-"coverage_80": 0.7857,
-"mean_pred": 2.3101,
-"mean_actual": 2.6429
-},
-"targets": {
-"n": 17,
-"mae": 1.4945,
-"bias": -0.443,
-"rmse": 2.1435,
-"coverage_80": 0.8824,
-"mean_pred": 3.2629,
-"mean_actual": 3.7059
-},
-"receiving_yards": {
-"n": 14,
-"mae": 16.1525,
-"bias": -2.833,
-"rmse": 27.6387,
-"coverage_80": 0.7857,
-"mean_pred": 27.5241,
-"mean_actual": 30.3571
-},
-"rush_rec_yards": {
-"n": 6,
-"mae": 21.1064,
-"bias": 0.312,
-"rmse": 29.2673,
-"coverage_80": 0.8333,
-"mean_pred": 38.4787,
-"mean_actual": 38.1667
-}
-},
-"by_position": {
-"?": {
-"n": 77,
-"mae": 9.33,
-"bias": -0.473,
-"rmse": 19.4739,
-"coverage_80": 0.7922,
-"mean_pred": 20.2283,
-"mean_actual": 20.7013
-}
-},
-"confidence_buckets": {
-"65+": {
-"n": 31,
-"mae": 11.6344,
-"bias": 2.57,
-"rmse": 21.6199,
-"coverage_80": 0.8387,
-"mean_pred": 37.9571,
-"mean_actual": 35.3871
-},
-"45-65": {
-"n": 33,
-"mae": 9.4262,
-"bias": -3.8488,
-"rmse": 20.7462,
-"coverage_80": 0.6667,
-"mean_pred": 8.6966,
-"mean_actual": 12.5455
-},
-"30-45": {
-"n": 12,
-"mae": 3.5726,
-"bias": 1.2278,
-"rmse": 6.4088,
-"coverage_80": 1.0,
-"mean_pred": 7.5611,
-"mean_actual": 6.3333
-},
-"0-30": {
-"n": 1,
-"status": "INSUFFICIENT DATA"
-}
-},
+"rows_projected": 103,
+"rows_dnp": 103,
+"dnp_rate": 1.0,
+"by_market": {},
+"by_position": {},
+"confidence_buckets": {},
 "pit_histogram": {
 "bins": 10,
 "counts": [
-4,
-7,
-4,
-1,
-3,
-6,
-6,
-14,
-3,
-18
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
 ],
-"n": 66,
+"n": 0,
 "note": "flat \u21d2 projected distributions are calibrated; U-shape \u21d2 too narrow; hump \u21d2 too wide"
 },
 "games": {
 "n_margin": 0,
 "margin_mae": null,
 "margin_bias": null,
-"total_mae": 2.754,
+"total_mae": null,
 "brier_home": null
 },
 "model_version": "game-ridge-v1-2018-2026-202609151720",
@@ -351217,6 +351098,17 @@
 "rec_yds_mae": 19.0457,
 "rec_yds_cov": 0.8125,
 "rush_att_bias": -1.0541
+},
+{
+"season": 2026,
+"week": 16,
+"rows": 103,
+"dnp_rate": 1.0,
+"margin_mae": null,
+"brier_home": null,
+"rec_yds_mae": null,
+"rec_yds_cov": null,
+"rush_att_bias": null
 }
 ]
 },
@@ -381789,12 +381681,17 @@ null,
 "2026-12-28T08:58:01Z",
 null,
 -323
+],
+[
+"2026-12-28T21:34:55Z",
+null,
+-322
 ]
 ],
 "current": {
 "line": null,
-"price": -323,
-"at": "2026-12-28T08:58:01Z"
+"price": -322,
+"at": "2026-12-28T21:34:55Z"
 }
 },
 "2026_16_NYG_DET|moneyline|NYG|away|draft kings@espn": {
@@ -381863,12 +381760,17 @@ null,
 "2026-12-28T08:58:01Z",
 null,
 261
+],
+[
+"2026-12-28T21:34:55Z",
+null,
+260
 ]
 ],
 "current": {
 "line": null,
-"price": 261,
-"at": "2026-12-28T08:58:01Z"
+"price": 260,
+"at": "2026-12-28T21:34:55Z"
 }
 },
 "2026_16_NYG_DET|spread|DET|home|draft kings@espn": {
@@ -381917,12 +381819,17 @@ null,
 "2026-12-28T03:11:16Z",
 -6.5,
 -114
+],
+[
+"2026-12-28T21:34:55Z",
+-7.0,
+-113
 ]
 ],
 "current": {
-"line": -6.5,
-"price": -114,
-"at": "2026-12-28T03:11:16Z"
+"line": -7.0,
+"price": -113,
+"at": "2026-12-28T21:34:55Z"
 }
 },
 "2026_16_NYG_DET|spread|NYG|away|draft kings@espn": {
@@ -381971,12 +381878,17 @@ null,
 "2026-12-28T03:11:16Z",
 6.5,
 -105
+],
+[
+"2026-12-28T21:34:55Z",
+7.0,
+-106
 ]
 ],
 "current": {
-"line": 6.5,
-"price": -105,
-"at": "2026-12-28T03:11:16Z"
+"line": 7.0,
+"price": -106,
+"at": "2026-12-28T21:34:55Z"
 }
 },
 "2026_16_NYG_DET|total|2026_16_NYG_DET|over|draft kings@espn": {
@@ -388935,7 +388847,7 @@ null,
 }
 ],
 "missing_credentials": [],
-"checked_at": "2026-12-28T20:32:47Z"
+"checked_at": "2026-12-28T21:43:51Z"
 },
 "model_changelog": [
 {
@@ -582527,7 +582439,7 @@ null,
 "not_recorded": 2,
 "swept": 0
 },
-"versions_logged": 1,
+"versions_logged": 0,
 "frozen": {
 "shown": 13,
 "not_recorded": 2
@@ -957041,7 +956953,7 @@ null,
 "complete": true
 },
 "published": true,
-"graded_at": "2026-12-28T20:19:22Z",
+"graded_at": "2026-12-28T21:35:25Z",
 "grading_policy_version": 2,
 "corrections": [
 {
@@ -976559,7 +976471,7 @@ null,
 "complete": false
 },
 "published": false,
-"graded_at": "2026-12-28T20:19:13Z",
+"graded_at": "2026-12-28T21:35:18Z",
 "grading_policy_version": 2,
 "corrections": [
 {
@@ -994981,7 +994893,7 @@ null,
 }
 }
 ],
-"generated_at": "2026-12-28T20:32:51Z"
+"generated_at": "2026-12-28T21:43:54Z"
 },
 "record_marks": {
 "version": 1,
@@ -995557,7 +995469,7 @@ null,
 "2026_16_TEN_LV": 3.42,
 "2026_16_SF_KC": 0.02,
 "2026_16_JAX_DAL": 2.16,
-"2026_16_NYG_DET": 4.7
+"2026_16_NYG_DET": 3.52
 },
 "stale_locks": [
 "2026_16_GB_CHI",
@@ -995573,7 +995485,7 @@ null,
 "pending": 1,
 "frozen": 0,
 "skipped_locked_without_pending": 0,
-"dropped_superseded": 1,
+"dropped_superseded": 0,
 "week_started": 1
 },
 "td_conflict_history": {
@@ -995642,7 +995554,7 @@ null,
 "results_detail": {
 "version": 1,
 "season": 2026,
-"generated_at": "2026-12-28T20:32:54Z",
+"generated_at": "2026-12-28T21:43:56Z",
 "props": [
 {
 "game_id": "2026_16_JAX_DAL",
